@@ -9794,6 +9794,18 @@
       "score": 97
     },
     {
+      "name": "@biolibs/searchio",
+      "version": "1.0.0",
+      "description": "Sequence search results in one model, verified against Biopython: QueryResult, Hit, HSP and HSPFragment, and readers and writers for the tools that produce them (Bio.SearchIO)",
+      "license": "MIT",
+      "repository": "https://github.com/matthewlovestocode/biolibs",
+      "npmUrl": "https://www.npmjs.com/package/%40biolibs%2Fsearchio",
+      "category": "data",
+      "createdAt": "2026-11-29T22:19:00.808Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 97
+    },
+    {
       "name": "@biolibs/seq",
       "version": "1.0.0",
       "description": "Biological sequences, verified against Biopython: Seq and MutableSeq, translation with all 27 genetic codes, undefined and partially defined content, CodonTable and IUPACData (Bio.Seq, Bio.Data)",
@@ -21480,6 +21492,18 @@
       "createdAt": "2026-08-25T20:39:44.403Z",
       "discoveredAt": "2026-08-26T01:49:06.368Z",
       "score": 89
+    },
+    {
+      "name": "@esfasoft/trendyol",
+      "version": "0.1.0",
+      "description": "Typed TypeScript client for the Trendyol Seller (Partner) API, plus a Trendyol Seller MCP client to use Trendyol with Claude (Claude Code, claude.ai, Claude API): OAuth sign-in, rate limits, retries, typed errors.",
+      "license": "MIT",
+      "repository": "https://github.com/esfasoft/trendyol-sdk",
+      "npmUrl": "https://www.npmjs.com/package/%40esfasoft%2Ftrendyol",
+      "category": "backend",
+      "createdAt": "2026-11-29T21:30:25.030Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 90
     },
     {
       "name": "@eslam-amin/express-did-you-mean",
@@ -39266,6 +39290,18 @@
       "score": 60
     },
     {
+      "name": "@labayh-healthcare/native-liquid-glass",
+      "version": "1.0.0",
+      "description": "Liquid Glass screens for React Native: SwiftUI screens with real Liquid Glass on iOS, Jetpack Compose screens (glass or Material 3) on Android",
+      "license": "MIT",
+      "repository": "https://github.com/Labayh-Healthcare/native-liquid-glass",
+      "npmUrl": "https://www.npmjs.com/package/%40labayh-healthcare%2Fnative-liquid-glass",
+      "category": "frontend",
+      "createdAt": "2026-11-29T08:27:21.696Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 94
+    },
+    {
       "name": "@labs_kai/minim",
       "version": "3.0.1",
       "description": "Minim — the smallest HTML-first reactive library. 0.5 KB core, 1.2 KB with attribute bindings. No build, no dependencies, nothing eval'd.",
@@ -48026,6 +48062,18 @@
       "score": 86
     },
     {
+      "name": "@nakorncode/thai-geo-db",
+      "version": "2.0.0",
+      "description": "Thai geography database from XLSX with postal codes, provinces, districts, subdistricts, JSON, SQL, MongoDB, CSV, YAML, SQLite, and Parquet exports",
+      "license": "MIT",
+      "repository": "https://github.com/nakorncode/thai-geo-db",
+      "npmUrl": "https://www.npmjs.com/package/%40nakorncode%2Fthai-geo-db",
+      "category": "data",
+      "createdAt": "2026-11-29T10:54:23.911Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 92
+    },
+    {
       "name": "@nalashaacontrols/nalashaa-ui",
       "version": "1.0.0",
       "description": "Nalashaa in-house UI controls: data grid, tree view, list box, week view, inputs, dropdown, date/time/date-range pickers, dialog, tooltip, accordion, checkbox, switch, button. Vanilla JS core, optional React adapters, zero runtime dependencies, Syncfusion",
@@ -52862,6 +52910,30 @@
       "score": 54
     },
     {
+      "name": "@oxemis/oximailing",
+      "version": "1.0.0",
+      "description": "Official TypeScript / JavaScript client for the OxiMailing API (emailing, transactional emails, contact lists, tracking). Node, Deno, Bun and edge functions, no dependency.",
+      "license": "MIT",
+      "repository": "https://github.com/oxemis/oximailing-js",
+      "npmUrl": "https://www.npmjs.com/package/%40oxemis%2Foximailing",
+      "category": "backend",
+      "createdAt": "2026-11-29T14:04:56.355Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 93
+    },
+    {
+      "name": "@oxemis/oxisms",
+      "version": "1.0.0",
+      "description": "Official TypeScript/JavaScript client for the OxiSMS API (send SMS, track deliveries, manage senders and exclusion lists). Node.js, Deno, Bun and edge functions, no dependency.",
+      "license": "MIT",
+      "repository": "https://github.com/oxemis/oxisms-js",
+      "npmUrl": "https://www.npmjs.com/package/%40oxemis%2Foxisms",
+      "category": "backend",
+      "createdAt": "2026-11-29T14:04:51.406Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 93
+    },
+    {
       "name": "@oxyhq/crowdsource-app",
       "version": "0.5.0",
       "description": "The application half of a CrowdSource integration: a transactional outbox, delivery, a webhook receiver, decision application and idempotent enforcement, wired to your own subjects",
@@ -55310,6 +55382,30 @@
       "score": 63
     },
     {
+      "name": "@practic/bui",
+      "version": "1.0.0",
+      "description": "Themeable Base UI for React: a stable class on every part, themes as plain CSS files, ready-made widgets, app chrome, and pluggable persistence.",
+      "license": "MIT",
+      "repository": "https://github.com/fpenno/practic-components",
+      "npmUrl": "https://www.npmjs.com/package/%40practic%2Fbui",
+      "category": "frontend",
+      "createdAt": "2026-11-29T16:17:27.066Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 90
+    },
+    {
+      "name": "@practic/force-directed",
+      "version": "1.0.0",
+      "description": "3D force-directed graphs and a 2D node editor for React Three Fiber, with settings panels, JSON import and export, and storage in IndexedDB.",
+      "license": "MIT",
+      "repository": "https://github.com/fpenno/practic-components",
+      "npmUrl": "https://www.npmjs.com/package/%40practic%2Fforce-directed",
+      "category": "frontend",
+      "createdAt": "2026-11-29T16:17:33.529Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 90
+    },
+    {
       "name": "@practicalworks/guardrails",
       "version": "0.1.1",
       "description": "The shop's shared git hooks, installed by one dependency. Run `factory-guardrails install` from a repo's prepare script.",
@@ -57312,6 +57408,18 @@
       "createdAt": "2026-07-27T16:55:08.707Z",
       "discoveredAt": "2026-08-07T23:03:58.437Z",
       "score": 65
+    },
+    {
+      "name": "@ratmath/structures",
+      "version": "0.5.0",
+      "description": "Abstract algebra for RatMath: finite groups, exact polynomials in several variables, Gröbner bases, ideals, quotient rings, polynomial systems solved exactly, the integers mod n and quadratic integer rings, presentations, abelian groups and modules over Q",
+      "license": "MIT",
+      "repository": "https://github.com/ratmath/structures",
+      "npmUrl": "https://www.npmjs.com/package/%40ratmath%2Fstructures",
+      "category": "utilities",
+      "createdAt": "2026-11-29T16:13:21.475Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 90
     },
     {
       "name": "@ravid7000/skills",
@@ -60504,6 +60612,18 @@
       "createdAt": "2026-07-25T15:02:04.782Z",
       "discoveredAt": "2026-07-25T15:20:00.638Z",
       "score": 74
+    },
+    {
+      "name": "@sanjay-sde/btp-health-check",
+      "version": "1.0.0",
+      "description": "All-in-one diagnostics for SAP BTP, CAP and Cloud Foundry: OData contract diff, destination checks, memory guard, environment drift, i18n checks and dev user switching",
+      "license": "MIT",
+      "repository": "https://github.com/SanjayBabuSP/btp-health-check",
+      "npmUrl": "https://www.npmjs.com/package/%40sanjay-sde%2Fbtp-health-check",
+      "category": "data",
+      "createdAt": "2026-11-29T16:51:32.603Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 96
     },
     {
       "name": "@sanketsingh01/nova-ai",
@@ -65270,6 +65390,18 @@
       "score": 77
     },
     {
+      "name": "@steyble/mcp-server",
+      "version": "2.0.0",
+      "description": "Steyble Global API as MCP tools for AI agents: swap, bridge, prediction markets, perps, staking and yield, on/off-ramp quotes, wallet and portfolio data, Hyperliquid, Solana, Cardano, gift cards, crypto payments. Read-only; transactions come back unsigned",
+      "license": "MIT",
+      "repository": "https://github.com/steyble/steyble-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40steyble%2Fmcp-server",
+      "category": "backend",
+      "createdAt": "2026-11-29T12:10:08.714Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 100
+    },
+    {
       "name": "@sting8k/pi-peer",
       "version": "1.4.1",
       "description": "Standalone peer-to-peer Pi communication over the HerdR workspace - talk_to, talk_sessions, and talk_latest tools with a resilient local mailbox.",
@@ -69492,6 +69624,18 @@
       "createdAt": "2026-09-19T20:50:38.593Z",
       "discoveredAt": "2026-09-20T04:41:19.146Z",
       "score": 94
+    },
+    {
+      "name": "@topo-js/medusa-plugin-product-relations",
+      "version": "1.0.0",
+      "description": "Cross-sells and upsells for Medusa 2: hand-picked, ordered product lists per product, admin widget and store API.",
+      "license": "MIT",
+      "repository": "https://github.com/topo-js/medusa-plugin-product-relations",
+      "npmUrl": "https://www.npmjs.com/package/%40topo-js%2Fmedusa-plugin-product-relations",
+      "category": "backend",
+      "createdAt": "2026-11-29T10:50:18.122Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 90
     },
     {
       "name": "@toragonite/agent-mesh-cursor",
@@ -75590,6 +75734,18 @@
       "score": 66
     },
     {
+      "name": "@xelorra/identity",
+      "version": "1.0.0",
+      "description": "Official multi-stack Xelorra Identity SDK for OAuth 2.0, OIDC, PKCE S256, Reusable KYC assertions, Digital Passport verification, and signed webhooks on https://one.xelorra.app.",
+      "license": "MIT",
+      "repository": "https://github.com/mrxelorra/xelorra-identity-sdk",
+      "npmUrl": "https://www.npmjs.com/package/%40xelorra%2Fidentity",
+      "category": "frontend",
+      "createdAt": "2026-11-29T18:06:21.238Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 95
+    },
+    {
       "name": "@xemahq/license-verifier",
       "version": "0.1.0",
       "description": "Offline verification of a Xema license — Ed25519 JWS against an embedded public key, lifecycle resolution and entitlement evaluation. Zero dependencies, Node built-ins only, so it runs in the CLI from a bare checkout and in the air-gap installer on a disc",
@@ -75768,6 +75924,18 @@
       "createdAt": "2026-10-22T09:19:04.145Z",
       "discoveredAt": "2026-10-23T01:21:14.453Z",
       "score": 91
+    },
+    {
+      "name": "@xian-yu-zhao/dsh-team-janitor",
+      "version": "2.2.0",
+      "description": "Result-aware team cleanup for DeepSeek Harness: a model-facing outcome view of the subagent tree (done / failed / refused / aborted + last words) whose records survive restarts in one small file of its own, reversible archiving (close / restore — nothing",
+      "license": "MIT",
+      "repository": "https://github.com/xian-yu-zhao/dsh-team-janitor",
+      "npmUrl": "https://www.npmjs.com/package/%40xian-yu-zhao%2Fdsh-team-janitor",
+      "category": "devops",
+      "createdAt": "2026-11-29T14:02:48.617Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 94
     },
     {
       "name": "@xiaohuangbo/dsh-conversation-lock",
@@ -86846,6 +87014,18 @@
       "score": 90
     },
     {
+      "name": "character-card-toolkit",
+      "version": "1.0.0",
+      "description": "Zero-dependency TypeScript library & CLI for parsing, validating, converting, linting, and token-budgeting Character Card V1/V2/V3 JSON & PNG files.",
+      "license": "MIT",
+      "repository": "https://github.com/YoMio-Tech-Inc/character-card-toolkit",
+      "npmUrl": "https://www.npmjs.com/package/character-card-toolkit",
+      "category": "data",
+      "createdAt": "2026-11-29T11:26:18.258Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 94
+    },
+    {
       "name": "chart-color-audit",
       "version": "0.1.1",
       "description": "CI-friendly accessibility audit for chart color palettes: WCAG non-text contrast, colorblindness (CVD) simulation with the published Machado 2009 matrices, and perceptual OKLab ΔE separation. One engine, four faces: typed API, CLI, CI gate, MCP server.",
@@ -90948,6 +91128,18 @@
       "createdAt": "2026-08-06T14:56:52.932Z",
       "discoveredAt": "2026-08-06T15:06:30.900Z",
       "score": 80
+    },
+    {
+      "name": "cursor-agent-starter-kit",
+      "version": "1.0.0",
+      "description": "One-command AI coding agent starter kit for Cursor, Claude Code, Codex, GitHub Copilot & Windsurf — with rules, slash commands, subagents, skills, stack presets, doctor CLI, and safety hooks.",
+      "license": "MIT",
+      "repository": "https://github.com/JunnDung/cursor-agent-starter-kit",
+      "npmUrl": "https://www.npmjs.com/package/cursor-agent-starter-kit",
+      "category": "cli",
+      "createdAt": "2026-11-29T18:05:42.533Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 99
     },
     {
       "name": "cursor-browser-cli",
@@ -98052,6 +98244,18 @@
       "createdAt": "2026-08-13T20:57:17.457Z",
       "discoveredAt": "2026-08-13T21:24:55.034Z",
       "score": 85
+    },
+    {
+      "name": "editin-record",
+      "version": "0.1.0",
+      "description": "Open source AI screen recorder and MCP server: tell Claude what to show, get a clean 60 fps screen recording of your web app with auto zoom and a vertical 9:16 version. A free Screen Studio alternative for product demos, tutorials and ads.",
+      "license": "MIT",
+      "repository": "https://github.com/editin-labs/editin-record",
+      "npmUrl": "https://www.npmjs.com/package/editin-record",
+      "category": "testing",
+      "createdAt": "2026-11-29T23:52:36.095Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 90
     },
     {
       "name": "editkit-text-editor",
@@ -105878,6 +106082,18 @@
       "score": 71
     },
     {
+      "name": "i-dont-know-design",
+      "version": "1.0.0",
+      "description": "Zero-jargon AI design skill for developers who don't know design — build, fix, and audit Web and Native Mobile UIs with a zero-dependency linter and anti-convergence starter worlds.",
+      "license": "MIT",
+      "repository": "https://github.com/agnogad/i-dont-know-design",
+      "npmUrl": "https://www.npmjs.com/package/i-dont-know-design",
+      "category": "build-tools",
+      "createdAt": "2026-11-29T18:38:46.080Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 98
+    },
+    {
       "name": "ica-tanvir143",
       "version": "1.1.3",
       "description": "A modular, FCA-compatible Instagram private API client for Node.js with MQTT realtime messaging, cookie/AppState authentication and InstaBot compatibility.",
@@ -108552,6 +108768,30 @@
       "createdAt": "2026-10-31T00:16:58.172Z",
       "discoveredAt": "2026-10-31T02:10:31.841Z",
       "score": 94
+    },
+    {
+      "name": "kiosko-plugin-board",
+      "version": "0.1.0",
+      "description": "Your kanban board at a glance on a small USB LCD panel: cards per column with work-in-progress limits, what's assigned to you, and what is blocked or stuck. GitHub Projects, GitLab issue boards, Trello and Linear.",
+      "license": "MIT",
+      "repository": "https://github.com/kiosko-lcd/kiosko-plugin-board",
+      "npmUrl": "https://www.npmjs.com/package/kiosko-plugin-board",
+      "category": "utilities",
+      "createdAt": "2026-11-29T18:24:28.331Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 90
+    },
+    {
+      "name": "kiosko-plugin-ntfy",
+      "version": "0.1.0",
+      "description": "Notifications from your phone, servers and scripts on a small USB LCD panel: subscribe to ntfy topics (ntfy.sh or your own server) or a Gotify server and see the latest message big, a list of recent ones and a count per topic, with a full-screen alert for",
+      "license": "MIT",
+      "repository": "https://github.com/kiosko-lcd/kiosko-plugin-ntfy",
+      "npmUrl": "https://www.npmjs.com/package/kiosko-plugin-ntfy",
+      "category": "testing",
+      "createdAt": "2026-11-29T18:24:28.634Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 90
     },
     {
       "name": "kirinuki",
@@ -114806,6 +115046,18 @@
       "score": 60
     },
     {
+      "name": "mp4-tx3g-muxer",
+      "version": "1.0.0",
+      "description": "Zero-dependency pure-JS ISO BMFF (MP4) tx3g / mov_text soft-subtitle track muxer and SRT/WebVTT/ASS/TTML bilingual cue toolkit for browsers and Node.js. No FFmpeg or WASM required.",
+      "license": "MIT",
+      "repository": "https://github.com/onetapsave/mp4-tx3g-muxer",
+      "npmUrl": "https://www.npmjs.com/package/mp4-tx3g-muxer",
+      "category": "frontend",
+      "createdAt": "2026-11-29T08:38:02.155Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 93
+    },
+    {
       "name": "mps-pdfh5",
       "version": "1.0.0",
       "description": "JS plugin of preview PDF  for mobile. web/h5/移动端PDF预览手势缩放插件",
@@ -115970,6 +116222,18 @@
       "score": 64
     },
     {
+      "name": "n8n-nodes-opendata-actors",
+      "version": "0.1.0",
+      "description": "n8n nodes for all 127 public OpenData Best Apify Actors: one catalog node for ecommerce, jobs, travel, real estate, food delivery, events and B2B data, plus 10 dedicated lead nodes (US permits, Thomasnet, Kompass, Global Sources, Google Maps, Angi, IndiaM",
+      "license": "MIT",
+      "repository": "https://github.com/kaneliu120/n8n-nodes-opendata-actors",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-opendata-actors",
+      "category": "backend",
+      "createdAt": "2026-11-29T14:57:20.875Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 90
+    },
+    {
       "name": "n8n-nodes-opendental",
       "version": "1.0.2",
       "description": "n8n community node for the Open Dental REST API — patients, appointments, payments, and more",
@@ -116484,6 +116748,18 @@
       "createdAt": "2026-07-28T05:38:49.003Z",
       "discoveredAt": "2026-07-28T07:36:08.272Z",
       "score": 74
+    },
+    {
+      "name": "nanocah",
+      "version": "2.1.5",
+      "description": "A coding agent harness built on a nano Cordis plugin runtime: workspace boundary, built-in / git / testing tools, permission approval, observability and an E2E evaluation suite.",
+      "license": "MIT",
+      "repository": "https://github.com/1994225702/NanoCAH",
+      "npmUrl": "https://www.npmjs.com/package/nanocah",
+      "category": "testing",
+      "createdAt": "2026-11-29T03:48:17.381Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 93
     },
     {
       "name": "nanoepoch",
@@ -131894,6 +132170,18 @@
       "score": 96
     },
     {
+      "name": "schooldistrictrfp",
+      "version": "1.0.0",
+      "description": "Node.js client for the SchoolDistrictRFP.com REST API: school district contract items, renewal dates, Form 1295 certificates, suppliers, districts and board meeting agendas.",
+      "license": "MIT",
+      "repository": "https://github.com/explainableaixai/schooldistrictrfp",
+      "npmUrl": "https://www.npmjs.com/package/schooldistrictrfp",
+      "category": "backend",
+      "createdAt": "2026-11-29T05:16:18.190Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 97
+    },
+    {
       "name": "scorm-mcp-server",
       "version": "2.0.0",
       "description": "MCP server: turn self-contained HTML or a Claude Design (.dc) bundle into a SCORM 2004 package any LMS can import — offline assets, milestone/score tracking, bundled ADL schemas.",
@@ -137088,6 +137376,18 @@
       "createdAt": "2026-08-07T15:44:52.107Z",
       "discoveredAt": "2026-08-07T15:50:48.842Z",
       "score": 60
+    },
+    {
+      "name": "tabby-drop-n-paste",
+      "version": "0.1.0",
+      "description": "Drag and drop or paste files, folders and screenshots in Tabby into remote TUIs (Claude Code, Codex...) over SSH: works in built-in SSH tabs AND in local tabs running ssh. Uploads them to the host and types their paths. Needs only sh and tar on the host.",
+      "license": "MIT",
+      "repository": "https://github.com/dmarcelino/tabby-drop-n-paste",
+      "npmUrl": "https://www.npmjs.com/package/tabby-drop-n-paste",
+      "category": "cli",
+      "createdAt": "2026-11-29T23:35:41.873Z",
+      "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 90
     },
     {
       "name": "tabkeep",
