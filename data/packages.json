@@ -2570,6 +2570,18 @@
       "score": 81
     },
     {
+      "name": "@ai-clyde/ai-browser-control",
+      "version": "1.0.0",
+      "description": "Let an AI drive a dedicated Chrome tab safely: OpenAI-compatible and local models (Ollama, LM Studio), a live human-approval dashboard, a URL allow-list enforced at the network layer, and a no-sign-in Chrome extension.",
+      "license": "MIT",
+      "repository": "https://github.com/PyMite6941/ai-browser-control",
+      "npmUrl": "https://www.npmjs.com/package/%40ai-clyde%2Fai-browser-control",
+      "category": "frontend",
+      "createdAt": "2026-11-30T12:27:28.190Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 100
+    },
+    {
       "name": "@ai-clyde/ai-guardrails",
       "version": "1.0.0",
       "description": "AI Guardrails — customizable per-web-page input/output guardrails for LLM apps. Clyde-inspired engine, web config UI, tmux + Docker manageable, npm publishable.",
@@ -14534,6 +14546,18 @@
       "score": 90
     },
     {
+      "name": "@companystack/mcp",
+      "version": "1.1.0",
+      "description": "MCP server for CompanyStack: UK company data from Companies House (search, profiles, officers, PSCs, filings, financials, health score, KYB, change feed, lists) for Claude, Cursor and other assistants.",
+      "license": "MIT",
+      "repository": "https://github.com/CompanyStackLtd/companystack-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40companystack%2Fmcp",
+      "category": "backend",
+      "createdAt": "2026-11-30T19:16:28.144Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 100
+    },
+    {
       "name": "@compare-xml/cli",
       "version": "0.1.0",
       "description": "Command-line tool and MCP server for structured XML comparison.",
@@ -20363,6 +20387,18 @@
       "category": "backend",
       "createdAt": "2026-11-07T12:50:24.471Z",
       "discoveredAt": "2026-11-08T02:12:15.552Z",
+      "score": 90
+    },
+    {
+      "name": "@editora/pdf",
+      "version": "0.1.0",
+      "description": "Write accessible PDFs with real text from rich-text content, with no dependencies: selectable, searchable text, headings and bookmarks, lists, links, tables, images, embedded fonts and tagged PDF/UA output, with warnings for anything the PDF cannot hold.",
+      "license": "MIT",
+      "repository": "https://github.com/ajaykr089/Editora",
+      "npmUrl": "https://www.npmjs.com/package/%40editora%2Fpdf",
+      "category": "devops",
+      "createdAt": "2026-11-30T08:31:52.514Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
       "score": 90
     },
     {
@@ -31884,6 +31920,18 @@
       "createdAt": "2026-08-09T16:19:23.357Z",
       "discoveredAt": "2026-08-09T16:24:10.750Z",
       "score": 66
+    },
+    {
+      "name": "@heartacker/dsh-diagram-view",
+      "version": "1.14.0",
+      "description": "Rich rendering for DeepSeek Harness conversations and .md previews: mermaid, echarts, wavedrom, Graphviz DOT, markmap, ABC notation, SMILES, PlantUML, math and callout fences, a full-screen diagram gallery with touch gestures, and a cross-session diagram",
+      "license": "MIT",
+      "repository": "https://github.com/heartacker/dsh-diagram-view",
+      "npmUrl": "https://www.npmjs.com/package/%40heartacker%2Fdsh-diagram-view",
+      "category": "utilities",
+      "createdAt": "2026-12-01T04:46:58.361Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 96
     },
     {
       "name": "@hector21/octoform",
@@ -43428,6 +43476,18 @@
       "createdAt": "2026-08-28T10:36:24.005Z",
       "discoveredAt": "2026-08-28T11:08:35.618Z",
       "score": 94
+    },
+    {
+      "name": "@margoengine/optics",
+      "version": "1.0.0",
+      "description": "Physical optics as plain functions: refraction and dispersion, polarisation, thin films and multilayers, diffraction, image formation and spectral colour; plus the GPU screens of an optics bench.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/scottcampbelldata/margoengine",
+      "npmUrl": "https://www.npmjs.com/package/%40margoengine%2Foptics",
+      "category": "data",
+      "createdAt": "2026-11-30T10:00:29.419Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 99
     },
     {
       "name": "@marianaj/talespindle",
@@ -65390,6 +65450,18 @@
       "score": 77
     },
     {
+      "name": "@stevenzxs/ssh-mcp-server",
+      "version": "2.3.4",
+      "description": "SSH MCP server for AI agents 鈥?remote commands, file transfer, log search and server audits through OpenSSH, with destructive-command checks. Works with Claude Code, Codex, Gemini CLI and any MCP client.",
+      "license": "MIT",
+      "repository": "https://github.com/stevenzxs/ssh-mcp-server",
+      "npmUrl": "https://www.npmjs.com/package/%40stevenzxs%2Fssh-mcp-server",
+      "category": "backend",
+      "createdAt": "2026-12-01T07:03:06.558Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 100
+    },
+    {
       "name": "@steyble/mcp-server",
       "version": "2.0.0",
       "description": "Steyble Global API as MCP tools for AI agents: swap, bridge, prediction markets, perps, staking and yield, on/off-ramp quotes, wallet and portfolio data, Hyperliquid, Solana, Cardano, gift cards, crypto payments. Read-only; transactions come back unsigned",
@@ -80258,6 +80330,18 @@
       "score": 70
     },
     {
+      "name": "agy-web",
+      "version": "2.0.0",
+      "description": "One web & mobile UI for every ACP coding agent — Antigravity, OpenCode, Gemini CLI, Claude Code, Codex, Qwen Code, Goose, Kimi — with shared MCP extensions",
+      "license": "MIT",
+      "repository": "https://github.com/sjadalarshd-gif/agy-web",
+      "npmUrl": "https://www.npmjs.com/package/agy-web",
+      "category": "cli",
+      "createdAt": "2026-11-30T13:01:22.209Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 95
+    },
+    {
       "name": "ai-api-monitor",
       "version": "1.0.0",
       "description": "Uptime/latency monitor for OpenAI-compatible endpoints. Auto-discovers providers from AI coding agents (Codex, Claude Code, ZCode, etc.). Web UI + TUI + system tray.",
@@ -82836,6 +82920,18 @@
       "createdAt": "2026-07-28T15:10:53.272Z",
       "discoveredAt": "2026-07-28T16:24:48.814Z",
       "score": 66
+    },
+    {
+      "name": "atom-proxy",
+      "version": "2.0.0",
+      "description": "Atom Proxy — OpenAI-compatible gateway aggregating keyless/anonymous AI providers (Brave, Kilo, Grexlabs, OVH, Pollinations, LLM7, AI Horde) plus optional keyed providers.",
+      "license": "MIT",
+      "repository": "https://github.com/beast-ofcourse/atom-proxy",
+      "npmUrl": "https://www.npmjs.com/package/atom-proxy",
+      "category": "utilities",
+      "createdAt": "2026-12-01T09:10:41.972Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 97
     },
     {
       "name": "atomicscroll",
@@ -90290,6 +90386,18 @@
       "score": 37
     },
     {
+      "name": "create-engineering-blueprint",
+      "version": "3.4.0",
+      "description": "Node.js-only cross-platform engineering blueprint generator with safe updates to previously injected projects and multi-AI profiles.",
+      "license": "MIT",
+      "repository": "https://github.com/alpinnz/engineering-blueprint",
+      "npmUrl": "https://www.npmjs.com/package/create-engineering-blueprint",
+      "category": "frontend",
+      "createdAt": "2026-11-30T10:16:44.516Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 93
+    },
+    {
       "name": "create-express-auth-app",
       "version": "1.0.0",
       "description": "Scaffold a ready-to-run Node/Express JWT authentication backend (MongoDB or PostgreSQL, JavaScript or TypeScript, optional Google OAuth and TOTP 2FA) with one command.",
@@ -92666,6 +92774,18 @@
       "score": 83
     },
     {
+      "name": "diffboard",
+      "version": "1.0.0",
+      "description": "Comprendre l'impact d'une pull request en un coup d'œil : architecture, UI, base de données, API, dépendances, infra, sécurité et tests — généré de façon 100 % déterministe, sans LLM.",
+      "license": "MIT",
+      "repository": "https://github.com/steve-magne/DiffBoard",
+      "npmUrl": "https://www.npmjs.com/package/diffboard",
+      "category": "testing",
+      "createdAt": "2026-11-30T13:06:51.473Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 92
+    },
+    {
       "name": "differens",
       "version": "0.1.1",
       "description": "Semantic diffing: what actually happened to your code, not which lines changed",
@@ -94802,6 +94922,18 @@
       "score": 69
     },
     {
+      "name": "dsh-fa-bidi",
+      "version": "1.3.0",
+      "description": "Per-block right-to-left detection for Persian text in the DeepSeek Harness Web GUI — chat messages and the Markdown document preview — with correct list, quote, table and formula rendering for mixed Persian/English content.",
+      "license": "MIT",
+      "repository": "https://github.com/alifirozjaei/dsh-fa-bidi",
+      "npmUrl": "https://www.npmjs.com/package/dsh-fa-bidi",
+      "category": "data",
+      "createdAt": "2026-11-30T15:24:35.970Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 92
+    },
+    {
       "name": "dsh-fail-logger",
       "version": "0.4.1",
       "description": "DSH 插件：全模式工具失败自动实录——把原生工具、PTC(Code Mode) run_code、代码内嵌工具调用的失败按错因去重计数，自动写入 skill 的机器维护区段，越用越少错。Auto-record tool failures from every execution mode into a skill's machine-maintained section (dedup + counts).",
@@ -96074,6 +96206,18 @@
       "score": 90
     },
     {
+      "name": "dsh-persian-font",
+      "version": "2.1.1",
+      "description": "Persian and Arabic script rendered with a font you choose from Settings, while Latin text keeps the app font. Works on any machine: it uses whichever Persian font that system has.",
+      "license": "MIT",
+      "repository": "https://github.com/alifirozjaei/dsh-persian-font",
+      "npmUrl": "https://www.npmjs.com/package/dsh-persian-font",
+      "category": "utilities",
+      "createdAt": "2026-11-30T15:24:10.168Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 91
+    },
+    {
       "name": "dsh-pgragh",
       "version": "0.1.0",
       "description": "Live parallel execution graph for DeepSeek Harness",
@@ -97032,6 +97176,18 @@
       "createdAt": "2026-08-27T16:18:14.022Z",
       "discoveredAt": "2026-09-02T04:11:29.789Z",
       "score": 90
+    },
+    {
+      "name": "dsh-sidebar-tint",
+      "version": "1.6.0",
+      "description": "تمييز مساحات العمل (المجلدات) عن المحادثات في الشريط الجانبي لـ DeepSeek Harness: صفّ المجلد قرصٌ فاتح بعنوان ثقيل وأيقونة ملوّنة وشارة دائرية بعدد الجلسات (وتأخذ الشارة لون أعلى حالةٍ بين الجلسات الظاهرة تحته)، والمحادثة أهدأ وأصغر تحته. وحالة كل جلسة حا",
+      "license": "MIT",
+      "repository": "https://github.com/SMSMy/dsh-sidebar-tint",
+      "npmUrl": "https://www.npmjs.com/package/dsh-sidebar-tint",
+      "category": "utilities",
+      "createdAt": "2026-11-30T06:50:45.357Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 96
     },
     {
       "name": "dsh-skill-hub",
@@ -102038,6 +102194,18 @@
       "score": 94
     },
     {
+      "name": "frontend-shakti",
+      "version": "1.0.0",
+      "description": "One install, every frontend superpower. A master skill for AI coding agents that pulls the best open-source frontend skills (design, React, shadcn/ui, GSAP, transitions, testing, browser QA) from their original authors and orchestrates them into one workf",
+      "license": "MIT",
+      "repository": "https://github.com/dishantkapoor/frontend-shakti",
+      "npmUrl": "https://www.npmjs.com/package/frontend-shakti",
+      "category": "testing",
+      "createdAt": "2026-11-30T17:24:38.376Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 100
+    },
+    {
       "name": "frontend-system-design",
       "version": "1.1.0",
       "description": "Staff-level frontend architect, product copywriter and git workflow skills for AI coding tools (Claude Code, Cursor, GitHub Copilot, Windsurf, Gemini CLI, Codex). Designs the best UI and system for web, mobile and desktop on any stack, grounded in a 120-t",
@@ -103548,6 +103716,30 @@
       "createdAt": "2026-08-06T08:41:42.179Z",
       "discoveredAt": "2026-08-06T10:57:10.940Z",
       "score": 76
+    },
+    {
+      "name": "goku-dev-skills",
+      "version": "1.53.1",
+      "description": "Install battle-tested skills, rules, and component themes into any AI coding workspace (Antigravity IDE/CLI, Claude Code, OpenCode, Cursor, Windsurf).",
+      "license": "MIT",
+      "repository": "https://github.com/mustafa-omeri/goku-dev-skills",
+      "npmUrl": "https://www.npmjs.com/package/goku-dev-skills",
+      "category": "testing",
+      "createdAt": "2026-11-30T09:24:15.962Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 95
+    },
+    {
+      "name": "goldnat-client",
+      "version": "2.2.2",
+      "description": "Meta MCP client for WebMCP-compliant servers — connect Claude Desktop to any number of WebMCP sites, no restart required",
+      "license": "MIT",
+      "repository": "https://github.com/chgold/webmcp-client",
+      "npmUrl": "https://www.npmjs.com/package/goldnat-client",
+      "category": "backend",
+      "createdAt": "2026-11-30T07:56:14.994Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 92
     },
     {
       "name": "goldpan",
@@ -108120,6 +108312,18 @@
       "createdAt": "2026-07-27T22:56:27.184Z",
       "discoveredAt": "2026-07-27T23:53:58.991Z",
       "score": 60
+    },
+    {
+      "name": "kagicyber",
+      "version": "1.0.0",
+      "description": "Passive website audit: compliance (EU baseline plus 58 jurisdictions, maximum penalty on every row), leaked API keys and secrets, security hygiene and SEO/GEO. Zero dependencies, SARIF, JUnit and HTML output, Claude skill included.",
+      "license": "MIT",
+      "repository": "https://github.com/kvdzidev/kagicyber",
+      "npmUrl": "https://www.npmjs.com/package/kagicyber",
+      "category": "backend",
+      "createdAt": "2026-11-30T22:54:29.054Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 100
     },
     {
       "name": "kairos-lang",
@@ -114998,6 +115202,18 @@
       "score": 68
     },
     {
+      "name": "mosaic-ui-react",
+      "version": "9.0.0",
+      "description": "React 18/19 UI library & 3-tier Generative UI protocol for AI agents — stream safe interactive JSON UI from any LLM + verify WCAG AA in real Chromium via MCP.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/PhucPM89/mosaic-ui",
+      "npmUrl": "https://www.npmjs.com/package/mosaic-ui-react",
+      "category": "frontend",
+      "createdAt": "2026-11-30T09:20:50.967Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 95
+    },
+    {
       "name": "motion-a11y",
       "version": "0.2.0",
       "description": "Accessibility linter for animation code. Finds motion that can trigger vestibular disorders and seizures in Framer Motion, Motion, GSAP, Lottie and the Web Animations API.",
@@ -117180,6 +117396,18 @@
       "createdAt": "2026-08-12T04:29:36.888Z",
       "discoveredAt": "2026-08-12T05:36:30.754Z",
       "score": 65
+    },
+    {
+      "name": "nestjs-appwrite-sdk",
+      "version": "1.0.0",
+      "description": "Appwrite for NestJS: injectable SDK services, an auth guard for HTTP, GraphQL and WebSockets, server-side sign-in, typed tables, transactions, webhooks, error mapping, health checks and a fake Appwrite for tests.",
+      "license": "MIT",
+      "repository": "https://github.com/erfanhekmati/nestjs-appwrite-sdk",
+      "npmUrl": "https://www.npmjs.com/package/nestjs-appwrite-sdk",
+      "category": "testing",
+      "createdAt": "2026-11-30T10:27:09.586Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 100
     },
     {
       "name": "nestjs-dynamodb-orm",
@@ -122544,6 +122772,18 @@
       "createdAt": "2026-08-03T12:43:43.585Z",
       "discoveredAt": "2026-08-03T12:51:24.961Z",
       "score": 77
+    },
+    {
+      "name": "pdffolio",
+      "version": "1.1.1",
+      "description": "Drop-in PDF viewer for developers: add data attributes to links and PDFs open in a full pdf.js reader with print, share, contents, flipbook and an optional fingerprint check.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/adon27/pdffolio",
+      "npmUrl": "https://www.npmjs.com/package/pdffolio",
+      "category": "data",
+      "createdAt": "2026-12-01T08:02:02.928Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 91
     },
     {
       "name": "pdfglyph-client",
@@ -130358,6 +130598,18 @@
       "score": 86
     },
     {
+      "name": "reproleaf",
+      "version": "2.3.1",
+      "description": "Deterministic SEO, GEO, HTML, Schema.org, OpenGraph, AI crawler, and mobile UI verification MCP server and CLI.",
+      "license": "MIT",
+      "repository": "https://github.com/vei66rus/reproleaf",
+      "npmUrl": "https://www.npmjs.com/package/reproleaf",
+      "category": "backend",
+      "createdAt": "2026-11-30T14:10:46.817Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 91
+    },
+    {
       "name": "reqable-cli",
       "version": "1.0.0",
       "description": "Command-line front end for Reqable's local capture API: list, inspect, export and replay captured traffic without registering an MCP server.",
@@ -137462,6 +137714,18 @@
       "score": 93
     },
     {
+      "name": "tahakhan-fca",
+      "version": "5.0.6",
+      "description": "Facebook Messenger chat API client for Node.js. Drop-in compatible with the classic Messenger bot API, with a rich feature set: music stickers, message effects, avatar effects, bump, polls, themes, AI themes and realtime events. Built for GoatBot projects",
+      "license": "MIT",
+      "repository": "https://github.com/nkxVoid/neokex-fca",
+      "npmUrl": "https://www.npmjs.com/package/tahakhan-fca",
+      "category": "backend",
+      "createdAt": "2026-12-01T04:54:34.186Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 100
+    },
+    {
       "name": "tailclass",
       "version": "1.0.0",
       "description": "An open-source Tailwind CSS auto-classer that scans sites for repeated utility layouts, assigns smart semantic component names, supports custom mapping dictionaries, and generates a centralized stylesheet.",
@@ -137580,6 +137844,18 @@
       "createdAt": "2026-08-15T08:30:58.385Z",
       "discoveredAt": "2026-08-15T08:48:16.876Z",
       "score": 48
+    },
+    {
+      "name": "taiwan-strokes",
+      "version": "1.0.0",
+      "description": "Taiwan-only stroke order data (國字筆順): all 6,063 characters of the stroke order website of Taiwan's Ministry of Education, unchanged, in Hanzi Writer / Make Me a Hanzi format. Unofficial package; non-commercial use only (CC BY-NC-ND 3.0 TW).",
+      "license": "SEE LICENSE IN LICENSE",
+      "repository": "https://github.com/taiwancards/taiwan-strokes",
+      "npmUrl": "https://www.npmjs.com/package/taiwan-strokes",
+      "category": "data",
+      "createdAt": "2026-12-01T06:33:21.562Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 100
     },
     {
       "name": "tala-icons",
@@ -141386,6 +141662,18 @@
       "score": 63
     },
     {
+      "name": "vardic",
+      "version": "1.0.0",
+      "description": "Official Vardic SDK for JavaScript: UK vehicle data (DVLA and MOT), company checks, sanctions screening, company monitoring, postcodes and fuel prices on one API key.",
+      "license": "MIT",
+      "repository": "https://github.com/vardic-dev/vardic-node",
+      "npmUrl": "https://www.npmjs.com/package/vardic",
+      "category": "backend",
+      "createdAt": "2026-11-30T08:56:16.286Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 95
+    },
+    {
       "name": "vardiya",
       "version": "0.1.0",
       "description": "SQLite-backed job queue for Node.js. Durable background jobs, retries, priorities and cron scheduling with zero infrastructure. No Redis.",
@@ -144432,6 +144720,18 @@
       "createdAt": "2026-08-03T20:12:11.675Z",
       "discoveredAt": "2026-08-03T20:56:43.208Z",
       "score": 97
+    },
+    {
+      "name": "xadon",
+      "version": "1.0.0",
+      "description": "XADON v1.0.0 PREMIUM - Next-gen WhatsApp Web API. ViewOnce extractor, classic menus, themes, richMenu, WebUI, newsletter fixes, 40+ types.",
+      "license": "MIT",
+      "repository": "https://github.com/musteqeem/XADON_AI",
+      "npmUrl": "https://www.npmjs.com/package/xadon",
+      "category": "backend",
+      "createdAt": "2026-11-30T12:53:03.461Z",
+      "discoveredAt": "2026-12-01T11:38:15.229Z",
+      "score": 93
     },
     {
       "name": "xahau-mcp",
