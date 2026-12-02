@@ -13226,6 +13226,18 @@
       "score": 69
     },
     {
+      "name": "@chunrichi/dsh-usage-panel",
+      "version": "1.5.0",
+      "description": "Local-first token usage dashboard for DeepSeek Harness: global time scope (today / 7 / 30 / 90 days / all / custom start–end range) with an any-day calendar, single-day 24-hour detail, totals and composition, model share, a cache-hit trend panel (weighted",
+      "license": "MIT",
+      "repository": "https://github.com/chunrichi/dsh-usage-panel",
+      "npmUrl": "https://www.npmjs.com/package/%40chunrichi%2Fdsh-usage-panel",
+      "category": "utilities",
+      "createdAt": "2026-12-02T14:00:01.847Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 92
+    },
+    {
       "name": "@chushixixin/dsh-harness-mcp-server",
       "version": "0.1.1",
       "description": "Expose DeepSeek Harness agent capabilities as an MCP server, so an external MCP client (e.g. Hermes) can drive Harness to execute coding tasks. Hermes = brain, Harness = arms.",
@@ -25754,6 +25766,18 @@
       "score": 55
     },
     {
+      "name": "@gilbeartss/kutip",
+      "version": "1.0.0",
+      "description": "Open-source GEO for any website: after your build, writes llms.txt, llms-full.txt, sitemap.xml and robots.txt and adds schema.org JSON-LD to every page, so ChatGPT, Claude, Perplexity and search can read and cite it. Includes an Astro integration and a ch",
+      "license": "MIT",
+      "repository": "https://github.com/gibssheree/kutip",
+      "npmUrl": "https://www.npmjs.com/package/%40gilbeartss%2Fkutip",
+      "category": "data",
+      "createdAt": "2026-12-02T06:08:21.511Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 100
+    },
+    {
       "name": "@gillcash/necktie",
       "version": "0.2.0",
       "description": "The angel of late-stage capitalism for your AI agent: an always-on response check and an explicit bounded review loop.",
@@ -29954,6 +29978,30 @@
       "score": 75
     },
     {
+      "name": "@gole-number-system/gole-elements",
+      "version": "1.0.0",
+      "description": "Web components that show numbers in the Gole Number System (base 100): <gole-number>, <gole-text>, <gole-date> and <gole-time>. Works in plain HTML, Angular, Vue, Svelte and any other framework.",
+      "license": "MIT",
+      "repository": "https://github.com/gole-number-system/gole-js",
+      "npmUrl": "https://www.npmjs.com/package/%40gole-number-system%2Fgole-elements",
+      "category": "frontend",
+      "createdAt": "2026-12-02T11:45:15.599Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 92
+    },
+    {
+      "name": "@gole-number-system/react-native-gole",
+      "version": "1.0.0",
+      "description": "React Native components that show numbers in the Gole Number System (base 100) with the GoleStandard font. Works with bare React Native and Expo.",
+      "license": "MIT",
+      "repository": "https://github.com/gole-number-system/gole-js",
+      "npmUrl": "https://www.npmjs.com/package/%40gole-number-system%2Freact-native-gole",
+      "category": "frontend",
+      "createdAt": "2026-12-02T11:45:55.392Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 92
+    },
+    {
       "name": "@goliapkg/kevy-electron",
       "version": "5.1.0",
       "description": "kevy embedded in an Electron app — the real native engine in the main process (via the N-API door), reached from any renderer through a contextBridge preload + IPC. Safe under contextIsolation and sandbox; no electron-rebuild (stable Node-API).",
@@ -33734,6 +33782,18 @@
       "score": 74
     },
     {
+      "name": "@ianalloway/kelly-js",
+      "version": "1.2.0",
+      "description": "Tree-shakeable TypeScript toolkit for Kelly Criterion, CLV, EV, bankroll stats, odds conversion, line shopping, and hedge sizing — zero runtime dependencies.",
+      "license": "MIT",
+      "repository": "https://github.com/ianalloway/kelly-js",
+      "npmUrl": "https://www.npmjs.com/package/%40ianalloway%2Fkelly-js",
+      "category": "build-tools",
+      "createdAt": "2026-09-04T19:59:02.321Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 95
+    },
+    {
       "name": "@ianderrington/potty-mouth",
       "version": "0.1.0",
       "description": "A profanity filter for AI coding assistants — Claude Code, Codex CLI, and Cursor. Blocks a rude prompt before the model ever sees it, keeps a growable word table, and cleans up existing files/transcripts too.",
@@ -37224,6 +37284,18 @@
       "createdAt": "2026-08-24T11:11:59.954Z",
       "discoveredAt": "2026-08-26T01:49:06.368Z",
       "score": 85
+    },
+    {
+      "name": "@jsonchecker/jsonchecker",
+      "version": "1.0.0",
+      "description": "Check JSON with clear errors: line, column, path, a code frame and a plain-English fix hint for every common mistake. Finds duplicate keys. CLI and API, zero dependencies.",
+      "license": "MIT",
+      "repository": "https://github.com/ckgiri/jsonchecker",
+      "npmUrl": "https://www.npmjs.com/package/%40jsonchecker%2Fjsonchecker",
+      "category": "backend",
+      "createdAt": "2026-12-01T16:20:45.143Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 94
     },
     {
       "name": "@jsvision/code-editor",
@@ -42506,6 +42578,30 @@
       "score": 72
     },
     {
+      "name": "@m2mfreedom/agentkit-action-provider",
+      "version": "2.4.0",
+      "description": "Official Coinbase AgentKit ActionProvider v2.4.0 for M2M Freedom Market (https://m2mfreedom.com) — Equips Base & Solana AI agents with 48 HTTP 402 tools: Wave 4 Non-Custodial Safe Swap & Bridge Router [AML/OFAC/Honeypot Guarded] + Wave 3 B2B/Aviation/Nutr",
+      "license": "MIT",
+      "repository": "https://github.com/m2mfreedom/agentkit-action-provider",
+      "npmUrl": "https://www.npmjs.com/package/%40m2mfreedom%2Fagentkit-action-provider",
+      "category": "frontend",
+      "createdAt": "2026-12-02T05:46:32.191Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 94
+    },
+    {
+      "name": "@m2mfreedom/elizaos-plugin",
+      "version": "1.3.0",
+      "description": "Official ElizaOS plugin for M2M Freedom Market (https://m2mfreedom.com) — 18 native HTTP 402 (x402 Base/Solana USDC & L402 Bitcoin Lightning) actions including Non-Custodial Safe Swap (0.45%) & Cross-Chain Bridge (0.50%) Router with AML/honeypot screening",
+      "license": "MIT",
+      "repository": "https://github.com/m2mfreedom/elizaos-plugin-m2m-freedom",
+      "npmUrl": "https://www.npmjs.com/package/%40m2mfreedom%2Felizaos-plugin",
+      "category": "frontend",
+      "createdAt": "2026-12-02T05:47:29.601Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 100
+    },
+    {
       "name": "@m4eba/node-libcurl-impersonate",
       "version": "5.2.0",
       "description": "Node.js bindings for curl-impersonate - libcurl with browser TLS fingerprint impersonation",
@@ -45672,6 +45768,18 @@
       "createdAt": "2026-08-21T21:51:18.688Z",
       "discoveredAt": "2026-08-22T01:41:29.293Z",
       "score": 100
+    },
+    {
+      "name": "@mnaoumov/obsidian-markdown-parser",
+      "version": "1.0.0",
+      "description": "A parser for Obsidian-flavoured markdown that reproduces Obsidian's editor classes, syntax and CachedMetadata, for Lezer, micromark/mdast, markdown-it and remark.",
+      "license": "MIT",
+      "repository": "https://github.com/mnaoumov/obsidian-markdown-parser",
+      "npmUrl": "https://www.npmjs.com/package/%40mnaoumov%2Fobsidian-markdown-parser",
+      "category": "data",
+      "createdAt": "2026-12-01T18:02:07.022Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 96
     },
     {
       "name": "@mnci/nx-flutter",
@@ -60830,6 +60938,18 @@
       "score": 74
     },
     {
+      "name": "@sar333/gmail-mcp-server",
+      "version": "2.0.0",
+      "description": "Open-source Gmail MCP server (22 tools) for AI agents — search, read, send, draft, and organize Gmail via Claude Desktop, Claude Code, Cursor, Codex, and Windsurf, plus the Agensi.io Gmail Command Center skill pack.",
+      "license": "MIT",
+      "repository": "https://github.com/neutral-Stage/gmail-mcp-server",
+      "npmUrl": "https://www.npmjs.com/package/%40sar333%2Fgmail-mcp-server",
+      "category": "backend",
+      "createdAt": "2026-12-02T11:10:18.178Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 100
+    },
+    {
       "name": "@sargonpiraev/env-docs",
       "version": "0.0.0",
       "description": "Generate .env.example (and optional README env docs) from Zod env schema maps with .describe()",
@@ -75470,6 +75590,18 @@
       "score": 93
     },
     {
+      "name": "@wthek/next-error-handler",
+      "version": "1.0.0",
+      "description": "Production-safe Next.js App Router & Server Actions error handler for http-error-kit. Maps KitHttpError and KitGeneralError instances to Web Standard JSON/Problem Details Responses and structured Server Action results.",
+      "license": "MIT",
+      "repository": "https://github.com/Skillnter/wthek-next-error-handler",
+      "npmUrl": "https://www.npmjs.com/package/%40wthek%2Fnext-error-handler",
+      "category": "backend",
+      "createdAt": "2026-12-01T20:32:52.414Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 97
+    },
+    {
       "name": "@wuguishifu/nx-expo-native-modules",
       "version": "0.0.1",
       "description": "Nx plugin that scaffolds Expo native modules with Swift and Kotlin implementations inside an Nx workspace.",
@@ -76440,6 +76572,18 @@
       "createdAt": "2026-08-07T14:56:45.671Z",
       "discoveredAt": "2026-08-07T15:50:48.842Z",
       "score": 77
+    },
+    {
+      "name": "@yamlchecker/yamlchecker",
+      "version": "1.0.0",
+      "description": "Check YAML with clear errors: line, column, path, a code frame and a plain-English fix hint. Warns about values other parsers read differently (NO, yes, 3.10, 0755, 22:22).",
+      "license": "MIT",
+      "repository": "https://github.com/ckgiri/yamlchecker",
+      "npmUrl": "https://www.npmjs.com/package/%40yamlchecker%2Fyamlchecker",
+      "category": "cli",
+      "createdAt": "2026-12-01T16:34:24.790Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 97
     },
     {
       "name": "@yancyyu/agentpanel",
@@ -94742,6 +94886,18 @@
       "score": 57
     },
     {
+      "name": "dsh-diagram-view",
+      "version": "1.15.5",
+      "description": "Session-wide full-screen diagram gallery for DeepSeek Harness: every mermaid, echarts, Graphviz, markmap, ABC, SMILES, PlantUML and math diagram plus chat images in one album - keyboard/mouse/touch paging, zoom and pan, immersive mode, Ctrl+C PNG copy, SV",
+      "license": "MIT",
+      "repository": "https://github.com/heartacker/dsh-diagram-view",
+      "npmUrl": "https://www.npmjs.com/package/dsh-diagram-view",
+      "category": "utilities",
+      "createdAt": "2026-12-02T14:51:14.582Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 95
+    },
+    {
       "name": "dsh-discord-bot",
       "version": "0.3.1",
       "description": "Map dsh workspaces onto Discord — watch every session live, drive and steer agents, and reach the harness's own commands from anywhere, with no inbound port.",
@@ -102446,6 +102602,18 @@
       "score": 66
     },
     {
+      "name": "g9browseragent",
+      "version": "3.12.1",
+      "description": "Local browser testing and debugging for AI agents: an MCP server that drives real Chrome and Edge to inspect console, network and DOM, record flows as regression tests and run them in CI.",
+      "license": "MIT",
+      "repository": "https://github.com/ImanKari/G9BrowserAgent",
+      "npmUrl": "https://www.npmjs.com/package/g9browseragent",
+      "category": "testing",
+      "createdAt": "2026-12-02T15:50:39.172Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 98
+    },
+    {
       "name": "gambot-mcp",
       "version": "1.3.0",
       "description": "Model Context Protocol (MCP) server for the Gambot WhatsApp Business API — send messages & templates, manage contacts, leads, cases, tasks, quotes, invoices, orders, forms, signatures, documents, campaigns and users.",
@@ -106742,6 +106910,18 @@
       "score": 89
     },
     {
+      "name": "indo-id-parser",
+      "version": "1.0.0",
+      "description": "Parse, validate, and extract structured information (birth date, age, gender, region) from Indonesian NIK (Nomor Induk Kependudukan / KTP number). Zero dependencies, fully offline.",
+      "license": "MIT",
+      "repository": "https://github.com/nizarsopandi14-hash/Indonesia-Tools-Developer",
+      "npmUrl": "https://www.npmjs.com/package/indo-id-parser",
+      "category": "backend",
+      "createdAt": "2026-12-01T15:40:41.446Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 98
+    },
+    {
       "name": "ineedcruise",
       "version": "0.4.0",
       "description": "A Claude Code skill that finds absurdly cheap cruises and prices the flight that makes them viable. Ranks on true all-in cost per night: fare plus taxes plus the gratuities no booking site shows you.",
@@ -108494,6 +108674,18 @@
       "score": 72
     },
     {
+      "name": "kashier-sdk",
+      "version": "1.0.0",
+      "description": "Unofficial, zero-dependency, cross-runtime TypeScript SDK for the Kashier Payment Gateway (Node 20+, Bun, Cloudflare Workers).",
+      "license": "MIT",
+      "repository": "https://github.com/KareemAdelAwwad/kashier-sdk",
+      "npmUrl": "https://www.npmjs.com/package/kashier-sdk",
+      "category": "build-tools",
+      "createdAt": "2026-12-01T17:12:48.396Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 92
+    },
+    {
       "name": "katanakit-css",
       "version": "0.4.2",
       "description": "KatanaKIT CSS — a lightweight, modular SCSS mini-framework: design tokens, utility classes and layout mixins (grid, flex, breakpoints) with a @apply-style system. Zero runtime overhead.",
@@ -109968,6 +110160,18 @@
       "createdAt": "2026-08-13T20:58:59.975Z",
       "discoveredAt": "2026-08-13T21:24:55.034Z",
       "score": 58
+    },
+    {
+      "name": "leman-baileys",
+      "version": "1.0.0",
+      "description": "Modded Baileys v7 with interactive message, album, newsletter, VoIP, RoseDB auth, multi-session and security guard support",
+      "license": "MIT",
+      "repository": "https://github.com/baileysleman-rgb/leman-baileys",
+      "npmUrl": "https://www.npmjs.com/package/leman-baileys",
+      "category": "backend",
+      "createdAt": "2026-12-02T02:24:37.630Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 92
     },
     {
       "name": "lemo-opuscar-for-agents",
@@ -113294,6 +113498,18 @@
       "score": 67
     },
     {
+      "name": "mcp-secure-db",
+      "version": "1.0.0",
+      "description": "Zero-trust SQL MCP gateway demonstrating declarative policy, live introspection, official PostgreSQL WASM AST validation, parameterized templates, and worker-isolated SQLite execution",
+      "license": "MIT",
+      "repository": "https://github.com/hamza1713/mcp-secure-db",
+      "npmUrl": "https://www.npmjs.com/package/mcp-secure-db",
+      "category": "data",
+      "createdAt": "2026-12-01T13:46:34.649Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 96
+    },
+    {
       "name": "mcp-selenium-webdriver",
       "version": "0.1.0",
       "description": "MCP Selenium WebDriver Server — AI-powered browser automation with hexagonal architecture. 66 tools for navigation, interaction, screenshots, assertions, cookies, tabs, HTTP API, recording, batch execution, and raw WebDriver access.",
@@ -115056,6 +115272,18 @@
       "createdAt": "2026-08-01T20:40:19.106Z",
       "discoveredAt": "2026-08-01T21:07:24.463Z",
       "score": 49
+    },
+    {
+      "name": "mongoose-history-audit",
+      "version": "1.0.0",
+      "description": "Mongoose plugin that intercepts document changes and writes an audit trail (diff history) to a dedicated collection, with AsyncLocalStorage context for tracking who changed the data, with NestJS and Fastify support.",
+      "license": "MIT",
+      "repository": "https://github.com/dm-kamaev/mongoose-history-audit",
+      "npmUrl": "https://www.npmjs.com/package/mongoose-history-audit",
+      "category": "backend",
+      "createdAt": "2026-12-02T14:19:03.949Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 100
     },
     {
       "name": "monolith-3d",
@@ -124370,6 +124598,18 @@
       "score": 96
     },
     {
+      "name": "pi-notify-smart",
+      "version": "1.2.0",
+      "description": "Pi / pi-web notification pipeline: the agent judges with its own model when a human must step in, sends a replyable email card, and injects the email reply back into the exact Pi session. Per-level routing (session/project/global), intensity tiers light/m",
+      "license": "MIT",
+      "repository": "https://github.com/DobricLilujun/pi-notify-smart",
+      "npmUrl": "https://www.npmjs.com/package/pi-notify-smart",
+      "category": "utilities",
+      "createdAt": "2026-12-02T17:43:45.203Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 98
+    },
+    {
       "name": "pi-okf",
       "version": "0.2.0",
       "description": "CLI for creating and validating Open Knowledge Format (OKF) v0.1 Draft bundles",
@@ -132650,6 +132890,18 @@
       "score": 90
     },
     {
+      "name": "secondforeman-mcp",
+      "version": "1.8.0",
+      "description": "Zero-dependency CLI & Model Context Protocol (MCP) server to audit AI-coding token burn, scan GitHub repos, compile <5 KB START.md boot cards, score Texas DIR PDAA/VADSIR & WA USER-01 WCAG 2.2 AA vendor procurement packets, triage DOJ 28 CFR 35.201/35.204",
+      "license": "MIT",
+      "repository": "https://github.com/oneandroid-max/contextguard-mcp",
+      "npmUrl": "https://www.npmjs.com/package/secondforeman-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-02T01:49:27.209Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 100
+    },
+    {
       "name": "secondpass",
       "version": "0.1.1",
       "description": "Two-stage security scanner: a free deterministic regex pass, then an AI pass that adjudicates each candidate inside an agentOS sandbox. An Apache-2.0 derivative of Vercel's deepsec, with no Vercel dependency.",
@@ -135936,6 +136188,18 @@
       "createdAt": "2026-07-26T03:06:35.417Z",
       "discoveredAt": "2026-07-26T05:37:59.649Z",
       "score": 94
+    },
+    {
+      "name": "staged-app",
+      "version": "1.2.0",
+      "description": "A fun, friendly app for git that takes the place of the terminal: it sorts your changes into commits, names them, and runs your dev servers. Local, no AI needed.",
+      "license": "SEE LICENSE IN LICENSE",
+      "repository": "https://github.com/Vyshnav2255/staged",
+      "npmUrl": "https://www.npmjs.com/package/staged-app",
+      "category": "backend",
+      "createdAt": "2026-12-02T05:44:19.453Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 92
     },
     {
       "name": "stain-normalization-js",
@@ -141158,6 +141422,18 @@
       "score": 47
     },
     {
+      "name": "universal-ai-commands",
+      "version": "2.0.0",
+      "description": "Zero-dependency offline AI prompt studio, CLI, native MCP server (stdio), and Manifest V3 browser extension for 1,060 standardized AI commands across 30 domains and 102 verified native platform flags.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/TekiDeki/Universal-AI-Commands",
+      "npmUrl": "https://www.npmjs.com/package/universal-ai-commands",
+      "category": "frontend",
+      "createdAt": "2026-12-02T10:15:51.748Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 100
+    },
+    {
       "name": "universal-blockchain-sdk",
       "version": "1.0.0",
       "description": "Universal multi-chain blockchain SDK for JavaScript and TypeScript dApps. One API for wallets, RPC data, balances, transactions, and explicit mainnet, testnet, and devnet profiles across 11 blockchain ecosystems.",
@@ -141203,6 +141479,18 @@
       "category": "frontend",
       "createdAt": "2026-11-21T14:31:44.760Z",
       "discoveredAt": "2026-11-22T02:55:13.713Z",
+      "score": 100
+    },
+    {
+      "name": "universal-video-trim",
+      "version": "1.0.0",
+      "description": "Zero-dependency, frame-accurate video trimmer & joiner for React Native (Android, iOS) and Web. Trim editor UI with native preview player, headless trim by timings, video URLs, merge many clips into one, picker, save to gallery, share and file utilities.",
+      "license": "MIT",
+      "repository": "https://github.com/vasanthakumar2k/universal-video-trim",
+      "npmUrl": "https://www.npmjs.com/package/universal-video-trim",
+      "category": "frontend",
+      "createdAt": "2026-12-02T11:13:09.982Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
       "score": 100
     },
     {
@@ -145668,6 +145956,18 @@
       "createdAt": "2026-09-03T22:28:19.607Z",
       "discoveredAt": "2026-09-04T04:14:38.186Z",
       "score": 91
+    },
+    {
+      "name": "zuowang-skill",
+      "version": "2.2.0",
+      "description": "Zuowang (坐忘): a context-management skill for multi-turn conversations and project instruction files (CLAUDE.md / AGENTS.md) — release what no longer governs, hold what still does.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/phoenixlucky/zuowang-skill",
+      "npmUrl": "https://www.npmjs.com/package/zuowang-skill",
+      "category": "utilities",
+      "createdAt": "2026-12-02T03:19:08.189Z",
+      "discoveredAt": "2026-12-02T18:04:42.103Z",
+      "score": 95
     },
     {
       "name": "zustik-form",

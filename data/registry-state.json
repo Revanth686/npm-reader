@@ -1,27 +1,47 @@
 {
   "schemaVersion": 1,
-  "lastSequence": 148942880,
-  "lastRunAt": "2026-12-01T11:38:15.229Z",
+  "lastSequence": 149354983,
+  "lastRunAt": "2026-12-02T18:04:42.103Z",
   "initializedAt": "2026-07-25T12:19:44.344Z",
   "pendingPackages": [
     {
-      "name": "@almyty/n8n-nodes-almyty",
+      "name": "@agent-om/cli",
       "attempts": 1
     },
     {
-      "name": "@nake-ui/calendar",
+      "name": "@agent-om/core",
       "attempts": 1
     },
     {
-      "name": "@nake-ui/time",
+      "name": "@agent-om/audit",
       "attempts": 1
     },
     {
-      "name": "@ohos-ports/missionlog",
+      "name": "@agent-om/react",
       "attempts": 1
     },
     {
-      "name": "@kaihacksai/khai-cvi",
+      "name": "@agent-om/devtools",
+      "attempts": 1
+    },
+    {
+      "name": "@wazootech/sparql-engine",
+      "attempts": 1
+    },
+    {
+      "name": "@wazootech/workspace",
+      "attempts": 1
+    },
+    {
+      "name": "@byatore/dsh-timeout",
+      "attempts": 1
+    },
+    {
+      "name": "@byatore/dsh-typert-protocol",
+      "attempts": 1
+    },
+    {
+      "name": "@byatore/dsh-util-crypto",
       "attempts": 1
     }
   ]
