@@ -17834,6 +17834,18 @@
       "score": 59
     },
     {
+      "name": "@diegobravov/llm-wiki-skill",
+      "version": "1.0.0",
+      "description": "Skill multi-agente (Claude Code, Codex, Antigravity, Gemini CLI, Hermes, Cursor) + CLI para crear y mantener una LLM Wiki estilo Karpathy en una bóveda Obsidian: estructura, fuentes inmutables con SHA-256, instrucciones para agentes, plantillas, plugins y",
+      "license": "MIT",
+      "repository": "https://github.com/diegobravov/llm-wiki-skill",
+      "npmUrl": "https://www.npmjs.com/package/%40diegobravov%2Fllm-wiki-skill",
+      "category": "cli",
+      "createdAt": "2026-12-03T04:12:41.816Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 100
+    },
+    {
       "name": "@dieselzhang/repo-mastery",
       "version": "2.2.1",
       "description": "Turn any open-source repository into a developer-focused mastery course — usage, architecture, key implementations, with deterministic mastery gates and spaced review. Installable as a skill for Claude Code, OpenAI Codex, and Gemini CLI.",
@@ -34574,6 +34586,18 @@
       "score": 58
     },
     {
+      "name": "@ingeniousclan/talking-avatar",
+      "version": "1.0.0",
+      "description": "Free, open-source (MIT) talking avatars for the browser: real-time lip sync for 3D avatars from any audio (TTS, voice agents, microphone), with built-in male and female avatars. No server, no API key.",
+      "license": "MIT",
+      "repository": "https://github.com/yokesh-ks/talking-avatar",
+      "npmUrl": "https://www.npmjs.com/package/%40ingeniousclan%2Ftalking-avatar",
+      "category": "frontend",
+      "createdAt": "2026-12-03T11:47:35.178Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 100
+    },
+    {
       "name": "@inis-run/ai-sdk",
       "version": "0.1.0",
       "description": "Vercel AI SDK tools for inis.run sandboxes",
@@ -44450,6 +44474,18 @@
       "score": 98
     },
     {
+      "name": "@meflyn/scrapr",
+      "version": "1.4.1",
+      "description": "Universal media extractor, link resolver, and URL unshortener for Node.js (TikTok, Instagram, YouTube, Spotify, Sfile, Safelinku, and more).",
+      "license": "MIT",
+      "repository": "https://github.com/meflynid/scrapr",
+      "npmUrl": "https://www.npmjs.com/package/%40meflyn%2Fscrapr",
+      "category": "devops",
+      "createdAt": "2026-12-03T17:11:49.837Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 94
+    },
+    {
       "name": "@megaofmegalodon/stackjs",
       "version": "1.0.0",
       "description": "A lightweight TypeScript/JavaScript library that bridges C-style structs into modern JS runtimes.",
@@ -45122,6 +45158,18 @@
       "score": 96
     },
     {
+      "name": "@mikeftv/wormsign",
+      "version": "1.0.2",
+      "description": "Find agent worms (Miasma, Mini Shai-Hulud) in a GitHub account or organization through the API only: autorun agent hooks, folderOpen tasks, hidden payloads, backdated commits and exfiltration repositories.",
+      "license": "MIT",
+      "repository": "https://github.com/MikeFTV/wormsign",
+      "npmUrl": "https://www.npmjs.com/package/%40mikeftv%2Fwormsign",
+      "category": "backend",
+      "createdAt": "2026-12-02T20:06:49.707Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 100
+    },
+    {
       "name": "@mikiguillamon/n8n-nodes-bark",
       "version": "0.1.0",
       "description": "n8n community node for Bark push notifications with guided operations and custom API requests.",
@@ -45638,6 +45686,18 @@
       "score": 91
     },
     {
+      "name": "@mkdev82/limitly",
+      "version": "1.1.0",
+      "description": "Terminal panel with the usage limits, reset timers, tokens and history of Claude Code, Codex, Antigravity, Grok and GitHub Copilot.",
+      "license": "MIT",
+      "repository": "https://github.com/MarkDev82/limitly",
+      "npmUrl": "https://www.npmjs.com/package/%40mkdev82%2Flimitly",
+      "category": "cli",
+      "createdAt": "2026-12-03T08:07:09.781Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 93
+    },
+    {
       "name": "@mkdnsite/dmint",
       "version": "1.0.0",
       "description": "Download a Mintlify docs site as a local directory of Markdown files",
@@ -45840,6 +45900,18 @@
       "createdAt": "2026-11-04T02:13:23.715Z",
       "discoveredAt": "2026-11-04T02:57:19.340Z",
       "score": 93
+    },
+    {
+      "name": "@mochi-fish/trillion-context",
+      "version": "1.0.0",
+      "description": "trillion-context: a companion-oriented fork of billion-context (https://github.com/ranxianglei/billion-context, MIT with an attribution term) — context compression for long-lived agent sessions.",
+      "license": "MIT",
+      "repository": "https://github.com/mochi-fish/trillion-context",
+      "npmUrl": "https://www.npmjs.com/package/%40mochi-fish%2Ftrillion-context",
+      "category": "backend",
+      "createdAt": "2026-12-03T16:18:03.573Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 99
     },
     {
       "name": "@modellix/modellix-plugin",
@@ -54194,6 +54266,18 @@
       "score": 35
     },
     {
+      "name": "@pemprov-bali/sso-broker-sdk",
+      "version": "1.0.0",
+      "description": "SSO Broker SDK for Bali Province applications — framework-agnostic Node.js/TypeScript SDK with adapters for Express, Fastify, Koa, Hono, NestJS, Next.js, React, Vue and popular ORMs",
+      "license": "MIT",
+      "repository": "https://github.com/uptd-pelita/sso-broker-sdk-node",
+      "npmUrl": "https://www.npmjs.com/package/%40pemprov-bali%2Fsso-broker-sdk",
+      "category": "frontend",
+      "createdAt": "2026-12-03T01:42:31.648Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 98
+    },
+    {
       "name": "@pennsieve/timeseries-zarr-reader",
       "version": "0.1.0",
       "description": "Reads pyramid Zarr v3 time-series bundles in the browser or Node.js and yields per-channel segments for rendering.",
@@ -55812,6 +55896,18 @@
       "createdAt": "2026-08-30T09:58:37.620Z",
       "discoveredAt": "2026-08-30T16:33:33.661Z",
       "score": 91
+    },
+    {
+      "name": "@privatetools/react-image-compare",
+      "version": "1.0.0",
+      "description": "A privacy-first, lightweight React before/after image comparison slider. Built for Tailwind CSS, shadcn/ui, and zero-config DX. 100% client-side.",
+      "license": "MIT",
+      "repository": "https://github.com/sikandardevbusiness/privatetools-packages",
+      "npmUrl": "https://www.npmjs.com/package/%40privatetools%2Freact-image-compare",
+      "category": "frontend",
+      "createdAt": "2026-12-03T15:40:31.961Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 94
     },
     {
       "name": "@productmind/deslop-hook",
@@ -63648,6 +63744,18 @@
       "createdAt": "2026-08-08T12:16:54.036Z",
       "discoveredAt": "2026-08-08T12:30:05.212Z",
       "score": 59
+    },
+    {
+      "name": "@smartgenie/cookie-consent",
+      "version": "1.0.0",
+      "description": "SmartGenie Cookie Consent: an ask-first cookie consent banner that holds back the scripts you mark until the visitor agrees, sends Google Consent Mode v2 and Microsoft UET consent signals, and honours Global Privacy Control and Do Not Track in every regio",
+      "license": "BSL-1.1",
+      "repository": "https://github.com/Smartgenie-ltd/SmartConsent",
+      "npmUrl": "https://www.npmjs.com/package/%40smartgenie%2Fcookie-consent",
+      "category": "utilities",
+      "createdAt": "2026-12-03T18:17:36.576Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 98
     },
     {
       "name": "@smartlyqofficial/cli",
@@ -74570,6 +74678,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/superset-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for Apache Superset, a plugin for webship-js (Playwright and Cucumber): steps that sign in, connect a database and make a dataset of a table, make a chart in Explore and read its results, read a dashboard's charts and set its fil",
+      "license": "MIT",
+      "repository": "https://github.com/webship/superset-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fsuperset-steps",
+      "category": "testing",
+      "createdAt": "2026-12-03T19:47:49.471Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/svelte-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for Svelte apps, SvelteKit first, a plugin for webship-js (Playwright and Cucumber): steps that wait for the app to take the server's page over, follow its own navigation to the end, submit its form actions with JavaScript and wi",
@@ -81470,6 +81590,30 @@
       "score": 65
     },
     {
+      "name": "alwayson-mcp",
+      "version": "3.2.0",
+      "description": "Zero-dependency companion CLI for AlwaysOn Memory: 19-client auto-detect setup, remote MCP & OAuth doctor, connectivity verify, and offline recall demo.",
+      "license": "MIT",
+      "repository": "https://github.com/Manzela/alwayson-memory-mcp",
+      "npmUrl": "https://www.npmjs.com/package/alwayson-mcp",
+      "category": "cli",
+      "createdAt": "2026-12-03T19:47:28.776Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 95
+    },
+    {
+      "name": "alwayson-memory-mcp",
+      "version": "3.2.0",
+      "description": "Zero-dependency companion CLI for AlwaysOn Memory: 19-client auto-detect setup, remote MCP & OAuth doctor, connectivity verify, and offline recall demo.",
+      "license": "MIT",
+      "repository": "https://github.com/Manzela/alwayson-memory-mcp",
+      "npmUrl": "https://www.npmjs.com/package/alwayson-memory-mcp",
+      "category": "cli",
+      "createdAt": "2026-12-03T19:47:25.538Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 95
+    },
+    {
       "name": "amarwave-react-native",
       "version": "1.0.1",
       "description": "Real-time WebSocket client for AmarWave — React Native SDK with hooks and AppState handling.",
@@ -82428,6 +82572,18 @@
       "createdAt": "2026-08-03T23:41:46.695Z",
       "discoveredAt": "2026-08-04T01:47:25.426Z",
       "score": 68
+    },
+    {
+      "name": "appsize-cli",
+      "version": "1.0.2",
+      "description": "Local-first, offline mobile app bundle size analyzer, 5-pillar diagnostic engine, zero-CDN interactive HTML treemap, and GitHub PR size-diff CLI for iOS, Android, React Native/Expo, and Flutter",
+      "license": "MIT",
+      "repository": "https://github.com/arjunrawal1/appsize",
+      "npmUrl": "https://www.npmjs.com/package/appsize-cli",
+      "category": "frontend",
+      "createdAt": "2026-12-03T20:53:14.510Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 99
     },
     {
       "name": "appskyline",
@@ -86198,6 +86354,18 @@
       "score": 90
     },
     {
+      "name": "cannbot-sift",
+      "version": "2.7.0",
+      "description": "Evaluator and compliance auditor for agent skills (CANNBot edition) - npm distribution (needs Python 3.10+; dependencies are installed on first run)",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/guixu-labs/sift",
+      "npmUrl": "https://www.npmjs.com/package/cannbot-sift",
+      "category": "devops",
+      "createdAt": "2026-12-03T03:09:04.494Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 94
+    },
+    {
       "name": "canonical-beacon",
       "version": "1.0.0",
       "description": "Check canonical tags and hreflang clusters in your built static site: missing, multiple, relative or in-body canonicals, targets that are missing, noindex or chained, and hreflang codes, self-references, return links and x-default. Text/JSON/SARIF/Markdow",
@@ -89870,6 +90038,18 @@
       "score": 79
     },
     {
+      "name": "context-sift",
+      "version": "2.7.0",
+      "description": "Evaluator and compliance auditor for agent skills - npm distribution (needs Python 3.10+; dependencies are installed on first run)",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/guixu-labs/sift",
+      "npmUrl": "https://www.npmjs.com/package/context-sift",
+      "category": "devops",
+      "createdAt": "2026-12-03T03:08:59.129Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 91
+    },
+    {
       "name": "context-xray",
       "version": "0.2.0",
       "description": "See what your agent setup costs you. Weighs the context-window tokens your MCP servers, CLAUDE.md, rules files and skills add to every request - before you type a word - across Claude Desktop, Claude Code, Cursor, Windsurf, VS Code, Zed, Cline, Roo Code,",
@@ -91692,6 +91872,18 @@
       "createdAt": "2026-08-08T06:28:32.456Z",
       "discoveredAt": "2026-08-08T06:37:23.606Z",
       "score": 53
+    },
+    {
+      "name": "danavam",
+      "version": "1.0.0",
+      "description": "One command connects Claude Code, Aider, Cursor and Continue to any AI provider (NVIDIA NIM and Groq free tiers, OpenAI, OpenRouter, Anthropic) — with a secure local proxy that lets the AI drive a real browser and your shell.",
+      "license": "MIT",
+      "repository": "https://github.com/hemant-rao/danavam",
+      "npmUrl": "https://www.npmjs.com/package/danavam",
+      "category": "testing",
+      "createdAt": "2026-12-03T19:48:18.670Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 100
     },
     {
       "name": "danmarks-nationalbank-exchange-rate",
@@ -96312,6 +96504,18 @@
       "createdAt": "2026-08-14T11:20:38.185Z",
       "discoveredAt": "2026-08-14T11:32:59.988Z",
       "score": 60
+    },
+    {
+      "name": "dsh-palette-studio",
+      "version": "1.1.0",
+      "description": "Theme studio for DeepSeek Harness: ready palettes, custom named themes, 19 UI color tokens with live preview, and a custom app logo.",
+      "license": "MIT",
+      "repository": "https://github.com/Region541981/dsh-palette-studio",
+      "npmUrl": "https://www.npmjs.com/package/dsh-palette-studio",
+      "category": "utilities",
+      "createdAt": "2026-12-03T15:42:16.450Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 93
     },
     {
       "name": "dsh-passwords",
@@ -104714,6 +104918,18 @@
       "score": 62
     },
     {
+      "name": "hardenship",
+      "version": "1.0.0",
+      "description": "Defensive source-code security scanner, release-artifact hygiene gate, and layered software hardening plugin for coding agents.",
+      "license": "MIT",
+      "repository": "https://github.com/TranHoaiPhu/hardenship",
+      "npmUrl": "https://www.npmjs.com/package/hardenship",
+      "category": "cli",
+      "createdAt": "2026-12-03T12:44:05.528Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 92
+    },
+    {
       "name": "hardyscript",
       "version": "1.5.1",
       "description": "HardyScript: JavaScript/TypeScript → COUNPRE64 / ESP32 / Arduino / STM32 / Raspberry Pi unified hardware programming compiler",
@@ -104855,6 +105071,18 @@
       "category": "cli",
       "createdAt": "2026-10-02T09:50:53.268Z",
       "discoveredAt": "2026-10-03T01:49:02.855Z",
+      "score": 92
+    },
+    {
+      "name": "haydraxbaileys",
+      "version": "1.0.0",
+      "description": "A WhatsApp Web API for Node.js: a TypeScript client for the multi-device protocol with interactive buttons, lists and carousels",
+      "license": "MIT",
+      "repository": "https://github.com/0xBx2/HaydraxBaileys",
+      "npmUrl": "https://www.npmjs.com/package/haydraxbaileys",
+      "category": "backend",
+      "createdAt": "2026-12-03T05:58:31.460Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
       "score": 92
     },
     {
@@ -105444,6 +105672,18 @@
       "createdAt": "2026-11-02T13:30:40.011Z",
       "discoveredAt": "2026-11-03T03:52:58.228Z",
       "score": 99
+    },
+    {
+      "name": "homebridge-fritzbox-smarthome",
+      "version": "2.1.0",
+      "description": "Homebridge plugin for FRITZ!Box smart home: FRITZ!DECT thermostats, smart plugs with power metering, temperature/humidity sensors, contacts, buttons and the guest WLAN.",
+      "license": "MIT",
+      "repository": "https://github.com/tteepe/homebridge-fritzbox-smarthome",
+      "npmUrl": "https://www.npmjs.com/package/homebridge-fritzbox-smarthome",
+      "category": "utilities",
+      "createdAt": "2026-12-03T12:47:08.482Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 96
     },
     {
       "name": "homebridge-gree-hvac",
@@ -110628,6 +110868,18 @@
       "createdAt": "2026-08-02T09:32:54.696Z",
       "discoveredAt": "2026-08-02T10:06:06.996Z",
       "score": 80
+    },
+    {
+      "name": "liveness-web",
+      "version": "1.0.0",
+      "description": "Face liveness detection, face enrollment and face authentication in the browser. Framework-free, runs on-device with MediaPipe, no per-check fees.",
+      "license": "MIT",
+      "repository": "https://github.com/Fegig-Tech/facescanner",
+      "npmUrl": "https://www.npmjs.com/package/liveness-web",
+      "category": "frontend",
+      "createdAt": "2026-12-03T16:33:41.173Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 94
     },
     {
       "name": "livespace-crm-mcp",
@@ -118694,6 +118946,18 @@
       "score": 94
     },
     {
+      "name": "node-printing",
+      "version": "2.0.0",
+      "description": "Manage printers and print jobs from Node.js: list queues, inspect and control jobs, print raw data, files and documents. Windows (Winspool) and Linux/macOS (CUPS).",
+      "license": "ISC",
+      "repository": "https://github.com/gorgueugr/node-printing",
+      "npmUrl": "https://www.npmjs.com/package/node-printing",
+      "category": "backend",
+      "createdAt": "2026-12-03T08:51:47.198Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 96
+    },
+    {
       "name": "node-prof-cli",
       "version": "0.1.0",
       "description": "Heap snapshots, CPU profiles, and allocation sampling of running Node.js processes, locally or over ssh, streamed to your machine. Includes a preparation guide and local summarize/diff analysis.",
@@ -123278,6 +123542,18 @@
       "score": 69
     },
     {
+      "name": "phaser-diorama",
+      "version": "1.0.0",
+      "description": "Phaser 4 plugin: tile based 2D game worlds in real 3D. 2D game logic, 3D view - FPS, dungeon crawlers, racers, platformers, RPGs. A TypeScript port of TwoPointFive for Impact, with heights, ramps, diagonal walls and dynamic lights.",
+      "license": "MIT",
+      "repository": "https://github.com/delacannon/phaser-diorama",
+      "npmUrl": "https://www.npmjs.com/package/phaser-diorama",
+      "category": "data",
+      "createdAt": "2026-12-02T21:23:53.838Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 100
+    },
+    {
       "name": "phaser-isometric",
       "version": "0.1.0",
       "description": "Isometric plugin for Phaser 4: projection, elevation-aware picking, deterministic depth ordering, O(1) culling and correct world bounds.",
@@ -126782,6 +127058,18 @@
       "score": 100
     },
     {
+      "name": "primoart-dsh-image-gen",
+      "version": "2.0.0",
+      "description": "Adds generate_image and edit_image to DeepSeek Harness: OpenAI-compatible image generation and editing, with batches, model comparisons and named provider profiles, saved into the workspace and shown in the conversation.",
+      "license": "MIT",
+      "repository": "https://github.com/artemkruchinin-alt/primoart-dsh-image-gen",
+      "npmUrl": "https://www.npmjs.com/package/primoart-dsh-image-gen",
+      "category": "utilities",
+      "createdAt": "2026-12-03T12:03:17.667Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 94
+    },
+    {
       "name": "principal-pi-skills",
       "version": "2.3.0",
       "description": "Skill framework for principal-level software engineering: seven dual-use skills (decide, architect, plan, build, review, debug, git-ops) that work unedited as loaded skills or as subagent system prompts.",
@@ -129144,6 +129432,18 @@
       "createdAt": "2026-11-15T17:43:10.648Z",
       "discoveredAt": "2026-11-16T02:38:58.158Z",
       "score": 95
+    },
+    {
+      "name": "react-native-liveness",
+      "version": "1.0.0",
+      "description": "Face liveness detection, face enrollment and face authentication for React Native and Expo. On-device, lightweight, no per-check fees.",
+      "license": "MIT",
+      "repository": "https://github.com/Fegig-Tech/facescanner",
+      "npmUrl": "https://www.npmjs.com/package/react-native-liveness",
+      "category": "frontend",
+      "createdAt": "2026-12-03T16:31:20.995Z",
+      "discoveredAt": "2026-12-03T22:02:07.367Z",
+      "score": 93
     },
     {
       "name": "react-native-loading-kit",

@@ -1,47 +1,23 @@
 {
   "schemaVersion": 1,
-  "lastSequence": 149354983,
-  "lastRunAt": "2026-12-02T18:04:42.103Z",
+  "lastSequence": 149744471,
+  "lastRunAt": "2026-12-03T22:02:07.367Z",
   "initializedAt": "2026-07-25T12:19:44.344Z",
   "pendingPackages": [
     {
-      "name": "@agent-om/cli",
+      "name": "@zipprpay/agent-sdk",
       "attempts": 1
     },
     {
-      "name": "@agent-om/core",
+      "name": "@anfa-solutions/gema",
       "attempts": 1
     },
     {
-      "name": "@agent-om/audit",
+      "name": "@ieasybooks/faqieh",
       "attempts": 1
     },
     {
-      "name": "@agent-om/react",
-      "attempts": 1
-    },
-    {
-      "name": "@agent-om/devtools",
-      "attempts": 1
-    },
-    {
-      "name": "@wazootech/sparql-engine",
-      "attempts": 1
-    },
-    {
-      "name": "@wazootech/workspace",
-      "attempts": 1
-    },
-    {
-      "name": "@byatore/dsh-timeout",
-      "attempts": 1
-    },
-    {
-      "name": "@byatore/dsh-typert-protocol",
-      "attempts": 1
-    },
-    {
-      "name": "@byatore/dsh-util-crypto",
+      "name": "@acedatacloud/gemini-openclaw",
       "attempts": 1
     }
   ]
