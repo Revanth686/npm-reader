@@ -398,6 +398,18 @@
       "score": 84
     },
     {
+      "name": "@1claw/inject",
+      "version": "1.4.1",
+      "description": "Sign in to websites from an AI agent with the password held in a 1Claw vault and typed by 1Claw Browser Bridge. A Claude Desktop extension (MCP server) plus a terminal demo.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/1clawAI/1claw-inject",
+      "npmUrl": "https://www.npmjs.com/package/%401claw%2Finject",
+      "category": "frontend",
+      "createdAt": "2026-12-04T00:06:46.886Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 95
+    },
+    {
       "name": "@1jehuang/jcode-sdk",
       "version": "1.0.1",
       "description": "TypeScript SDK for the jcode harness API (protocol v1)",
@@ -10658,6 +10670,18 @@
       "score": 88
     },
     {
+      "name": "@brahimelghalawi/litha-coffee-loader",
+      "version": "1.0.0",
+      "description": "Indicateur de chargement animé : une machine à café Litha Espresso remplit un verre de café dans une fenêtre modale accessible. Web Component sans dépendance, wrap(promise) en une ligne.",
+      "license": "MIT",
+      "repository": "https://github.com/brahimelghalawi/Litha-Espresso-Chartres",
+      "npmUrl": "https://www.npmjs.com/package/%40brahimelghalawi%2Flitha-coffee-loader",
+      "category": "build-tools",
+      "createdAt": "2026-12-04T05:40:53.006Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 98
+    },
+    {
       "name": "@brainchop/mindgrab",
       "version": "0.1.20260813",
       "description": "Browser MeshNet brain segmentation (MindGrab skull stripping, 18-class parcellation) on WebGPU, with WebGL2 and threaded-CPU fallbacks",
@@ -12540,6 +12564,18 @@
       "createdAt": "2026-08-15T12:16:00.520Z",
       "discoveredAt": "2026-08-15T12:57:12.648Z",
       "score": 82
+    },
+    {
+      "name": "@cdevau01/litha-coffee-loader",
+      "version": "1.0.0",
+      "description": "Loader modal animé : une machine Litha Espresso remplit une tasse pendant vos chargements. Sans dépendance, indépendant du framework, accessible.",
+      "license": "MIT",
+      "repository": "https://github.com/CarrouselNight/nuitinfo-2026",
+      "npmUrl": "https://www.npmjs.com/package/%40cdevau01%2Flitha-coffee-loader",
+      "category": "frontend",
+      "createdAt": "2026-12-04T02:06:18.221Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 94
     },
     {
       "name": "@cdxgen/cdxgen",
@@ -30782,6 +30818,18 @@
       "score": 74
     },
     {
+      "name": "@h2loop/ultracode",
+      "version": "1.0.0",
+      "description": "Ultracode for Hydron: UltraCode-style workflow discipline (role agents, slash commands, fusion panels, verification gates, workflow state), ported from the OpenUltraCode opencode add-on",
+      "license": "MIT",
+      "repository": "https://github.com/h2loop/hydron-ultracode-plugin",
+      "npmUrl": "https://www.npmjs.com/package/%40h2loop%2Fultracode",
+      "category": "devops",
+      "createdAt": "2026-12-04T10:10:03.515Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 90
+    },
+    {
       "name": "@hablala/client",
       "version": "0.1.0",
       "description": "SDK headless de Hablalá — cliente tipado de la Data API + helpers de loader para React Router.",
@@ -41474,6 +41522,18 @@
       "score": 89
     },
     {
+      "name": "@logludo/sdk",
+      "version": "1.0.0",
+      "description": "Zero-dependency JavaScript and TypeScript telemetry SDK for HTML5, Canvas, WebGL, and web game frameworks (Phaser, PixiJS, Three.js, KAPLAY, Vanilla JS).",
+      "license": "SEE LICENSE IN LICENSE",
+      "repository": "https://github.com/Logludo/JavascriptSDK",
+      "npmUrl": "https://www.npmjs.com/package/%40logludo%2Fsdk",
+      "category": "build-tools",
+      "createdAt": "2026-12-04T00:53:25.009Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 95
+    },
+    {
       "name": "@lokalise/load-testing-utils",
       "version": "1.0.0",
       "description": "Building blocks for a local load-test stack: bring up a service with its datastores and fakes, run k6 against it, report what the run cost, and tear it all down again.",
@@ -43920,6 +43980,30 @@
       "createdAt": "2026-08-10T21:45:10.220Z",
       "discoveredAt": "2026-08-10T22:28:01.795Z",
       "score": 62
+    },
+    {
+      "name": "@material-symbols-dynamic/elements",
+      "version": "1.0.0",
+      "description": "<material-symbol> web component (Angular, Lit, plain HTML, any framework) for Material Symbols rendered on the fly as inline SVG, with every variable-font axis (fill, weight, grade, optical size) as a prop. No icon font, no pre-rendered SVGs; only the ico",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/JorisAerts/material-symbols-dynamic",
+      "npmUrl": "https://www.npmjs.com/package/%40material-symbols-dynamic%2Felements",
+      "category": "frontend",
+      "createdAt": "2026-12-04T08:30:03.906Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 100
+    },
+    {
+      "name": "@material-symbols-dynamic/vue",
+      "version": "1.0.0",
+      "description": "Vue 3 component and plugin (<MaterialSymbol>, createSymbol) for Material Symbols rendered on the fly as inline SVG, with every variable-font axis (fill, weight, grade, optical size) as a prop. No icon font, no pre-rendered SVGs; only the icons you import",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/JorisAerts/material-symbols-dynamic",
+      "npmUrl": "https://www.npmjs.com/package/%40material-symbols-dynamic%2Fvue",
+      "category": "frontend",
+      "createdAt": "2026-12-04T08:30:22.305Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 94
     },
     {
       "name": "@matfsw/docusaurus-plantuml-plugin",
@@ -51564,6 +51648,18 @@
       "createdAt": "2026-08-08T08:06:04.139Z",
       "discoveredAt": "2026-08-08T08:30:12.394Z",
       "score": 50
+    },
+    {
+      "name": "@omdixit23/ucode",
+      "version": "1.69.0",
+      "description": "Free, open-source AI coding agent for your terminal: builds whole apps in about a minute with no key and no setup, edits real code, checks and fixes its own work.",
+      "license": "AGPL-3.0-only",
+      "repository": "https://github.com/omdixit23/ucode-agent",
+      "npmUrl": "https://www.npmjs.com/package/%40omdixit23%2Fucode",
+      "category": "build-tools",
+      "createdAt": "2026-12-04T05:50:19.983Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 96
     },
     {
       "name": "@omegas/continuity",
@@ -72362,6 +72458,18 @@
       "score": 100
     },
     {
+      "name": "@vellum-pdf/core",
+      "version": "1.0.0",
+      "description": "Vellum — Zero-dependency browser-native HTML/CSS-to-PDF vector compiler with optional HarfBuzzJS and WOFF2 WASM adapters",
+      "license": "MIT",
+      "repository": "https://github.com/karnaerrande/vellum-pdf",
+      "npmUrl": "https://www.npmjs.com/package/%40vellum-pdf%2Fcore",
+      "category": "frontend",
+      "createdAt": "2026-12-03T22:15:16.293Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 92
+    },
+    {
       "name": "@venespana/opencode-vision",
       "version": "0.1.1",
       "description": "OpenCode plugin: vision for text-only models — intercepts pasted images, materializes to disk, routes to a VisionBackend, injects description back into chat context.",
@@ -74390,6 +74498,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/espocrm-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for EspoCRM, the open-source CRM, a pack for webship-js (Playwright and Cucumber): logging in and its refusal, the cases, one case with its stream posts, status, assignee and teams, the list and the search, and what a user outsid",
+      "license": "MIT",
+      "repository": "https://github.com/webship/espocrm-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fespocrm-steps",
+      "category": "testing",
+      "createdAt": "2026-12-04T06:54:37.913Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/filament-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for admin panels built on a Laravel app, a plugin for webship-js (Playwright and Cucumber): the panel's navigation, its pages and breadcrumbs, the dashboard widgets (stats, charts, tables), the tables of its resources (search, so",
@@ -74555,6 +74675,18 @@
       "category": "testing",
       "createdAt": "2026-11-25T09:31:04.558Z",
       "discoveredAt": "2026-11-26T04:49:09.670Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/osticket-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for osTicket, the open-source helpdesk ticket system, a pack for webship-js (Playwright and Cucumber): the client portal (opening a ticket, the client's tickets, a reply), the staff panel (logging in and its refusal, a ticket's r",
+      "license": "MIT",
+      "repository": "https://github.com/webship/osticket-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fosticket-steps",
+      "category": "testing",
+      "createdAt": "2026-12-04T02:22:29.619Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
       "score": 100
     },
     {
@@ -82478,6 +82610,18 @@
       "score": 84
     },
     {
+      "name": "app-taste",
+      "version": "0.1.0",
+      "description": "An agent skill that makes coding agents build app screens (dashboards, settings, tables, forms, states) that look designed, plus a Playwright checker that screenshots the result and reports what to fix.",
+      "license": "MIT",
+      "repository": "https://github.com/boscofoulsham/app-taste",
+      "npmUrl": "https://www.npmjs.com/package/app-taste",
+      "category": "testing",
+      "createdAt": "2026-12-03T23:03:42.283Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 90
+    },
+    {
       "name": "appblocklist",
       "version": "1.0.0",
       "description": "Node.js client for the AppBlockList App Lookup API: categorize any iOS or Android app by bundle ID, App Store ID or package name into 58 filtering categories, with age rating, genre and IAB category, for MDM app blocklists on school and business devices.",
@@ -85284,6 +85428,18 @@
       "createdAt": "2026-08-24T10:19:40.920Z",
       "discoveredAt": "2026-09-10T04:21:18.603Z",
       "score": 94
+    },
+    {
+      "name": "bouchra-litha-espresso-loader",
+      "version": "1.0.0",
+      "description": "Loader modal accessible : une machine Litha Espresso remplit un verre de café au rythme du chargement, en mode indéterminé ou en progression réelle. Sans dépendance.",
+      "license": "MIT",
+      "repository": "https://github.com/bouchra-moulay/bouchra-litha-espresso-loader",
+      "npmUrl": "https://www.npmjs.com/package/bouchra-litha-espresso-loader",
+      "category": "utilities",
+      "createdAt": "2026-12-03T23:35:03.903Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 90
     },
     {
       "name": "bounty-shield",
@@ -91814,6 +91970,18 @@
       "score": 90
     },
     {
+      "name": "daigram",
+      "version": "0.1.0",
+      "description": "Whiteboard for humans and AI agents, drawing on the same live canvas: each sees, comments on and refines the other's work. CLI, MCP server and agent skill with auto-layout, arrow routing, layout checks and a built-in AI chat.",
+      "license": "AGPL-3.0-only AND MIT",
+      "repository": "https://github.com/joshuakosasih/dAIgram",
+      "npmUrl": "https://www.npmjs.com/package/daigram",
+      "category": "backend",
+      "createdAt": "2026-12-04T05:55:13.785Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 90
+    },
+    {
       "name": "daily-react-native-player",
       "version": "0.1.0",
       "description": "Edge-native Expo background audio — TTS playlists, music queues, lock screen, HLS, silence tracks, ambient dual-audio. MIT. Built for Daily Bible.",
@@ -92784,6 +92952,18 @@
       "createdAt": "2026-09-03T08:23:53.540Z",
       "discoveredAt": "2026-09-03T16:18:01.109Z",
       "score": 93
+    },
+    {
+      "name": "desktop-control-nexus",
+      "version": "1.4.1",
+      "description": "Zero-telemetry native Windows MCP server (34 tools): SHA-256 surgical edits, UTF-8 PowerShell, native GUI screen/mouse/keyboard control, winget app management, idle auto-offline & human verification.",
+      "license": "MIT",
+      "repository": "https://github.com/isaiasmariano148-eng/DesktopControlNexus",
+      "npmUrl": "https://www.npmjs.com/package/desktop-control-nexus",
+      "category": "backend",
+      "createdAt": "2026-12-04T02:32:08.292Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 96
     },
     {
       "name": "desktop-destroyer",
@@ -94764,6 +94944,18 @@
       "createdAt": "2026-08-15T08:47:35.689Z",
       "discoveredAt": "2026-08-15T08:48:16.876Z",
       "score": 40
+    },
+    {
+      "name": "dsh-cloud-recover",
+      "version": "0.1.0",
+      "description": "DeepSeek Harness plugin — daily content-addressed snapshots of ~/.dsh (sessions, storages, plugin roster) with a manual backup button, a sidebar page (local + cloud snapshot lists, settings, one-click restore) and encrypted off-site upload to your own SSH",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/MCviseron/dsh-cloud-recover",
+      "npmUrl": "https://www.npmjs.com/package/dsh-cloud-recover",
+      "category": "cli",
+      "createdAt": "2026-12-04T07:00:55.716Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 90
     },
     {
       "name": "dsh-code-highlight",
@@ -109994,6 +110186,18 @@
       "score": 94
     },
     {
+      "name": "lang.js-next",
+      "version": "1.0.0",
+      "description": "Laravel-compatible translations for JavaScript and TypeScript: same lang files format, placeholders, pluralization and fallback rules, with typed keys and a static facade.",
+      "license": "MIT",
+      "repository": "https://github.com/xaamin/lang.js-next",
+      "npmUrl": "https://www.npmjs.com/package/lang.js-next",
+      "category": "frontend",
+      "createdAt": "2026-12-04T04:57:51.872Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 97
+    },
+    {
       "name": "langchain-lyceum",
       "version": "0.1.0",
       "description": "Drop-in token compression for LangChain.js agents — wrap your tools and The Lyceum dedupes repeated reads, caps runaway output, and strips machine noise before it burns your context window.",
@@ -110832,6 +111036,18 @@
       "createdAt": "2026-09-26T16:09:52.788Z",
       "discoveredAt": "2026-09-26T16:14:56.782Z",
       "score": 89
+    },
+    {
+      "name": "litha-coffee-machine-loader",
+      "version": "1.0.0",
+      "description": "Modale de chargement accessible : une machine à café Litha Espresso remplit un verre au rythme de votre progression réelle. Zéro dépendance, Web Component inclus.",
+      "license": "MIT",
+      "repository": "https://github.com/Les-K-Lopards/NuitInfo2026",
+      "npmUrl": "https://www.npmjs.com/package/litha-coffee-machine-loader",
+      "category": "frontend",
+      "createdAt": "2026-12-03T22:44:43.235Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 96
     },
     {
       "name": "lithic-sdk",
@@ -115992,6 +116208,18 @@
       "createdAt": "2026-09-04T08:40:37.504Z",
       "discoveredAt": "2026-09-05T04:10:45.685Z",
       "score": 100
+    },
+    {
+      "name": "mutantgate",
+      "version": "1.0.0",
+      "description": "Diff-scoped mutation testing for pull requests and coding agents: score only the lines that changed, then hand the surviving mutants to Claude Code, Cursor or Codex over MCP.",
+      "license": "MIT",
+      "repository": "https://github.com/luckystore1/mutantgate",
+      "npmUrl": "https://www.npmjs.com/package/mutantgate",
+      "category": "testing",
+      "createdAt": "2026-12-04T08:44:34.859Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 91
     },
     {
       "name": "mutex-core",
@@ -127298,6 +127526,18 @@
       "score": 84
     },
     {
+      "name": "prompt-distill-skill",
+      "version": "1.12.4",
+      "description": "Auto-translate and compress Thai & non-English prompts into crisp technical English via lite sub-process models for Claude Code, Antigravity (agy), OpenCode, Codex CLI, Qwen CLI, and DeepSeek Harness.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/sufarwee/prompt-distill",
+      "npmUrl": "https://www.npmjs.com/package/prompt-distill-skill",
+      "category": "cli",
+      "createdAt": "2026-12-03T23:37:11.133Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 91
+    },
+    {
       "name": "prompt2md-skill",
       "version": "0.1.1",
       "description": "Install the /prompt2md agent skill: convert messy prompts and documents into token-optimized, layout-aware Markdown with an honest token report.",
@@ -127812,6 +128052,18 @@
       "createdAt": "2026-07-28T05:48:35.092Z",
       "discoveredAt": "2026-07-28T07:36:08.272Z",
       "score": 80
+    },
+    {
+      "name": "qa-sweep",
+      "version": "1.0.0",
+      "description": "Evidence-first QA for web apps in real browsers: responsive layout across phone, tablet and desktop in Chromium and WebKit, interaction states, accessibility (axe-core WCAG 2.2 + probes axe cannot do), Core Web Vitals, SEO, security headers, broken links,",
+      "license": "MIT",
+      "repository": "https://github.com/matheusbgodoi/qa-sweep",
+      "npmUrl": "https://www.npmjs.com/package/qa-sweep",
+      "category": "testing",
+      "createdAt": "2026-12-04T00:35:31.766Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 100
     },
     {
       "name": "qahera-ui",
@@ -130694,6 +130946,18 @@
       "score": 61
     },
     {
+      "name": "rehype-mkdocs-material-tabs",
+      "version": "1.0.0",
+      "description": "A Rehype plugin that converts MkDocs Material content tabs into interactive, CSS-only tabs compatible with Astro Starlight, without modifying existing Markdown files or requiring MDX.",
+      "license": "MIT",
+      "repository": "https://github.com/lmeryfulbert/rehype-mkdocs-material-tabs",
+      "npmUrl": "https://www.npmjs.com/package/rehype-mkdocs-material-tabs",
+      "category": "frontend",
+      "createdAt": "2026-12-04T05:00:07.844Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 98
+    },
+    {
       "name": "reifyui",
       "version": "0.1.0",
       "description": "The open-source rendering & interaction layer for agentic applications. Stream and render any agent's output as polished, application-native UI — model-agnostic, framework-agnostic, design-system-native. The foundation for building generative-UI and agent",
@@ -132492,6 +132756,18 @@
       "createdAt": "2026-11-04T10:32:01.819Z",
       "discoveredAt": "2026-11-05T03:20:33.640Z",
       "score": 92
+    },
+    {
+      "name": "safari-background-mcp",
+      "version": "2.0.0",
+      "description": "MCP server that drives your real Safari (with your logins) entirely in the background: never steals focus, fast persistent bridge, context-frugal output.",
+      "license": "MIT",
+      "repository": "https://github.com/AlexZai007/safari-background-mcp",
+      "npmUrl": "https://www.npmjs.com/package/safari-background-mcp",
+      "category": "frontend",
+      "createdAt": "2026-12-04T11:03:12.154Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 95
     },
     {
       "name": "safe-fetch-mcp-server",
@@ -142358,6 +142634,18 @@
       "score": 74
     },
     {
+      "name": "vellum-pdf",
+      "version": "1.0.0",
+      "description": "Vellum — Zero-dependency browser-native HTML/CSS-to-PDF vector compiler with optional HarfBuzzJS and WOFF2 WASM adapters",
+      "license": "MIT",
+      "repository": "https://github.com/karnaerrande/vellum-pdf",
+      "npmUrl": "https://www.npmjs.com/package/vellum-pdf",
+      "category": "frontend",
+      "createdAt": "2026-12-03T22:15:55.058Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 92
+    },
+    {
       "name": "vellumup-init",
       "version": "1.0.0",
       "description": "Scaffold a complete VellumUp-powered blog (webhook route, pages, components, SQL) into your Next.js project with one command.",
@@ -145812,6 +146100,18 @@
       "createdAt": "2026-08-14T11:15:07.020Z",
       "discoveredAt": "2026-08-14T11:32:59.988Z",
       "score": 82
+    },
+    {
+      "name": "zahan-baileys",
+      "version": "1.0.0",
+      "description": "Zahan Baileys — a modern WhatsApp Multi-Device library for Node.js with an integrated MessageBuilder, interactive messages, channels and VoIP support. Maintained by SAHAN OFC in Sri Lanka.",
+      "license": "MIT",
+      "repository": "https://github.com/Shan-droid770/zahan-baileys",
+      "npmUrl": "https://www.npmjs.com/package/zahan-baileys",
+      "category": "backend",
+      "createdAt": "2026-12-04T10:34:39.100Z",
+      "discoveredAt": "2026-12-04T11:28:37.039Z",
+      "score": 98
     },
     {
       "name": "zalo-api-sdk",
