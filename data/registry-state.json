@@ -1,11 +1,43 @@
 {
   "schemaVersion": 1,
-  "lastSequence": 149896285,
-  "lastRunAt": "2026-12-04T11:28:37.039Z",
+  "lastSequence": 150100614,
+  "lastRunAt": "2026-12-05T04:09:58.048Z",
   "initializedAt": "2026-07-25T12:19:44.344Z",
   "pendingPackages": [
     {
-      "name": "@ohos-ports/can-connect",
+      "name": "@gatecast/native-postgres",
+      "attempts": 1
+    },
+    {
+      "name": "@gatecast/native-sns-darwin-arm64",
+      "attempts": 1
+    },
+    {
+      "name": "@gatecast/native-sns-darwin-x64",
+      "attempts": 1
+    },
+    {
+      "name": "@gatecast/native-sns-linux-arm64-gnu",
+      "attempts": 1
+    },
+    {
+      "name": "@gatecast/native-sns-linux-arm64-musl",
+      "attempts": 1
+    },
+    {
+      "name": "@gatecast/native-sns-linux-x64-gnu",
+      "attempts": 1
+    },
+    {
+      "name": "@gatecast/native-sns-linux-x64-musl",
+      "attempts": 1
+    },
+    {
+      "name": "@gatecast/native-sns",
+      "attempts": 1
+    },
+    {
+      "name": "@uiid/ai",
       "attempts": 1
     }
   ]

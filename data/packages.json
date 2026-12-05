@@ -8126,6 +8126,30 @@
       "score": 85
     },
     {
+      "name": "@avifen/agentsys",
+      "version": "6.1.1",
+      "description": "A modular runtime and orchestration system for AI agents - works with Claude Code, OpenCode, and Codex CLI",
+      "license": "MIT",
+      "repository": "https://github.com/agent-sh/agentsys",
+      "npmUrl": "https://www.npmjs.com/package/%40avifen%2Fagentsys",
+      "category": "cli",
+      "createdAt": "2026-12-04T16:18:02.959Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 90
+    },
+    {
+      "name": "@avifen/computer-use-linux",
+      "version": "0.7.67",
+      "description": "Native Linux desktop control for AI agents (MCP server, Pi tools, and CLI): semantic AT-SPI accessibility trees, screenshots, compositor window targeting, Wayland/X11 input, and an on-screen activity indicator.",
+      "license": "MIT",
+      "repository": "https://github.com/agent-sh/computer-use-linux",
+      "npmUrl": "https://www.npmjs.com/package/%40avifen%2Fcomputer-use-linux",
+      "category": "backend",
+      "createdAt": "2026-12-04T16:01:57.267Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 88
+    },
+    {
       "name": "@avsbhq/flags-adapter",
       "version": "1.0.2",
       "description": "A vs B adapter for the Flags SDK: evaluate A vs B feature flags and experiments from flag declarations, with server-side exposure tracking.",
@@ -38582,6 +38606,42 @@
       "score": 79
     },
     {
+      "name": "@kitze/auth-utils",
+      "version": "0.1.0",
+      "description": "Zero-dependency TypeScript auth & security utilities: 60s/5-hr verification email resend limiter, open-redirect-proof post-auth redirect sanitizer, credential/PII error redactor, and auth error code message mapping.",
+      "license": "MIT",
+      "repository": "https://github.com/kitze/kitze-auth-utils",
+      "npmUrl": "https://www.npmjs.com/package/%40kitze%2Fauth-utils",
+      "category": "build-tools",
+      "createdAt": "2026-12-04T19:43:55.368Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 90
+    },
+    {
+      "name": "@kitze/cookie-consent",
+      "version": "0.1.0",
+      "description": "Framework-agnostic GDPR 3-state cookie consent engine and React UI with cookieless-until-opt-in PostHog transitions, DNT/GPC enforcement, bot suppression, and token-safe analytics sanitization.",
+      "license": "MIT",
+      "repository": "https://github.com/kitze/kitze-cookie-consent",
+      "npmUrl": "https://www.npmjs.com/package/%40kitze%2Fcookie-consent",
+      "category": "frontend",
+      "createdAt": "2026-12-04T19:43:25.350Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 89
+    },
+    {
+      "name": "@kitze/secret-box",
+      "version": "0.1.0",
+      "description": "Zero-dependency Node.js AES-256-GCM + HKDF-SHA256 sealed secret box (v1.<iv>.<tag>.<ciphertext>), key rotation helpers, and storage-agnostic UserSecretsManager. Wire-compatible with laravel-rust-user-secrets.",
+      "license": "MIT",
+      "repository": "https://github.com/kitze/kitze-secret-box",
+      "npmUrl": "https://www.npmjs.com/package/%40kitze%2Fsecret-box",
+      "category": "build-tools",
+      "createdAt": "2026-12-04T19:43:50.828Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 90
+    },
+    {
       "name": "@kivimedia/kmhub",
       "version": "2.0.0",
       "description": "KM Hub Terminal Mode. Installs the KM Hub MCP connector into your own Claude Code on your own machine, and ships the kmhub CLI that registers, updates and diagnoses it.",
@@ -62702,6 +62762,18 @@
       "score": 89
     },
     {
+      "name": "@shop2topup/sdk",
+      "version": "1.0.0",
+      "description": "Official Node.js / TypeScript SDK for the Shop2Topup Reseller API: game top-ups and gift cards, with safe retries, a price guard and webhook verification.",
+      "license": "MIT",
+      "repository": "https://github.com/shop2topup/sdk-node",
+      "npmUrl": "https://www.npmjs.com/package/%40shop2topup%2Fsdk",
+      "category": "backend",
+      "createdAt": "2026-12-04T13:55:23.255Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 89
+    },
+    {
       "name": "@shopeasy/knowledge",
       "version": "0.1.0",
       "description": "Gerencia a base de conhecimento (Markdown) do ShopEasy e monta o melhor contexto textual possível para enviar a uma IA sem RAG/vetores.",
@@ -74546,6 +74618,30 @@
       "score": 98
     },
     {
+      "name": "@webship-js/jekyll-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for static sites built with Jekyll, a plugin for webship-js (Playwright and Cucumber): steps for what a Jekyll site publishes — its post listing and pager, a post opened and its date, the drafts, future posts and unpublished post",
+      "license": "MIT",
+      "repository": "https://github.com/webship/jekyll-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fjekyll-steps",
+      "category": "testing",
+      "createdAt": "2026-12-05T00:47:42.596Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/jellyfin-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for the Jellyfin media server, a plugin for webship-js (Playwright and Cucumber): steps that sign in as the admin or as an account a scenario makes, find libraries, open movies and albums, play a video and a track and check they",
+      "license": "MIT",
+      "repository": "https://github.com/webship/jellyfin-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fjellyfin-steps",
+      "category": "testing",
+      "createdAt": "2026-12-04T15:03:00.525Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/kanboard-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for Kanboard, the open-source Kanban project management software, a pack for webship-js (Playwright and Cucumber): logging in and out and its refusal, a project's board and who may open it, its columns and its list, one task (ope",
@@ -74747,6 +74843,18 @@
       "category": "testing",
       "createdAt": "2026-11-14T13:53:37.125Z",
       "discoveredAt": "2026-11-15T02:29:05.746Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/rails-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for Ruby on Rails apps, a plugin for webship-js (Playwright and Cucumber): steps for the conventions of a Rails app — users made and removed through the app's own console, signing in and out with its authentication generator, a s",
+      "license": "MIT",
+      "repository": "https://github.com/webship/rails-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Frails-steps",
+      "category": "testing",
+      "createdAt": "2026-12-04T23:09:51.506Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
       "score": 100
     },
     {
@@ -76607,6 +76715,18 @@
       "category": "frontend",
       "createdAt": "2026-07-31T13:23:17.795Z",
       "discoveredAt": "2026-07-31T13:45:05.804Z",
+      "score": 90
+    },
+    {
+      "name": "@xtandard/permissions",
+      "version": "0.1.0",
+      "description": "Embeddable permissions service as a library: a typed catalog of roles and assignable permissions in code, per-subject grants in any storage, synchronous checks, an admin panel, React hooks and auth-library integrations.",
+      "license": "MIT",
+      "repository": "https://github.com/xantiagoma/xtandard-permissions",
+      "npmUrl": "https://www.npmjs.com/package/%40xtandard%2Fpermissions",
+      "category": "frontend",
+      "createdAt": "2026-12-05T03:56:42.380Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
       "score": 90
     },
     {
@@ -96998,6 +97118,18 @@
       "score": 93
     },
     {
+      "name": "dsh-plugin-obsidian",
+      "version": "1.0.0",
+      "description": "DSH plugin for Obsidian vaults: frontmatter-aware search, wikilink graph, backlinks, note read/write, index generation, right-panel tree, drag-to-reference, and GitHub sync.",
+      "license": "MIT",
+      "repository": "https://github.com/Tiankeng12279/dsh-plugin-obsidian",
+      "npmUrl": "https://www.npmjs.com/package/dsh-plugin-obsidian",
+      "category": "utilities",
+      "createdAt": "2026-12-04T19:27:08.791Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 97
+    },
+    {
       "name": "dsh-plugin-open-app",
       "version": "0.1.0",
       "description": "Brings open-mcp-apps into DeepSeek Harness (dsh): an Apps section in the sidebar, one container per app with its own workspace and conversation, an agent-presence strip under the app, and inline app rendering for MCP tool calls.",
@@ -104210,6 +104342,18 @@
       "score": 92
     },
     {
+      "name": "glyphguard",
+      "version": "1.0.1",
+      "description": "Catch hidden instructions aimed at AI agents (invisible Unicode, bidi tricks, look-alike letters, hidden comments) before your agent reads them. Zero dependencies, offline, CI-ready.",
+      "license": "MIT",
+      "repository": "https://github.com/Sanchit-hub/glyphguard",
+      "npmUrl": "https://www.npmjs.com/package/glyphguard",
+      "category": "devops",
+      "createdAt": "2026-12-04T16:08:47.511Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 98
+    },
+    {
       "name": "glyphlint",
       "version": "0.1.0",
       "description": "Accessibility scanner for defects caused by writing systems. Runs axe-core, then adds a script-aware rule layer on top.",
@@ -108134,6 +108278,18 @@
       "score": 56
     },
     {
+      "name": "itermoth",
+      "version": "0.1.0",
+      "description": "Spec exact iterator helpers polyfill and ponyfill: ES2025 map, filter, take, drop, flatMap, reduce and more, plus Iterator.from and Iterator.concat, as tiny standalone functions. Native when present.",
+      "license": "MIT",
+      "repository": "https://github.com/kwy404/itermoth",
+      "npmUrl": "https://www.npmjs.com/package/itermoth",
+      "category": "utilities",
+      "createdAt": "2026-12-04T17:57:37.647Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 89
+    },
+    {
       "name": "iterola",
       "version": "1.1.0",
       "description": "Iterola CLI — manage clients, services, and appointments of your business from the terminal",
@@ -109619,6 +109775,30 @@
       "category": "testing",
       "createdAt": "2026-11-29T18:24:28.634Z",
       "discoveredAt": "2026-11-30T04:03:22.354Z",
+      "score": 90
+    },
+    {
+      "name": "kiosko-plugin-prices",
+      "version": "0.1.0",
+      "description": "A watch on the prices of products in online shops: paste a product's link and the panel shows its price, how it moved, its lowest in 30 and 90 days and a chart of its history, and tells you when it falls to your target, drops sharply or is back in stock.",
+      "license": "MIT",
+      "repository": "https://github.com/kiosko-lcd/kiosko-plugin-prices",
+      "npmUrl": "https://www.npmjs.com/package/kiosko-plugin-prices",
+      "category": "utilities",
+      "createdAt": "2026-12-04T18:29:24.738Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 90
+    },
+    {
+      "name": "kiosko-plugin-telegram",
+      "version": "0.1.0",
+      "description": "Telegram channels and chats on the panel: the latest posts of public channels (deal channels such as Chollometro, news, announcements) and, with a bot of yours, the messages of the groups and chats it is in. Filtered by your keywords, with the price picke",
+      "license": "MIT",
+      "repository": "https://github.com/kiosko-lcd/kiosko-plugin-telegram",
+      "npmUrl": "https://www.npmjs.com/package/kiosko-plugin-telegram",
+      "category": "testing",
+      "createdAt": "2026-12-04T18:29:24.831Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
       "score": 90
     },
     {
@@ -111314,6 +111494,18 @@
       "score": 96
     },
     {
+      "name": "llm-surgeon",
+      "version": "2.0.1",
+      "description": "Surgical local AI hardware diagnostic CLI, GQA KV-Cache physics simulator, and real-time token benchmark (0 dependencies, 0 telemetry, Zero-Trust auditable).",
+      "license": "MIT",
+      "repository": "https://github.com/Leonel59/LLM-SURGEON",
+      "npmUrl": "https://www.npmjs.com/package/llm-surgeon",
+      "category": "cli",
+      "createdAt": "2026-12-04T18:56:15.270Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 95
+    },
+    {
       "name": "llm-tool-router",
       "version": "0.1.0",
       "description": "Stop sending 100 tool definitions on every agent iteration: a small model classifies the request into a few categories first, and only those tools are sent.",
@@ -112406,6 +112598,18 @@
       "score": 64
     },
     {
+      "name": "magpie-monkeycode",
+      "version": "0.2.47",
+      "description": "一个包管三家：MonkeyCode 国内站、国际站，加百智云，各自一套账号与计费。百智云登录成功后，插件在后台用同一份身份把国内站账号开出来 —— 失败也不影响百智云本身，按 uid 去重、写完回读。百智云只留本机导入与浏览器登录两条路，国内站只认百智云身份，国际站自己一套（API Key / 账号密码 / 本机导入 / 浏览器）。邀请码、网关签名、「每日额度 / 积分」的计费标注都支持。",
+      "license": "MIT",
+      "repository": "https://github.com/Johorion/magpie-monkeycode",
+      "npmUrl": "https://www.npmjs.com/package/magpie-monkeycode",
+      "category": "backend",
+      "createdAt": "2026-12-05T01:59:01.027Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 89
+    },
+    {
       "name": "magpie-providers-hub",
       "version": "0.4.7",
       "description": "dsh-providers-hub（作者 JetLi）的第三方 Magpie 适配：默认注册 5 条供应商（AStudio/Accio/LobsterAI/MagiCrew 国内+国际，每渠道一条，可各自登录/看额度/单独关闭）；与社区 registry 已有插件重叠的 5 个渠道（OfficeAce、AutoClaw 国内/国际、Loomy、MiniMax 国际版）打进包里但默认不注册，设 MAGPIE_HUB_EXTRA_CHANNELS 打开。不依赖 DSH 运行",
@@ -112584,6 +112788,18 @@
       "createdAt": "2026-11-16T17:38:05.740Z",
       "discoveredAt": "2026-11-17T04:59:34.114Z",
       "score": 93
+    },
+    {
+      "name": "manicules",
+      "version": "0.1.0",
+      "description": "Saved text highlights for your web page or app: readers select text, keep it with a name, tags and a note, search what they kept, and reopen the page scrolled to the passage. Anchors that survive edits to the page, a no-framework widget, storage you suppl",
+      "license": "MIT",
+      "repository": "https://github.com/thorwhalen/manicules",
+      "npmUrl": "https://www.npmjs.com/package/manicules",
+      "category": "frontend",
+      "createdAt": "2026-12-04T12:01:05.338Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 89
     },
     {
       "name": "manim-live-mcp",
@@ -126962,6 +127178,18 @@
       "score": 90
     },
     {
+      "name": "postquantum-https",
+      "version": "1.0.0",
+      "description": "Zero-dependency post-quantum HTTPS server, reverse proxy, PKI toolkit, multi-family signature layer, and TLS 1.3 PQC auditor using FIPS 203 ML-KEM, FIPS 204 ML-DSA, FIPS 205 SLH-DSA, and hybrid classical-lattice cryptography.",
+      "license": "MIT",
+      "repository": "https://github.com/AffixIO/postquantum-https",
+      "npmUrl": "https://www.npmjs.com/package/postquantum-https",
+      "category": "backend",
+      "createdAt": "2026-12-04T19:14:33.627Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 100
+    },
+    {
       "name": "posturecheck-mcp",
       "version": "1.0.0",
       "description": "MCP server for domain security checks — SPF, DKIM, DMARC, MTA-STS, TLS certificates and protocol support, and HTTP security headers.",
@@ -130034,6 +130262,18 @@
       "score": 78
     },
     {
+      "name": "react-native-platform-icons",
+      "version": "1.0.0",
+      "description": "React Native icon component that renders native SF Symbols on iOS and Material Design Icons (MDI) on Android. Fabric, TypeScript, no dependencies.",
+      "license": "MIT",
+      "repository": "https://github.com/Ramtharu99/react-native-platform-icons",
+      "npmUrl": "https://www.npmjs.com/package/react-native-platform-icons",
+      "category": "frontend",
+      "createdAt": "2026-12-04T11:53:00.483Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 94
+    },
+    {
       "name": "react-native-pose-detection",
       "version": "0.1.0",
       "description": "Real-time pose detection for React Native and Expo. 33 landmarks, iOS and Android, powered by MediaPipe.",
@@ -131064,6 +131304,18 @@
       "createdAt": "2026-08-14T12:08:52.647Z",
       "discoveredAt": "2026-08-14T12:44:49.715Z",
       "score": 79
+    },
+    {
+      "name": "remontoire",
+      "version": "1.2.2",
+      "description": "Multi-session agent coordination and git guardrails: worktree flow, protected-branch hooks, FIFO session and device locks, STATUS/PLAN handoffs, and quota-paced budget autopilot.",
+      "license": "MIT",
+      "repository": "https://github.com/davidsrn/remontoire",
+      "npmUrl": "https://www.npmjs.com/package/remontoire",
+      "category": "utilities",
+      "createdAt": "2026-12-05T00:08:22.810Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 91
     },
     {
       "name": "remote-cp-node",
@@ -138962,6 +139214,18 @@
       "score": 90
     },
     {
+      "name": "tdmcli",
+      "version": "0.3.0",
+      "description": "MCP server, gate and terminal pane for Tandem: every commit a coding agent finishes is checked by script, against your rules and the ticket's own check, before it lands. Works with Claude Code, Codex, Cursor or any MCP client.",
+      "license": "MIT",
+      "repository": "https://github.com/jaximus808/tandem",
+      "npmUrl": "https://www.npmjs.com/package/tdmcli",
+      "category": "backend",
+      "createdAt": "2026-12-05T01:52:28.048Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 90
+    },
+    {
       "name": "teacher-sab",
       "version": "0.1.0",
       "description": "A teaching system that works in any AI harness - opencode, Claude Code, Codex, Cursor, pi, plain chat. The teach skill reads the learner's profile every session, probes before explaining, and spaces review across sessions. Pedagogy by amosblomqvist/learn",
@@ -140870,6 +141134,18 @@
       "score": 96
     },
     {
+      "name": "truecommit",
+      "version": "1.0.0",
+      "description": "Check that every commit does what its message says. Catches \"docs: fix typo\" commits that change code, \"style\" commits that change behaviour, and install scripts or binaries slipped in unannounced.",
+      "license": "MIT",
+      "repository": "https://github.com/Sanchit-hub/truecommit",
+      "npmUrl": "https://www.npmjs.com/package/truecommit",
+      "category": "devops",
+      "createdAt": "2026-12-04T21:59:24.784Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 99
+    },
+    {
       "name": "truecopy",
       "version": "0.0.2",
       "description": "Read tables out of PDFs, and refuse the readings you cannot trust. Learns each document's own shape, so a new issuer needs no new configuration.",
@@ -141492,6 +141768,18 @@
       "createdAt": "2026-10-19T11:23:24.613Z",
       "discoveredAt": "2026-10-20T01:39:22.905Z",
       "score": 95
+    },
+    {
+      "name": "ui-fixer",
+      "version": "0.2.0",
+      "description": "Zero-dependency local visual feedback studio for UI, web, slides, PDF and copy review: annotate screenshots, live HTML prototypes and loopback dev servers (with motion review), then export structured fix prompts for AI coding agents. Runs on Node >= 22.18",
+      "license": "MIT",
+      "repository": "https://github.com/ximanuki/ui-fixer",
+      "npmUrl": "https://www.npmjs.com/package/ui-fixer",
+      "category": "testing",
+      "createdAt": "2026-12-04T19:31:08.359Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 90
     },
     {
       "name": "ui-picker",
@@ -142740,6 +143028,18 @@
       "createdAt": "2026-10-27T18:56:02.356Z",
       "discoveredAt": "2026-10-28T02:05:03.745Z",
       "score": 100
+    },
+    {
+      "name": "verdaccio-auth-oidc",
+      "version": "1.0.0",
+      "description": "Keyless CI publishing for Verdaccio — verify OIDC ID tokens from CI/CD platforms and map them to per-repository or organization-wide identities.",
+      "license": "MIT",
+      "repository": "https://github.com/alvis/verdaccio-auth-oidc",
+      "npmUrl": "https://www.npmjs.com/package/verdaccio-auth-oidc",
+      "category": "data",
+      "createdAt": "2026-12-04T13:00:14.147Z",
+      "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 94
     },
     {
       "name": "verdictdb",
