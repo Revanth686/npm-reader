@@ -13862,6 +13862,18 @@
       "score": 88
     },
     {
+      "name": "@cloudmail/email-mcp-server",
+      "version": "1.0.0",
+      "description": "Email MCP server for sending and receiving email from Claude, Cursor, VS Code, Kiro and any MCP client: read, search, draft, send, reply, forward and schedule mail on your own domain with cloudmail, with sends held for your approval.",
+      "license": "MIT",
+      "repository": "https://github.com/cloudmail-hq/email-mcp-server",
+      "npmUrl": "https://www.npmjs.com/package/%40cloudmail%2Femail-mcp-server",
+      "category": "frontend",
+      "createdAt": "2026-12-07T13:19:24.992Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 100
+    },
+    {
       "name": "@clusterify-ai/chatbot-sdk",
       "version": "1.0.0",
       "description": "Official TypeScript & JavaScript SDK for the Clusterify.AI Chatbot Platform with customizable knowledge base via API and Dashboard.",
@@ -17016,6 +17028,18 @@
       "createdAt": "2026-08-14T13:30:40.189Z",
       "discoveredAt": "2026-08-14T14:02:59.393Z",
       "score": 86
+    },
+    {
+      "name": "@dendi.santoso/react-native-zebra-rfid-barcode",
+      "version": "1.0.0",
+      "description": "Zero-config, license-safe React Native module for Zebra RFID readers and barcode scanners with fixed TagData buffer handling and automatic Local Maven SDK resolution.",
+      "license": "MIT",
+      "repository": "https://github.com/dendisantoso/react-native-zebra-rfid-barcode",
+      "npmUrl": "https://www.npmjs.com/package/%40dendi.santoso%2Freact-native-zebra-rfid-barcode",
+      "category": "frontend",
+      "createdAt": "2026-12-08T03:09:02.987Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 96
     },
     {
       "name": "@dendiem/caliper",
@@ -22548,6 +22572,18 @@
       "createdAt": "2026-09-17T04:16:14.903Z",
       "discoveredAt": "2026-09-17T04:39:58.228Z",
       "score": 100
+    },
+    {
+      "name": "@faslocalize/mcp",
+      "version": "1.0.0",
+      "description": "MCP server for the FAS Vietnamese API: audit, score and translate into Vietnamese from Claude Code, Claude Desktop, VS Code, Cursor and other MCP clients, and audit local locale files.",
+      "license": "MIT",
+      "repository": "https://github.com/faslocalize/fas-vietnamese-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40faslocalize%2Fmcp",
+      "category": "backend",
+      "createdAt": "2026-12-07T08:06:14.411Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 94
     },
     {
       "name": "@fastcar/mcp-vision-tools",
@@ -31622,6 +31658,18 @@
       "score": 96
     },
     {
+      "name": "@hasdata/baidu-mcp",
+      "version": "1.0.0",
+      "description": "MCP server for Baidu search through HasData's hosted API: organic results, ads, Baidu's AI answer and answer boxes, with site, file type and date filters. No Baidu account. 1,000 free credits every month.",
+      "license": "MIT",
+      "repository": "https://github.com/HasData/baidu-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40hasdata%2Fbaidu-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-08T06:20:05.103Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 100
+    },
+    {
       "name": "@hasdata/bing-mcp",
       "version": "1.0.0",
       "description": "MCP server for Bing search through HasData's hosted API: organic results, the ad block where Bing shows one, and the Copilot answer, with geo, market and language targeting. No Azure subscription. 1,000 free credits every month.",
@@ -31814,6 +31862,18 @@
       "score": 98
     },
     {
+      "name": "@hasdata/skyscanner-mcp",
+      "version": "1.0.0",
+      "description": "MCP server for Skyscanner through HasData's hosted API: search flights and hotels, open the booking options behind one itinerary, and read a single hotel in full. 1,000 free credits every month.",
+      "license": "MIT",
+      "repository": "https://github.com/HasData/skyscanner-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40hasdata%2Fskyscanner-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-08T06:20:18.958Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 97
+    },
+    {
       "name": "@hasdata/tiktok-mcp",
       "version": "1.0.0",
       "description": "MCP server for public TikTok data through HasData's hosted API: profile lookup, an account's videos, video comments and reply threads, and keyword search over videos or creators. No TikTok developer account.",
@@ -31824,6 +31884,30 @@
       "createdAt": "2026-08-24T10:49:10.866Z",
       "discoveredAt": "2026-08-24T13:04:43.577Z",
       "score": 96
+    },
+    {
+      "name": "@hasdata/tiktok-shop-mcp",
+      "version": "1.0.0",
+      "description": "MCP server for TikTok Shop through HasData's hosted API: US product search, product details with price and stock per SKU, category listings and seller storefronts. No TikTok seller account. 1,000 free credits every month.",
+      "license": "MIT",
+      "repository": "https://github.com/HasData/tiktok-shop-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40hasdata%2Ftiktok-shop-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-08T06:20:13.859Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 98
+    },
+    {
+      "name": "@hasdata/trustpilot-mcp",
+      "version": "1.0.0",
+      "description": "MCP server for Trustpilot through HasData's hosted API: company search, company profiles with TrustScore and rating distribution, and reviews filtered by stars, date, language and keyword. No Trustpilot business account. 1,000 free credits every month.",
+      "license": "MIT",
+      "repository": "https://github.com/HasData/trustpilot-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40hasdata%2Ftrustpilot-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-08T06:20:09.398Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 100
     },
     {
       "name": "@hasdata/walmart-mcp",
@@ -41390,6 +41474,18 @@
       "score": 89
     },
     {
+      "name": "@liquefy/reactive",
+      "version": "4.1.2",
+      "description": "Temporal signals: reactive programming with ES6 proxies, where readers and writers of the same data are ordered in time. The reactive core of Liquefy, under Cascade, Deepwell and Fountain - and usable on its own.",
+      "license": "ISC",
+      "repository": "https://github.com/erobwen/liquefy",
+      "npmUrl": "https://www.npmjs.com/package/%40liquefy%2Freactive",
+      "category": "frontend",
+      "createdAt": "2026-12-07T18:47:02.743Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 94
+    },
+    {
       "name": "@lisris/dsh-video-storyboard",
       "version": "26.11.2",
       "description": "Scene-aware storyboard for DeepSeek Harness: one addressable grid per video (numbered cells, timestamps, transcript, audio envelope) so a text-only agent can look at the video itself instead of being told a summary.",
@@ -43862,6 +43958,18 @@
       "score": 99
     },
     {
+      "name": "@margoengine/vehicles",
+      "version": "1.0.1",
+      "description": "Library vehicles from a spec: the shared generator kit (parts by library id, livery, lettering, LODs, glTF and asset.json output) and physically placed, seeded imperfections with the fail-closed too-clean gate.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/scottcampbelldata/margoengine",
+      "npmUrl": "https://www.npmjs.com/package/%40margoengine%2Fvehicles",
+      "category": "utilities",
+      "createdAt": "2026-12-07T04:12:22.996Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 98
+    },
+    {
       "name": "@marianaj/talespindle",
       "version": "0.1.0",
       "description": "Agent-first interactive narrative engine with MCP tools, validation, and single-file HTML export",
@@ -43884,6 +43992,18 @@
       "createdAt": "2026-08-09T10:42:56.644Z",
       "discoveredAt": "2026-08-09T10:59:20.876Z",
       "score": 43
+    },
+    {
+      "name": "@marianmeres/emde",
+      "version": "1.7.0",
+      "description": "Static site generator that converts a directory tree of index.md files (with YAML frontmatter, EJS/lodash templates, hierarchical layouts and metadata merging) into a directory tree of HTML pages. Provides a CLI and a programmatic API.",
+      "license": "MIT",
+      "repository": "https://github.com/marianmeres/emde",
+      "npmUrl": "https://www.npmjs.com/package/%40marianmeres%2Femde",
+      "category": "backend",
+      "createdAt": "2026-12-07T10:15:31.853Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 94
     },
     {
       "name": "@marianmeres/file-relay",
@@ -57204,6 +57324,18 @@
       "createdAt": "2026-08-15T09:12:53.851Z",
       "discoveredAt": "2026-08-15T10:14:32.299Z",
       "score": 59
+    },
+    {
+      "name": "@qoloa/skill",
+      "version": "1.0.0",
+      "description": "Portable MIT product copy & voice skill for AI agents. Unpack stacked AI spec-speak, enforce LANGUAGE.md, and patch copy losslessly with Qoloa.",
+      "license": "MIT",
+      "repository": "https://github.com/qoloa/qoloa-skill",
+      "npmUrl": "https://www.npmjs.com/package/%40qoloa%2Fskill",
+      "category": "utilities",
+      "createdAt": "2026-12-07T14:24:27.809Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 94
     },
     {
       "name": "@qorm/xun",
@@ -74966,6 +75098,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/metabase-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for Metabase, a plugin for webship-js (Playwright and Cucumber): steps for business intelligence — signing in as the admin or a user the scenario made, a wrong password refused, the session cookies kept safe for the scheme, peopl",
+      "license": "MIT",
+      "repository": "https://github.com/webship/metabase-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fmetabase-steps",
+      "category": "testing",
+      "createdAt": "2026-12-07T20:55:19.454Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/moodle-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for learning sites on Moodle, a plugin for webship-js (Playwright and Cucumber): the session and the guest login, the dashboard and My courses, the course page with its sections, activities and completion, enrolment by the teache",
@@ -75263,6 +75407,18 @@
       "category": "testing",
       "createdAt": "2026-11-19T16:29:09.402Z",
       "discoveredAt": "2026-11-20T03:54:40.809Z",
+      "score": 100
+    },
+    {
+      "name": "@webship.co/workspace-metabase",
+      "version": "1.0.0",
+      "description": "Metabase for the Webship Workspace: a builder for the business-intelligence app (its open-source image by digest, the project's PostgreSQL as its application database, its admin made through its setup API, a made-up sample database, its memory held, no re",
+      "license": "ISC",
+      "repository": "https://github.com/webship/workspace-metabase",
+      "npmUrl": "https://www.npmjs.com/package/%40webship.co%2Fworkspace-metabase",
+      "category": "backend",
+      "createdAt": "2026-12-07T21:00:28.975Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
       "score": 100
     },
     {
@@ -76236,6 +76392,18 @@
       "createdAt": "2026-11-24T23:44:18.485Z",
       "discoveredAt": "2026-11-25T05:18:22.219Z",
       "score": 93
+    },
+    {
+      "name": "@wsobanska/llm-tracker",
+      "version": "1.0.0",
+      "description": "Automatyczne zliczanie tokenów i kosztów zapytań do API modeli językowych (OpenAI, Anthropic, Google Gemini). Automatic token and cost tracking for LLM API requests.",
+      "license": "MIT",
+      "repository": "https://github.com/ODawgAce/llm-tracker",
+      "npmUrl": "https://www.npmjs.com/package/%40wsobanska%2Fllm-tracker",
+      "category": "backend",
+      "createdAt": "2026-12-07T17:04:29.968Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 96
     },
     {
       "name": "@wthek/next-error-handler",
@@ -81158,6 +81326,18 @@
       "score": 95
     },
     {
+      "name": "ai-aero-tools",
+      "version": "3.0.0",
+      "description": "Aviation tools for AI agents: weather, NOTAMs, airway and VFR routing, airports, performance, flight planning, documents and maps. MCP server and library.",
+      "license": "MIT",
+      "repository": "https://github.com/orad86/ai-aero-tools",
+      "npmUrl": "https://www.npmjs.com/package/ai-aero-tools",
+      "category": "backend",
+      "createdAt": "2026-12-08T07:34:10.165Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 95
+    },
+    {
       "name": "ai-api-monitor",
       "version": "1.0.0",
       "description": "Uptime/latency monitor for OpenAI-compatible endpoints. Auto-discovers providers from AI coding agents (Codex, Claude Code, ZCode, etc.). Web UI + TUI + system tray.",
@@ -84396,6 +84576,18 @@
       "createdAt": "2026-07-29T15:01:00.006Z",
       "discoveredAt": "2026-07-29T15:45:20.548Z",
       "score": 82
+    },
+    {
+      "name": "bambu-wiki-mcp",
+      "version": "1.0.0",
+      "description": "MCP server that lets Claude, Cursor and other AI assistants search and read the official Bambu Lab Wiki: troubleshooting, HMS error codes, AMS, maintenance and Bambu Studio guides.",
+      "license": "MIT",
+      "repository": "https://github.com/Sh0oya/bambu-wiki-mcp",
+      "npmUrl": "https://www.npmjs.com/package/bambu-wiki-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-07T18:54:39.542Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 98
     },
     {
       "name": "banco-central-de-bolivia-exchange-rate",
@@ -90060,6 +90252,18 @@
       "createdAt": "2026-08-01T05:39:45.072Z",
       "discoveredAt": "2026-08-01T08:06:42.936Z",
       "score": 90
+    },
+    {
+      "name": "coinlore-crypto-api",
+      "version": "1.0.0",
+      "description": "Free cryptocurrency API for JavaScript and TypeScript. Live crypto prices, historical OHLCV, market data, technical analysis and forecasts. No API key required.",
+      "license": "MIT",
+      "repository": "https://github.com/coinlore/coinlore-crypto-api-js",
+      "npmUrl": "https://www.npmjs.com/package/coinlore-crypto-api",
+      "category": "backend",
+      "createdAt": "2026-12-07T11:05:57.530Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 96
     },
     {
       "name": "colada-db",
@@ -98282,6 +98486,18 @@
       "score": 71
     },
     {
+      "name": "dsh-ssh-server",
+      "version": "1.0.0",
+      "description": "SSH remote host manager for DeepSeek Harness: saved hosts in a plugin config file, a sidebar SSH remote panel, remote directory browsing and file editing, remote command execution, and an ssh_server tool the agent uses to operate remote files directly in",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Zmang-Tech/dsh-ssh-server",
+      "npmUrl": "https://www.npmjs.com/package/dsh-ssh-server",
+      "category": "backend",
+      "createdAt": "2026-12-08T07:48:03.623Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 94
+    },
+    {
       "name": "dsh-status-plugin",
       "version": "0.2.0",
       "description": "A dsh status plugin with host-plane and browser halves: harness runtime health (process, listener, API-key presence, memory, uptime, plugin inventory) as JSON plus server-pushed SSE alerts, surfaced as a header badge with an expanded panel in the Web UI",
@@ -100260,6 +100476,18 @@
       "createdAt": "2026-07-29T16:54:25.421Z",
       "discoveredAt": "2026-07-29T17:06:34.631Z",
       "score": 64
+    },
+    {
+      "name": "ereader-sleep-screen",
+      "version": "1.0.0",
+      "description": "Sleep screen PNGs at the exact pixel dimensions of an e-reader's screen: a CLI, the engine behind readmarky.com/tools/sleep-screen, and the screen sizes of 77 models with their sources.",
+      "license": "MIT AND CC-BY-4.0",
+      "repository": "https://github.com/maurice-weissenboeck/ereader-sleep-screen",
+      "npmUrl": "https://www.npmjs.com/package/ereader-sleep-screen",
+      "category": "cli",
+      "createdAt": "2026-12-07T15:38:03.296Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 98
     },
     {
       "name": "eridu-tech",
@@ -110412,6 +110640,54 @@
       "createdAt": "2026-08-11T07:26:31.740Z",
       "discoveredAt": "2026-08-11T07:59:00.376Z",
       "score": 69
+    },
+    {
+      "name": "korean-insurance-premium-cert",
+      "version": "1.0.0",
+      "description": "건강·연금보험료 납부 현황, 사업장 사회보험료, 건강검진 결과를 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean insurance premium payment, workplace charge and health checkup records.",
+      "license": "MIT",
+      "repository": "https://github.com/lead788/korean-insurance-premium-cert",
+      "npmUrl": "https://www.npmjs.com/package/korean-insurance-premium-cert",
+      "category": "backend",
+      "createdAt": "2026-12-08T07:49:44.002Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 94
+    },
+    {
+      "name": "korean-pension-cert",
+      "version": "1.0.0",
+      "description": "연금 가입증명·납부확인서·미납증명을 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean pension enrollment, payment and unpaid certificates with the user's own approval.",
+      "license": "MIT",
+      "repository": "https://github.com/lead788/korean-pension-cert",
+      "npmUrl": "https://www.npmjs.com/package/korean-pension-cert",
+      "category": "backend",
+      "createdAt": "2026-12-08T07:39:41.794Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 94
+    },
+    {
+      "name": "korean-pension-history",
+      "version": "1.0.0",
+      "description": "연금 가입내역·경력·일시금·수급 내역과 개인회생용 확인서를 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean pension membership history, career, lump-sum and benefit records.",
+      "license": "MIT",
+      "repository": "https://github.com/lead788/korean-pension-history",
+      "npmUrl": "https://www.npmjs.com/package/korean-pension-history",
+      "category": "backend",
+      "createdAt": "2026-12-08T07:42:45.208Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 94
+    },
+    {
+      "name": "korean-tax-clearance-cert",
+      "version": "1.0.0",
+      "description": "납세증명서, 납부내역증명, 소득금액증명, 표준재무제표증명, 폐업사실증명을 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean tax clearance, income amount, financial statement and business closure certificates.",
+      "license": "MIT",
+      "repository": "https://github.com/lead788/korean-tax-clearance-cert",
+      "npmUrl": "https://www.npmjs.com/package/korean-tax-clearance-cert",
+      "category": "backend",
+      "createdAt": "2026-12-08T07:52:47.494Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 96
     },
     {
       "name": "kpopper",
@@ -129986,6 +130262,18 @@
       "score": 97
     },
     {
+      "name": "react-native-bg-timer-plus",
+      "version": "2.5.0",
+      "description": "Maintained drop-in replacement for react-native-background-timer: same API and native module (RNBackgroundTimer), New + Old Architecture, real native cancel, drift-free intervals, optional Android foreground service, Jest mock.",
+      "license": "MIT",
+      "repository": "https://github.com/farisbasha/react-native-bg-timer-plus",
+      "npmUrl": "https://www.npmjs.com/package/react-native-bg-timer-plus",
+      "category": "testing",
+      "createdAt": "2026-12-08T06:04:56.671Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 100
+    },
+    {
       "name": "react-native-brownfield-playground",
       "version": "1.0.0",
       "description": "Brownfield React Native SDK — present/dismiss UI and session APIs for React Native, Android, and iOS hosts",
@@ -142908,6 +143196,18 @@
       "createdAt": "2026-07-26T07:46:50.326Z",
       "discoveredAt": "2026-07-26T08:11:30.990Z",
       "score": 94
+    },
+    {
+      "name": "universal-responsive-engine",
+      "version": "1.0.0",
+      "description": "Install. Import. Responsive. Automatic, non-destructive responsiveness plus fluid shorthands (fr, p, m, gap, w, radius…) for React, Next.js, Angular, Vue, vanilla HTML and React Native.",
+      "license": "MIT",
+      "repository": "https://github.com/vasanthakumar2k/universal-responsive-engine",
+      "npmUrl": "https://www.npmjs.com/package/universal-responsive-engine",
+      "category": "frontend",
+      "createdAt": "2026-12-07T11:22:38.041Z",
+      "discoveredAt": "2026-12-08T08:04:48.672Z",
+      "score": 98
     },
     {
       "name": "universal-skeleton",
