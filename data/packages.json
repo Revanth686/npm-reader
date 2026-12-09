@@ -25598,6 +25598,30 @@
       "score": 77
     },
     {
+      "name": "@getkibi/cursor",
+      "version": "2.17.1",
+      "description": "Kibi plugin for Cursor: MCP integration and editor hooks that show the requirement behind the code before the agent edits it. Part of Kibi, the requirements framework for AI coding agents.",
+      "license": "AGPL-3.0-or-later",
+      "repository": "https://github.com/Looted/kibi",
+      "npmUrl": "https://www.npmjs.com/package/%40getkibi%2Fcursor",
+      "category": "utilities",
+      "createdAt": "2026-12-08T22:42:02.004Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 96
+    },
+    {
+      "name": "@getkibi/opencode",
+      "version": "3.6.1",
+      "description": "Kibi plugin for OpenCode: shows the requirements behind the code in OpenCode sessions and checks the agent's changes against them. Part of Kibi, the requirements framework for AI coding agents.",
+      "license": "AGPL-3.0-or-later",
+      "repository": "https://github.com/Looted/kibi",
+      "npmUrl": "https://www.npmjs.com/package/%40getkibi%2Fopencode",
+      "category": "utilities",
+      "createdAt": "2026-12-08T22:41:53.509Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 97
+    },
+    {
       "name": "@getmcpads/google-ads-mcp-server",
       "version": "1.0.0",
       "description": "Open-source MCP server for the Google Ads API. 31 read tools and 7 write tools that preview before they apply, full Keyword Planner, Reach Planner and GAQL access. Self-hosted, bring your own credentials.",
@@ -42494,6 +42518,18 @@
       "score": 96
     },
     {
+      "name": "@ltr8/unicode-identifier",
+      "version": "1.0.1",
+      "description": "Unicode identifiers: UAX #31 identifier profiles, UAX #15 normalization forms and the UTS #39 security mechanisms (identifier status, confusable skeletons, restriction levels), judged by the host's Unicode version. Zero dependencies.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/ltr8-io/ltr8-unicode-identifier-typescript",
+      "npmUrl": "https://www.npmjs.com/package/%40ltr8%2Funicode-identifier",
+      "category": "data",
+      "createdAt": "2026-12-09T06:30:05.899Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 100
+    },
+    {
       "name": "@lttr/gv",
       "version": "0.2.0",
       "description": "Browser-based git history viewer — commit list, file tree, diff. Run against any local repo.",
@@ -47774,6 +47810,18 @@
       "score": 70
     },
     {
+      "name": "@movekit-dev/muscle-map",
+      "version": "1.0.0",
+      "description": "Interactive anatomical SVG muscle map for React, React Native (Expo / react-native-svg), and shadcn/ui, aligned 1:1 with MoveKit's 16 canonical exercise muscles.",
+      "license": "MIT",
+      "repository": "https://github.com/movekit-dev/muscle-map",
+      "npmUrl": "https://www.npmjs.com/package/%40movekit-dev%2Fmuscle-map",
+      "category": "frontend",
+      "createdAt": "2026-12-08T21:58:03.857Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 96
+    },
+    {
       "name": "@movk/maplibre",
       "version": "1.0.0",
       "description": "声明式 MapLibre GL 封装库：MaplibreMap/Source/Layer 等组件与 composables，原生支持 Nuxt 4 模块，并通过 Vite 插件在纯 Vue + Vite 项目中可用。无需 access token，内置 3D 建筑、雷达/扩散/辉光等动态效果，sky/terrain 环境，绘制（terra-draw）、天地图、WMS/WMTS 与多坐标系本土化支持。",
@@ -51746,6 +51794,54 @@
       "score": 67
     },
     {
+      "name": "@oguzhan-yildirim/agent-blackbox",
+      "version": "1.1.1",
+      "description": "Flight recorder for AI coding agents — auto-discover Antigravity, Claude Code, and Codex sessions, scrub secrets & PII automatically, inspect interactive timelines, and export standalone shareable HTML replays.",
+      "license": "MIT",
+      "repository": "https://github.com/oguzhan-yildirim/agent-blackbox",
+      "npmUrl": "https://www.npmjs.com/package/%40oguzhan-yildirim%2Fagent-blackbox",
+      "category": "backend",
+      "createdAt": "2026-12-09T04:42:11.318Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 95
+    },
+    {
+      "name": "@oguzhan-yildirim/mcp-switchboard",
+      "version": "1.0.0",
+      "description": "One-click MCP server profiles, context-token budgeting, dry-run diffs, rollback backups, and cross-agent sync for Antigravity, Claude Code, Cursor, and Codex.",
+      "license": "MIT",
+      "repository": "https://github.com/oguzhan-yildirim/mcp-switchboard",
+      "npmUrl": "https://www.npmjs.com/package/%40oguzhan-yildirim%2Fmcp-switchboard",
+      "category": "backend",
+      "createdAt": "2026-12-09T04:42:57.945Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 91
+    },
+    {
+      "name": "@oguzhan-yildirim/mcp-xray",
+      "version": "1.1.0",
+      "description": "Inspect, benchmark, and security-audit every MCP server across Antigravity, Claude Code, Cursor & Codex — measure per-tool token tax, startup latency, tool-poisoning attacks, and simulate a Context Diet.",
+      "license": "MIT",
+      "repository": "https://github.com/oguzhan-yildirim/mcp-xray",
+      "npmUrl": "https://www.npmjs.com/package/%40oguzhan-yildirim%2Fmcp-xray",
+      "category": "backend",
+      "createdAt": "2026-12-09T04:41:51.565Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 100
+    },
+    {
+      "name": "@oguzhan-yildirim/skill-doctor",
+      "version": "1.1.0",
+      "description": "Diagnose conflicting AI agent rules, skill trigger collisions, context token bloat, duplicate names, broken local references, and security hazards across Antigravity, Claude Code, Cursor & Codex.",
+      "license": "MIT",
+      "repository": "https://github.com/oguzhan-yildirim/skill-doctor",
+      "npmUrl": "https://www.npmjs.com/package/%40oguzhan-yildirim%2Fskill-doctor",
+      "category": "backend",
+      "createdAt": "2026-12-09T04:42:31.740Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 96
+    },
+    {
       "name": "@ohos-ports/partyserver",
       "version": "0.5.8",
       "description": "Build real-time applications powered by [Durable Objects](https://developers.cloudflare.com/durable-objects/), inspired by [PartyKit](https://www.partykit.io/).",
@@ -52116,6 +52212,18 @@
       "createdAt": "2026-08-07T20:21:26.513Z",
       "discoveredAt": "2026-08-07T22:26:27.657Z",
       "score": 59
+    },
+    {
+      "name": "@onehardnex/oxe-cli",
+      "version": "1.4.1",
+      "description": "OXE CLI — Unified Terminal User Interface, Built-in Git & Modular Command Translation Engine for multi-runtime projects",
+      "license": "MIT",
+      "repository": "https://github.com/OneHardNex/oxe-cli",
+      "npmUrl": "https://www.npmjs.com/package/%40onehardnex%2Foxe-cli",
+      "category": "frontend",
+      "createdAt": "2026-12-08T14:49:28.886Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 91
     },
     {
       "name": "@oneidp/express",
@@ -52728,6 +52836,18 @@
       "createdAt": "2026-07-31T19:15:38.283Z",
       "discoveredAt": "2026-07-31T20:55:27.463Z",
       "score": 78
+    },
+    {
+      "name": "@openwarpstack/new-baileys",
+      "version": "1.0.0",
+      "description": "Fork independente da Baileys com suporte a botões, mensagens interativas, helpers LID/JID e busca dinâmica de versões do WhatsApp Web e Edge.",
+      "license": "MIT",
+      "repository": "https://github.com/OpenWarpStack/new-baileys",
+      "npmUrl": "https://www.npmjs.com/package/%40openwarpstack%2Fnew-baileys",
+      "category": "utilities",
+      "createdAt": "2026-12-08T22:48:13.583Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 94
     },
     {
       "name": "@openx402/bazaar-sdk",
@@ -53750,6 +53870,18 @@
       "score": 89
     },
     {
+      "name": "@p2p-foundation/widgets",
+      "version": "1.12.0",
+      "description": "React widgets for the P2P.me protocol — local-fiat-in, USDC-out on Base. Ships Checkout (buy), Cashout (USDC → fiat), and PaymentHistory as independently-importable subpaths.",
+      "license": "MIT",
+      "repository": "https://github.com/p2pdotme/widgets",
+      "npmUrl": "https://www.npmjs.com/package/%40p2p-foundation%2Fwidgets",
+      "category": "frontend",
+      "createdAt": "2026-12-08T10:11:26.447Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 97
+    },
+    {
       "name": "@p404c/mcp-remote",
       "version": "0.1.39",
       "description": "Remote proxy for Model Context Protocol, allowing local-only clients to connect to remote servers using oAuth (fork: honours an empty scopes_supported so servers advertising no scopes authenticate)",
@@ -54422,6 +54554,18 @@
       "score": 94
     },
     {
+      "name": "@paymos/adonisjs",
+      "version": "1.0.0",
+      "description": "Official AdonisJS v6 package for Paymos custodial crypto payment processing — HMAC-SHA256 API client, IoC service provider, Ace configure command, and fail-closed raw-body webhook middleware for USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 mainne",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/adonisjs-paymos",
+      "npmUrl": "https://www.npmjs.com/package/%40paymos%2Fadonisjs",
+      "category": "backend",
+      "createdAt": "2026-12-08T19:05:37.875Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 98
+    },
+    {
       "name": "@paymos/ai-tools",
       "version": "1.0.0",
       "description": "Official TypeScript and JavaScript AI agent tools for the Paymos Merchant API (Vercel AI SDK v4/v5, OpenAI Function Calling & Responses API, LangChain.js) with Payment (pk_*) / Payout (rk_*) key separation and least-privilege defaults.",
@@ -54432,6 +54576,54 @@
       "createdAt": "2026-12-05T10:43:36.720Z",
       "discoveredAt": "2026-12-06T03:45:12.965Z",
       "score": 95
+    },
+    {
+      "name": "@paymos/backstage-plugin",
+      "version": "1.0.0",
+      "description": "Official Paymos plugin for CNCF Backstage — catalog entity overview card for unified asset balances and recent invoices, plus zero-dependency Web Crypto backend proxy signing and webhook verification.",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/backstage-plugin",
+      "npmUrl": "https://www.npmjs.com/package/%40paymos%2Fbackstage-plugin",
+      "category": "backend",
+      "createdAt": "2026-12-08T12:08:50.178Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 100
+    },
+    {
+      "name": "@paymos/cypress-plugin",
+      "version": "1.0.0",
+      "description": "Official Cypress plugin for Paymos — Node E2E tasks, typed custom commands, canonical HMAC-SHA256 request signing, and signed webhook delivery/verification for custodial stablecoin and gold-backed XAUT payment flows.",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/cypress-paymos",
+      "npmUrl": "https://www.npmjs.com/package/%40paymos%2Fcypress-plugin",
+      "category": "testing",
+      "createdAt": "2026-12-08T19:05:31.484Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 100
+    },
+    {
+      "name": "@paymos/elysia",
+      "version": "1.0.0",
+      "description": "Official Elysia plugin for Paymos custodial crypto payment processing — zero-dependency Web Crypto HMAC-SHA256 API client and raw-body webhook verification for USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 mainnet networks.",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/elysia-paymos",
+      "npmUrl": "https://www.npmjs.com/package/%40paymos%2Felysia",
+      "category": "backend",
+      "createdAt": "2026-12-08T19:05:44.384Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 100
+    },
+    {
+      "name": "@paymos/zod",
+      "version": "1.0.0",
+      "description": "Official Zod v4 schemas and Web Crypto HMAC-SHA256 webhook verification for Paymos custodial crypto payment processing (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 deposit networks and 11 withdrawal networks).",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/zod-paymos",
+      "npmUrl": "https://www.npmjs.com/package/%40paymos%2Fzod",
+      "category": "build-tools",
+      "createdAt": "2026-12-09T07:20:27.705Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 98
     },
     {
       "name": "@pbi-lineage-lenz/core",
@@ -67176,6 +67368,18 @@
       "createdAt": "2026-07-31T23:36:52.019Z",
       "discoveredAt": "2026-08-01T02:02:35.924Z",
       "score": 80
+    },
+    {
+      "name": "@synaplug/protocol",
+      "version": "1.1.0",
+      "description": "Schemas and reference JSON-RPC peer for the Synaplug connector protocol: synaplug/1 manifests, permissions and the host-connector message set.",
+      "license": "MIT",
+      "repository": "https://github.com/synaplug/synaplug",
+      "npmUrl": "https://www.npmjs.com/package/%40synaplug%2Fprotocol",
+      "category": "utilities",
+      "createdAt": "2026-12-08T23:56:24.756Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 94
     },
     {
       "name": "@synapticforge1/binaryang",
@@ -80882,6 +81086,18 @@
       "score": 94
     },
     {
+      "name": "agentevals.dev",
+      "version": "1.0.0",
+      "description": "Evals you can trust: per-case pass rates, broken runs kept out of the score, score ranges, a luck check for comparisons, and held-out cases.",
+      "license": "MIT",
+      "repository": "https://github.com/nem035/agentevals",
+      "npmUrl": "https://www.npmjs.com/package/agentevals.dev",
+      "category": "testing",
+      "createdAt": "2026-12-08T22:34:26.432Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 92
+    },
+    {
       "name": "agentex-creator-sdk",
       "version": "1.0.0",
       "description": "Official TypeScript SDK and CLIs for AGENTEX (https://agentex.sh): discover on-chain research agents, pay per run in SOL, USDC on Solana or ETH on Robinhood Chain, wait for runs and read typed findings, evidence, sources and receipts. Includes the creator",
@@ -92858,6 +93074,18 @@
       "score": 95
     },
     {
+      "name": "datocms-plugin-paymos",
+      "version": "1.0.0",
+      "description": "Official Paymos custodial crypto payment gateway plugin for DatoCMS — configure USDT, USDC, USD1, DAI, and gold-backed XAUT checkout blocks, preview invoices via your HTTPS signing proxy, and verify Paymos webhooks.",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/datocms-paymos",
+      "npmUrl": "https://www.npmjs.com/package/datocms-plugin-paymos",
+      "category": "backend",
+      "createdAt": "2026-12-08T19:05:25.185Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 98
+    },
+    {
       "name": "db-per-test",
       "version": "0.1.0",
       "description": "Give every test file its own database, so integration tests stop running one at a time",
@@ -95378,6 +95606,18 @@
       "score": 92
     },
     {
+      "name": "dsh-bilibili-live",
+      "version": "1.5.1",
+      "description": "Bilibili live panel for DeepSeek Harness: dockable live rooms, realtime danmaku, up to 9 channels in one tab grid, drag a cell or an avatar onto the conversation to float it or use it as a wallpaper, followed-streamers monitoring, one-click mute.",
+      "license": "MIT",
+      "repository": "https://github.com/zjbb2000/dsh-bilibili-live",
+      "npmUrl": "https://www.npmjs.com/package/dsh-bilibili-live",
+      "category": "cli",
+      "createdAt": "2026-12-09T07:09:51.779Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 93
+    },
+    {
       "name": "dsh-blender-remote-plugin",
       "version": "3.1.0",
       "description": "DSH × Blender remote bridge (v3.1.0, GUI-first with a headless fallback): 15 model tools that let an AI agent drive a live Blender session on the same machine or in a Docker container on another host. Covers viewport and custom-angle frames, a persistent",
@@ -95700,6 +95940,18 @@
       "createdAt": "2026-08-14T14:45:14.219Z",
       "discoveredAt": "2026-08-15T13:37:19.775Z",
       "score": 66
+    },
+    {
+      "name": "dsh-comfy-suite",
+      "version": "1.6.4",
+      "description": "ComfyUI 一站式套件：工作流库（图工作流提取 / 加载区 / 技能包）+ 本地出图修图（draw / inpaint / outpaint / character / upscale，采样档位可配：原生 25 步 / turbo 9 步）+ 服务启停 + 作品库/风格库/提示词衣柜，14 个工具一个设置页；面板标题栏带实时进度条（WebSocket 驱动：正在生成 / 步数 / ETA / 队列深度）。",
+      "license": "MIT",
+      "repository": "https://github.com/Elgwia-dsh/dsh-comfy-suite",
+      "npmUrl": "https://www.npmjs.com/package/dsh-comfy-suite",
+      "category": "utilities",
+      "createdAt": "2026-12-09T03:31:52.446Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 96
     },
     {
       "name": "dsh-comfyui-bridge",
@@ -102552,6 +102804,18 @@
       "createdAt": "2026-07-31T14:06:53.552Z",
       "discoveredAt": "2026-07-31T15:56:07.612Z",
       "score": 71
+    },
+    {
+      "name": "find-my-skill",
+      "version": "1.1.0",
+      "description": "Search, security-audit, preview, and one-click install AI Agent Skills (SKILL.md) from GitHub — Antigravity Plugin, interactive MCP App, and universal MCP Server for Claude Code, Cursor & Codex.",
+      "license": "MIT",
+      "repository": "https://github.com/oguzhan-yildirim/find-my-skill",
+      "npmUrl": "https://www.npmjs.com/package/find-my-skill",
+      "category": "backend",
+      "createdAt": "2026-12-08T19:50:55.930Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 95
     },
     {
       "name": "find-primordials",
@@ -112932,6 +113196,18 @@
       "createdAt": "2026-09-18T17:34:57.774Z",
       "discoveredAt": "2026-09-19T04:22:27.843Z",
       "score": 91
+    },
+    {
+      "name": "luaren-mcp",
+      "version": "1.0.0",
+      "description": "LuaRén Singapore for AI assistants: search the four products, shades, prices in SGD, shade finder, delivery and returns, FAQ and a link to buy. Hosted MCP server plus the same tools offline.",
+      "license": "MIT",
+      "repository": "https://github.com/Kelin-Studio/luaren-mcp",
+      "npmUrl": "https://www.npmjs.com/package/luaren-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-09T04:13:20.372Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 99
     },
     {
       "name": "luciazero",
@@ -145574,6 +145850,18 @@
       "score": 73
     },
     {
+      "name": "web-ai-subagent",
+      "version": "2.6.0",
+      "description": "Use your logged-in Claude, Gemini (incl. Gemini Plus @app/@skill/Canvas/Image), ChatGPT & DeepSeek web subscriptions as zero-API-cost local AI subagents (Ego Lite default + Chrome/Edge CDP, unified file & filtered folder mounting, proactive & reactive rea",
+      "license": "MIT",
+      "repository": "https://github.com/Harzva/web-ai-subagent",
+      "npmUrl": "https://www.npmjs.com/package/web-ai-subagent",
+      "category": "frontend",
+      "createdAt": "2026-12-09T06:04:10.737Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 100
+    },
+    {
       "name": "web-escpos-printer",
       "version": "1.0.0",
       "description": "Wrapper de comunicacao com impressoras termicas via Web Bluetooth, para uso direto num <script> tag no navegador (sem Node em runtime) ou importado num bundler (Vite/webpack) como o de um projeto Vue.",
@@ -146904,6 +147192,18 @@
       "createdAt": "2026-08-01T05:47:01.614Z",
       "discoveredAt": "2026-08-01T08:06:42.936Z",
       "score": 92
+    },
+    {
+      "name": "xnoaegis",
+      "version": "1.15.0",
+      "description": "OpenTelemetry-native SDK for XNO Aegis, the open-source agent harness engineering platform: auto-instrument LLMs, agents, vector DBs and GPUs for tracing, evals and guardrails.",
+      "license": "ISC",
+      "repository": "https://github.com/vn-fin/XNO-Aegis",
+      "npmUrl": "https://www.npmjs.com/package/xnoaegis",
+      "category": "data",
+      "createdAt": "2026-12-09T01:58:35.799Z",
+      "discoveredAt": "2026-12-09T07:33:26.224Z",
+      "score": 97
     },
     {
       "name": "xpayr-mcp",
