@@ -9302,6 +9302,78 @@
       "score": 76
     },
     {
+      "name": "@beatapi/happywan-mcp",
+      "version": "1.2.0",
+      "description": "Official BeatAPI MCP server for Alibaba HappyWan (Black Falcon, #1 on Arena): 4–45s 1080p AI video, up to 70 omni-modal references, native audio, video edit & extend — 20% off official list.",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/happywan-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40beatapi%2Fhappywan-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-09T10:39:26.958Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 99
+    },
+    {
+      "name": "@beatapi/kling-5-mcp",
+      "version": "1.2.0",
+      "description": "BeatAPI MCP server for Kling 5: Kling 5 watchlist integration running today on BeatAPI live Kling v4 & v4 Flash (3–30s 1080p video, up to 10 keyframes, native audio).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/kling-5-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40beatapi%2Fkling-5-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-09T10:40:13.954Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 96
+    },
+    {
+      "name": "@beatapi/minimax-h4-mcp",
+      "version": "1.2.0",
+      "description": "BeatAPI MCP server for MiniMax H4: MiniMax H4 watchlist integration running today on BeatAPI live MiniMax H3 (4–30s up to 2K, multimodal references, from $0.02/sec).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/minimax-h4-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40beatapi%2Fminimax-h4-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-09T10:40:22.158Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 96
+    },
+    {
+      "name": "@beatapi/nano-banana-3-mcp",
+      "version": "2.1.0",
+      "description": "Live BeatAPI MCP server for Nano Banana 3 (nano-banana-3-beta): 1K–8K from $0.025/img (up to 85% off Google list), transparent PNG, upscale, layer split, PDF & video inputs.",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/nano-banana-3-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40beatapi%2Fnano-banana-3-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-09T10:40:08.554Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 97
+    },
+    {
+      "name": "@beatapi/neon-banana-mcp",
+      "version": "2.1.0",
+      "description": "Live BeatAPI MCP server for Neon Banana (nano-banana-3-beta): 1K–8K from $0.025/img (up to 85% off Google list), transparent PNG, upscale, layer split, PDF & video inputs.",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/neon-banana-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40beatapi%2Fneon-banana-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-09T10:40:22.354Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 97
+    },
+    {
+      "name": "@beatapi/seedance-3-mcp",
+      "version": "1.2.0",
+      "description": "BeatAPI MCP server for Seedance 3: Seedance 3 watchlist integration running today on BeatAPI live Seedance 2.5 & 2.5 Flash (up to 4K, 30s, 50 omni refs, edit & extend).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/seedance-3-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40beatapi%2Fseedance-3-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-09T10:40:13.347Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 96
+    },
+    {
       "name": "@beatos/bridge-runner",
       "version": "0.1.0",
       "description": "BeatOS Bridge runner: a small program on your own computer that takes BeatOS tasks for your agent and works them with Claude Code. It only dials out to beatos.app.",
@@ -22320,6 +22392,30 @@
       "createdAt": "2026-07-30T20:56:49.656Z",
       "discoveredAt": "2026-07-30T22:05:08.036Z",
       "score": 80
+    },
+    {
+      "name": "@exponentialcms/edge",
+      "version": "1.0.2",
+      "description": "Edge runtime integration for the Exponential CMS (Cloudflare Workers, Vercel and Netlify edge functions, Deno Deploy): the webhook fetch handler, query answers cached in the Cache API by purge tag, and tag purges for Cloudflare and Netlify.",
+      "license": "MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later",
+      "repository": "https://github.com/se7enxweb/exponentialcms-edge",
+      "npmUrl": "https://www.npmjs.com/package/%40exponentialcms%2Fedge",
+      "category": "backend",
+      "createdAt": "2026-12-09T19:25:48.559Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 100
+    },
+    {
+      "name": "@exponentialcms/node",
+      "version": "1.0.2",
+      "description": "Node server integration for the Exponential CMS: the webhook route that drops cached pages on content changes, draft previews and CDN cache tags for Express, Fastify, Hono and NestJS, on shared raw-body and Web Request helpers.",
+      "license": "MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later",
+      "repository": "https://github.com/se7enxweb/exponentialcms-node",
+      "npmUrl": "https://www.npmjs.com/package/%40exponentialcms%2Fnode",
+      "category": "backend",
+      "createdAt": "2026-12-09T19:26:14.592Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 98
     },
     {
       "name": "@extantape/payload-plugin-audit-trail",
@@ -54614,6 +54710,30 @@
       "score": 100
     },
     {
+      "name": "@paymos/netlify",
+      "version": "1.0.0",
+      "description": "Official Netlify Functions v2, Netlify Edge Functions (Deno), and Netlify Build Plugin integration for Paymos custodial crypto payment processing — Web Crypto HMAC-SHA256 Merchant API client, RFC 9457 ProblemDetails handlers, raw-body webhook verification",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/netlify-paymos",
+      "npmUrl": "https://www.npmjs.com/package/%40paymos%2Fnetlify",
+      "category": "backend",
+      "createdAt": "2026-12-09T22:02:11.585Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 100
+    },
+    {
+      "name": "@paymos/supabase",
+      "version": "1.0.0",
+      "description": "Official Supabase Edge Functions and Postgres integration for Paymos custodial crypto payment processing — Web Crypto HMAC-SHA256 Merchant API client, RFC 9457 ProblemDetails handlers, raw-body webhook verification, and RLS-hardened Postgres sync.",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/supabase-paymos",
+      "npmUrl": "https://www.npmjs.com/package/%40paymos%2Fsupabase",
+      "category": "backend",
+      "createdAt": "2026-12-09T12:23:34.506Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 100
+    },
+    {
       "name": "@paymos/zod",
       "version": "1.0.0",
       "description": "Official Zod v4 schemas and Web Crypto HMAC-SHA256 webhook verification for Paymos custodial crypto payment processing (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 deposit networks and 11 withdrawal networks).",
@@ -58284,6 +58404,18 @@
       "createdAt": "2026-11-16T01:10:20.709Z",
       "discoveredAt": "2026-11-16T02:38:58.158Z",
       "score": 100
+    },
+    {
+      "name": "@rasyiqism/senior-dev-blueprint",
+      "version": "1.16.0",
+      "description": "Full-stack engineering blueprint skill for AI coding agents: anti-slop UI/UX, Bun + Vue 3 + Tailwind v4 + Drizzle standards, auth/RBAC, testing, CI/CD, observability, and production guardrails.",
+      "license": "MIT",
+      "repository": "https://github.com/rasyiqism/Senior-Dev-Blueprint",
+      "npmUrl": "https://www.npmjs.com/package/%40rasyiqism%2Fsenior-dev-blueprint",
+      "category": "testing",
+      "createdAt": "2026-12-09T10:23:41.588Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 99
     },
     {
       "name": "@ratel-ai/cloud-sdk",
@@ -70718,6 +70850,18 @@
       "score": 86
     },
     {
+      "name": "@touseef845/toolguard",
+      "version": "1.0.0",
+      "description": "Standalone, zero-dependency, framework-agnostic Tool Execution Engine for AI agents: contracts, signed receipts, blast-radius firewall, shadow diff sandbox, transactional sagas, and time-travel replay.",
+      "license": "MIT",
+      "repository": "https://github.com/touseefiqbal845/toolguard",
+      "npmUrl": "https://www.npmjs.com/package/%40touseef845%2Ftoolguard",
+      "category": "build-tools",
+      "createdAt": "2026-12-09T09:49:42.450Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 100
+    },
+    {
       "name": "@traceitx/react-native",
       "version": "0.4.2",
       "description": "React Native SDK for TraceItX — AI-ready in-app bug reporting, bridging the native iOS and Android reporter to your RN app. Supports phone, Apple TV, and Android TV.",
@@ -75134,6 +75278,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/dokuwiki-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for DokuWiki, the open-source wiki that keeps its pages in files, a pack for webship-js (Playwright and Cucumber): signing in and out and the refusals, reading a page and its namespace, editing it with the toolbar, preview, summa",
+      "license": "MIT",
+      "repository": "https://github.com/webship/dokuwiki-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fdokuwiki-steps",
+      "category": "testing",
+      "createdAt": "2026-12-10T10:56:24.190Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/espocrm-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for EspoCRM, the open-source CRM, a pack for webship-js (Playwright and Cucumber): logging in and its refusal, the cases, one case with its stream posts, status, assignee and teams, the list and the search, and what a user outsid",
@@ -75503,6 +75659,18 @@
       "category": "testing",
       "createdAt": "2026-11-21T12:20:24.428Z",
       "discoveredAt": "2026-11-22T02:55:13.713Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/statamic-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for Statamic, the flat-file CMS (its free Solo edition), a pack for webship-js (Playwright and Cucumber): signing in and out of the Control Panel and the refusal, entries with rich text saved as drafts and published, a field of s",
+      "license": "MIT",
+      "repository": "https://github.com/webship/statamic-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fstatamic-steps",
+      "category": "testing",
+      "createdAt": "2026-12-10T11:01:46.160Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
       "score": 100
     },
     {
@@ -81564,6 +81732,18 @@
       "createdAt": "2026-08-07T16:52:01.399Z",
       "discoveredAt": "2026-08-07T18:42:17.651Z",
       "score": 68
+    },
+    {
+      "name": "ai-audio-header-inspector",
+      "version": "1.0.0",
+      "description": "Zero-dependency CLI & 2026 benchmark to inspect MP3, WAV, FLAC & MP4 audio for C2PA JUMBF watermarks, Lavf/LAME AI encoder fingerprints, CBR/VBR & 24kHz shelves — by VoxErase",
+      "license": "MIT",
+      "repository": "https://github.com/VoxErase/ai-audio-header-inspector",
+      "npmUrl": "https://www.npmjs.com/package/ai-audio-header-inspector",
+      "category": "data",
+      "createdAt": "2026-12-09T11:39:43.402Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 97
     },
     {
       "name": "ai-coding-benchmark-solutions",
@@ -93372,6 +93552,18 @@
       "createdAt": "2026-10-30T13:26:15.206Z",
       "discoveredAt": "2026-10-31T02:10:31.841Z",
       "score": 89
+    },
+    {
+      "name": "deepsea-memory",
+      "version": "1.0.1",
+      "description": "DeepSea Memory: the open-source memory database for AI agents. An MCP-native long-term memory layer (HTTP API, JS SDK) in a single encrypted SQLite file, with hybrid recall, a bitemporal knowledge graph, provenance and scoped access control. Zero dependen",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/teddiesloco/deepsea-agent-memory",
+      "npmUrl": "https://www.npmjs.com/package/deepsea-memory",
+      "category": "backend",
+      "createdAt": "2026-12-10T04:37:04.910Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 100
     },
     {
       "name": "deepseek-harness-for-codex",
@@ -115070,6 +115262,18 @@
       "score": 88
     },
     {
+      "name": "mcp-premiere-pro",
+      "version": "1.0.1",
+      "description": "MCP server for Adobe Premiere Pro with 456 live-tested tools to edit timelines, apply effects and Lumetri Color, mix audio, add captions, export video and preview frames.",
+      "license": "MIT",
+      "repository": "https://github.com/Yavinesh2025/mcp-premiere-pro",
+      "npmUrl": "https://www.npmjs.com/package/mcp-premiere-pro",
+      "category": "testing",
+      "createdAt": "2026-12-10T11:06:31.736Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 97
+    },
+    {
       "name": "mcp-ptitchef",
       "version": "1.0.0",
       "description": "MCP server for Ptitchef. Search recipes, browse the category tree, read one with its ingredients and method, rescale it, and cook from what is in the fridge. No API key required.",
@@ -118154,6 +118358,18 @@
       "score": 90
     },
     {
+      "name": "n8n-nodes-happywan",
+      "version": "1.2.0",
+      "description": "n8n community node for HappyWan via BeatAPI (happywan): 4–45s 1080p AI video, up to 70 omni-modal inputs, native audio, and built-in edit & extend on BeatAPI (20% off official list).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/n8n-nodes-happywan",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-happywan",
+      "category": "backend",
+      "createdAt": "2026-12-09T10:09:14.910Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 98
+    },
+    {
       "name": "n8n-nodes-hefesto",
       "version": "0.1.1",
       "description": "n8n community node for Hefesto — Borah's ephemeral agent runtime (Cloudflare Worker, contract v0)",
@@ -118250,6 +118466,18 @@
       "score": 74
     },
     {
+      "name": "n8n-nodes-kling-5",
+      "version": "1.2.0",
+      "description": "n8n community node for Kling 5 via BeatAPI (kling-v4): Kling 5 watchlist integration running today on BeatAPI live Kling v4 & v4 Flash (3–30s 1080p video, up to 10 keyframes, native audio).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/n8n-nodes-kling-5",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-kling-5",
+      "category": "backend",
+      "createdAt": "2026-12-09T10:10:56.601Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 98
+    },
+    {
       "name": "n8n-nodes-lage-tiktok",
       "version": "1.0.2",
       "description": "Unofficial n8n community nodes for TikTok Login Kit OAuth (client_key) and TikTok Open API requests. Not affiliated with TikTok Inc. or ByteDance.",
@@ -118310,6 +118538,18 @@
       "score": 66
     },
     {
+      "name": "n8n-nodes-minimax-h4",
+      "version": "1.2.0",
+      "description": "n8n community node for MiniMax H4 via BeatAPI (minimax-h3): MiniMax H4 watchlist integration running today on BeatAPI live MiniMax H3 (4–30s up to 2K, multimodal references, from $0.02/sec).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/n8n-nodes-minimax-h4",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-minimax-h4",
+      "category": "backend",
+      "createdAt": "2026-12-09T10:11:04.529Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 99
+    },
+    {
       "name": "n8n-nodes-multi-model",
       "version": "1.0.1",
       "description": "Production-grade n8n Chat Model node that chains multiple LLM providers (OpenRouter, OpenAI-compatible, Gemini) with automatic failover, retries, circuit breakers and health-aware routing for the n8n AI Agent.",
@@ -118332,6 +118572,30 @@
       "createdAt": "2026-08-12T00:37:41.830Z",
       "discoveredAt": "2026-08-12T01:13:18.235Z",
       "score": 75
+    },
+    {
+      "name": "n8n-nodes-nano-banana-3",
+      "version": "2.1.0",
+      "description": "Live n8n community node for Nano Banana 3 (nano-banana-3-beta) via BeatAPI: 1K–8K from $0.025/img (up to 85% off Google), transparent PNG, upscale, layer split, PDF & video inputs.",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/n8n-nodes-nano-banana-3",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-nano-banana-3",
+      "category": "backend",
+      "createdAt": "2026-12-09T10:10:52.947Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 98
+    },
+    {
+      "name": "n8n-nodes-neon-banana",
+      "version": "2.1.0",
+      "description": "Live n8n community node for Neon Banana (nano-banana-3-beta) via BeatAPI: 1K–8K from $0.025/img (up to 85% off Google), transparent PNG, upscale, layer split, PDF & video inputs.",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/n8n-nodes-neon-banana",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-neon-banana",
+      "category": "backend",
+      "createdAt": "2026-12-09T10:11:09.418Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 97
     },
     {
       "name": "n8n-nodes-nukeapi",
@@ -118512,6 +118776,18 @@
       "createdAt": "2026-08-08T09:55:42.616Z",
       "discoveredAt": "2026-08-08T11:22:53.750Z",
       "score": 57
+    },
+    {
+      "name": "n8n-nodes-seedance-3",
+      "version": "1.2.0",
+      "description": "n8n community node for Seedance 3 via BeatAPI (seedance-2.5): Seedance 3 watchlist integration running today on BeatAPI live Seedance 2.5 & 2.5 Flash (up to 4K, 30s, 50 omni refs, edit & extend).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/n8n-nodes-seedance-3",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-seedance-3",
+      "category": "backend",
+      "createdAt": "2026-12-09T10:11:03.163Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 99
     },
     {
       "name": "n8n-nodes-seenby",
@@ -130958,6 +131234,18 @@
       "score": 80
     },
     {
+      "name": "react-native-liquid-tabbar",
+      "version": "1.0.0",
+      "description": "The iOS 26 Liquid Glass tab bar for React Native: a floating tab bar with a glass lens you can drag between tabs. Works on its own or with React Navigation, with a see-through fallback on Android and older iOS.",
+      "license": "MIT",
+      "repository": "https://github.com/grayxcviii/react-native-liquid-tabbar",
+      "npmUrl": "https://www.npmjs.com/package/react-native-liquid-tabbar",
+      "category": "frontend",
+      "createdAt": "2026-12-10T03:06:32.967Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 100
+    },
+    {
       "name": "react-native-live-widgets",
       "version": "1.0.0",
       "description": "All-in-One Live Activities (iOS 16.1+ WidgetKit / Dynamic Island), Live Updates (Android 16+ ProgressStyle) and Interactive Multi-Page Home Screen Widgets for React Native with Declarative Dynamic UI Engine",
@@ -132108,6 +132396,18 @@
       "createdAt": "2026-07-28T23:10:56.686Z",
       "discoveredAt": "2026-07-28T23:45:36.453Z",
       "score": 65
+    },
+    {
+      "name": "recoverykit",
+      "version": "1.0.0",
+      "description": "Training load, readiness and trends for coaching and recovery apps: session-RPE and heart-rate load, the acute:chronic ratio, readiness against each person's own baseline, and the words to show in 12 languages.",
+      "license": "MIT",
+      "repository": "https://github.com/janegil-staff/recoverykit",
+      "npmUrl": "https://www.npmjs.com/package/recoverykit",
+      "category": "frontend",
+      "createdAt": "2026-12-10T10:49:14.199Z",
+      "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 100
     },
     {
       "name": "recursive-fractal-engine",

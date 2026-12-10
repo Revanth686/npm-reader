@@ -1,11 +1,19 @@
 {
   "schemaVersion": 1,
-  "lastSequence": 151119840,
-  "lastRunAt": "2026-12-09T07:33:26.224Z",
+  "lastSequence": 151473361,
+  "lastRunAt": "2026-12-10T11:10:43.701Z",
   "initializedAt": "2026-07-25T12:19:44.344Z",
   "pendingPackages": [
     {
-      "name": "@hzab/cordova-plugin-file-upload",
+      "name": "@practice-library/runtime",
+      "attempts": 1
+    },
+    {
+      "name": "@millzotech/site-kit",
+      "attempts": 1
+    },
+    {
+      "name": "@millzotech/site-conformance",
       "attempts": 1
     }
   ]
