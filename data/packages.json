@@ -9302,6 +9302,42 @@
       "score": 76
     },
     {
+      "name": "@beatapi/flux-4-mcp",
+      "version": "1.0.0",
+      "description": "BeatAPI MCP server for Flux 4: Flux 4 watchlist integration running today on BeatAPI live FLUX 3.1 Image (Fast $0.015 / Quality $0.03, 1K–4K, up to 10 free reference images).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/flux-4-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40beatapi%2Fflux-4-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-11T03:24:58.575Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 97
+    },
+    {
+      "name": "@beatapi/gpt-image-3-mcp",
+      "version": "1.0.0",
+      "description": "BeatAPI MCP server for GPT Image 3: GPT Image 3 (Aurora) watchlist integration running today on BeatAPI live GPT Image 2.6 Flare & Sunburst Beta (1K $0.013, 4K $0.03, 16 refs & animated GIF).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/gpt-image-3-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40beatapi%2Fgpt-image-3-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-11T03:26:03.594Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 99
+    },
+    {
+      "name": "@beatapi/grok-imagine-3-mcp",
+      "version": "1.0.0",
+      "description": "BeatAPI MCP server for Grok Imagine 3: Grok Imagine 3 watchlist integration running today on BeatAPI live Grok Imagine Video 1.5 (1–15s 1080p, 64–69% off fal, 7 refs) & companion Image 2.0 ($0.026/img).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/grok-imagine-3-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40beatapi%2Fgrok-imagine-3-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-11T03:27:02.569Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 100
+    },
+    {
       "name": "@beatapi/happywan-mcp",
       "version": "1.2.0",
       "description": "Official BeatAPI MCP server for Alibaba HappyWan (Black Falcon, #1 on Arena): 4–45s 1080p AI video, up to 70 omni-modal references, native audio, video edit & extend — 20% off official list.",
@@ -9372,6 +9408,18 @@
       "createdAt": "2026-12-09T10:40:13.347Z",
       "discoveredAt": "2026-12-10T11:10:43.701Z",
       "score": 96
+    },
+    {
+      "name": "@beatapi/seedream-6-mcp",
+      "version": "1.0.0",
+      "description": "BeatAPI MCP server for Seedream 6: Seedream 6 watchlist integration running today on BeatAPI live Seedream 5.5 & Beta (from $0.0149/img, 25% off BytePlus, 10 refs & transparent PNG layers).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/seedream-6-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40beatapi%2Fseedream-6-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-11T03:23:51.023Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 98
     },
     {
       "name": "@beatos/bridge-runner",
@@ -12252,6 +12300,18 @@
       "createdAt": "2026-10-10T02:15:18.906Z",
       "discoveredAt": "2026-10-11T01:44:18.354Z",
       "score": 93
+    },
+    {
+      "name": "@capgo/capacitor-oauth",
+      "version": "9.0.0",
+      "description": "Capacitor plugin for generic OAuth 2.0 and OpenID Connect (OIDC) authentication with PKCE on iOS, Android, and Web (Okta, Auth0, Entra ID, Keycloak, Cognito).",
+      "license": "MPL-2.0",
+      "repository": "https://github.com/Cap-go/capacitor-oauth",
+      "npmUrl": "https://www.npmjs.com/package/%40capgo%2Fcapacitor-oauth",
+      "category": "devops",
+      "createdAt": "2026-12-11T02:22:44.711Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 95
     },
     {
       "name": "@capsbharg/agent-connect",
@@ -59078,6 +59138,30 @@
       "score": 59
     },
     {
+      "name": "@rehani10/llms-txt-kit",
+      "version": "1.0.0",
+      "description": "Lint and generate llms.txt files against the llmstxt.org proposal, with line numbers. Parses to a document you can render back to canonical markdown. Zero dependencies, plus a CLI for files, stdin and URLs.",
+      "license": "MIT",
+      "repository": "https://github.com/idrisiRehan/websync-plugins",
+      "npmUrl": "https://www.npmjs.com/package/%40rehani10%2Fllms-txt-kit",
+      "category": "cli",
+      "createdAt": "2026-12-11T05:58:31.812Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 100
+    },
+    {
+      "name": "@rehani10/store-check",
+      "version": "1.0.0",
+      "description": "One command to check what search engines and AI agents see on your store: robots.txt and AI crawler access, sitemap, llms.txt, page metadata, Product structured data, security headers and redirects.",
+      "license": "MIT",
+      "repository": "https://github.com/idrisiRehan/websync-plugins",
+      "npmUrl": "https://www.npmjs.com/package/%40rehani10%2Fstore-check",
+      "category": "data",
+      "createdAt": "2026-12-11T05:58:49.198Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 99
+    },
+    {
       "name": "@reintersect/svelte-check",
       "version": "4.7.4",
       "description": "Svelte Code Checker Terminal Interface",
@@ -59880,6 +59964,18 @@
       "createdAt": "2026-08-11T17:16:00.653Z",
       "discoveredAt": "2026-08-11T17:44:15.060Z",
       "score": 58
+    },
+    {
+      "name": "@ricardozengg/braid",
+      "version": "1.4.1",
+      "description": "Cross-harness coding agent orchestration CLI, plugin, and MCP server — connect Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok Build via async delegation and programmable workflows (braid-flow).",
+      "license": "MIT",
+      "repository": "https://github.com/RicardoZengg/braid",
+      "npmUrl": "https://www.npmjs.com/package/%40ricardozengg%2Fbraid",
+      "category": "backend",
+      "createdAt": "2026-12-11T05:00:27.928Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 100
     },
     {
       "name": "@richard.flp/portmaster",
@@ -68318,6 +68414,18 @@
       "score": 67
     },
     {
+      "name": "@tarandaly/data-api",
+      "version": "1.0.0",
+      "description": "Serve the Tarandaly Data API from Node.js applications with Knex: publish tables to the Tarandaly desktop app, which reads, changes and syncs them while your server stays the authority.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Tarandaly/node-data-api",
+      "npmUrl": "https://www.npmjs.com/package/%40tarandaly%2Fdata-api",
+      "category": "backend",
+      "createdAt": "2026-12-10T21:19:05.452Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 96
+    },
+    {
       "name": "@tarekraafat/cabinet",
       "version": "0.1.0",
       "description": "A productivity kit that makes one person a whole team: build anything with AI agents while you bring the vision and the final say. Roles with clear authority, handoffs, a daily brief and sign-off queue, independent review, push guardrails, schedules and e",
@@ -70464,6 +70572,18 @@
       "createdAt": "2026-08-02T16:14:03.094Z",
       "discoveredAt": "2026-08-02T16:51:04.462Z",
       "score": 59
+    },
+    {
+      "name": "@tir.jp/refpack",
+      "version": "1.0.0",
+      "description": "Pack and unpack JS values into a JSON-compatible node table while preserving shared references, cycles, undefined, BigInt, Map, Set and other non-JSON values.",
+      "license": "Zlib",
+      "repository": "https://github.com/ayamada/refpack",
+      "npmUrl": "https://www.npmjs.com/package/%40tir.jp%2Frefpack",
+      "category": "data",
+      "createdAt": "2026-12-10T21:52:13.760Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 95
     },
     {
       "name": "@tjakoen/proof",
@@ -75194,6 +75314,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/cakephp-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for CakePHP apps, a pack for webship-js (Playwright and Cucumber): logging in and out with the Authentication plugin, the baked lists, records and forms (pagination, sort links, validation errors, delete with its confirmation), f",
+      "license": "MIT",
+      "repository": "https://github.com/webship/cakephp-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fcakephp-steps",
+      "category": "testing",
+      "createdAt": "2026-12-10T12:54:57.175Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/codeigniter-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for apps made from the official app starter with the official auth library, a plugin for webship-js (Playwright and Cucumber): the session and the login link through the mail, remembering a login, registration refusals, groups an",
@@ -75647,6 +75779,18 @@
       "category": "testing",
       "createdAt": "2026-11-19T18:18:49.467Z",
       "discoveredAt": "2026-11-20T03:54:40.809Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/shopware-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for Shopware 6, the open-source e-commerce platform (Community Edition), a pack for webship-js (Playwright and Cucumber): signing in to the storefront and to the administration and the refusals, categories, listing filters and so",
+      "license": "MIT",
+      "repository": "https://github.com/webship/shopware-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fshopware-steps",
+      "category": "testing",
+      "createdAt": "2026-12-10T14:02:54.591Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
       "score": 100
     },
     {
@@ -76608,6 +76752,18 @@
       "createdAt": "2026-09-21T13:03:56.641Z",
       "discoveredAt": "2026-09-21T18:09:38.027Z",
       "score": 88
+    },
+    {
+      "name": "@workflowbuilder/ui",
+      "version": "2.0.0",
+      "description": "Workflow Builder's component library: accessible, themeable React UI primitives (button, input, select, modal, menu, date picker, switch, tooltip, and more) built on Base UI, plus diagram building blocks for node/edge UIs.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/synergycodes/workflowbuilder",
+      "npmUrl": "https://www.npmjs.com/package/%40workflowbuilder%2Fui",
+      "category": "frontend",
+      "createdAt": "2026-10-02T14:30:00.309Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 98
     },
     {
       "name": "@workgroove/wgr",
@@ -81782,6 +81938,18 @@
       "score": 90
     },
     {
+      "name": "ai-crawler-log",
+      "version": "1.0.0",
+      "description": "See which AI crawlers read your site from your own access logs: requests per crawler, the pages and products they fetch, the errors they get, and which claimed crawlers are fakes, checked against the IP lists their operators publish. No third-party depend",
+      "license": "MIT",
+      "repository": "https://github.com/idrisiRehan/websync-plugins",
+      "npmUrl": "https://www.npmjs.com/package/ai-crawler-log",
+      "category": "cli",
+      "createdAt": "2026-12-11T05:58:17.233Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 100
+    },
+    {
       "name": "ai-devtoolkit",
       "version": "0.7.0",
       "description": "🛠️ 开发者工具箱：AI 技能包生成 · 代码搜索 · 环境迁移（Cursor / Codex / Claude）",
@@ -84674,6 +84842,18 @@
       "score": 75
     },
     {
+      "name": "automationnation-mcp",
+      "version": "1.3.0",
+      "description": "MCP server with 18 data tools for AI agents: Google web search, Flights, Hotels, Shopping, News, Images, Videos, Jobs, Trends, Maps leads, Ads Transparency, YouTube transcripts, app reviews and AI visibility. Runs AutomationNation's Apify Actors on your A",
+      "license": "MIT",
+      "repository": "https://github.com/retracn/automationnation-mcp",
+      "npmUrl": "https://www.npmjs.com/package/automationnation-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-10T16:46:34.416Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 100
+    },
+    {
       "name": "autopilot-ai",
       "version": "1.2.0",
       "description": "autopilot (formerly kimiflare): a terminal coding agent that runs any OpenRouter model with your own key. Per-turn billed cost, web search, GitHub, headless browser, LSP, MCP, local memory.",
@@ -84972,6 +85152,18 @@
       "createdAt": "2026-07-29T15:01:00.006Z",
       "discoveredAt": "2026-07-29T15:45:20.548Z",
       "score": 82
+    },
+    {
+      "name": "bambu-lab-mcp",
+      "version": "1.1.0",
+      "description": "MCP server that connects Claude, Cursor and other AI assistants to the official Bambu Lab Wiki and to your own Bambu Studio: presets, .3mf projects, AMS and HMS error codes. Read-only.",
+      "license": "MIT",
+      "repository": "https://github.com/Sh0oya/bambu-lab-mcp",
+      "npmUrl": "https://www.npmjs.com/package/bambu-lab-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-10T23:41:16.941Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 95
     },
     {
       "name": "bambu-wiki-mcp",
@@ -91610,6 +91802,18 @@
       "score": 82
     },
     {
+      "name": "cortico-world-super-agent",
+      "version": "3.0.0",
+      "description": "Super Agent? — Zero-dependency Cortico / Coopanion World and standalone MCP stdio server for Linux and Windows starting safely in workspace-write mode with deployment/Memory guardrails, hardlink rejection, compile-time profile policy kernel, atomic file e",
+      "license": "AGPL-3.0-or-later",
+      "repository": "https://github.com/rtmhjx/cortico-world-self-evolution",
+      "npmUrl": "https://www.npmjs.com/package/cortico-world-super-agent",
+      "category": "backend",
+      "createdAt": "2026-12-11T04:15:26.955Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 100
+    },
+    {
       "name": "cosmemilton-report",
       "version": "0.1.0",
       "description": "Report builder React para Next.js — definição declarativa de relatórios com export em PDF, CSV, XLSX, JSON e TSV, editor visual de layout e config em camadas.",
@@ -91920,6 +92124,18 @@
       "createdAt": "2026-11-30T10:16:44.516Z",
       "discoveredAt": "2026-12-01T11:38:15.229Z",
       "score": 93
+    },
+    {
+      "name": "create-exponentialcms",
+      "version": "1.0.1",
+      "description": "Scaffolds an app on the Exponential CMS: a React or Vue (Vite) SPA that renders a typed query in about ten lines, or a full-stack Next.js, Nuxt, SvelteKit or Astro starter with codegen, cache-tag webhooks and draft previews; and starts Exponential 6 with",
+      "license": "MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later",
+      "repository": "https://github.com/se7enxweb/create-exponentialcms",
+      "npmUrl": "https://www.npmjs.com/package/create-exponentialcms",
+      "category": "frontend",
+      "createdAt": "2026-12-11T06:20:18.544Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 100
     },
     {
       "name": "create-express-auth-app",
@@ -102852,6 +103068,18 @@
       "createdAt": "2026-08-11T00:23:47.562Z",
       "discoveredAt": "2026-08-11T01:05:34.741Z",
       "score": 79
+    },
+    {
+      "name": "fieldsync",
+      "version": "1.0.0",
+      "description": "Offline-first sync for Expo, React Native and web apps: a crash-safe queue, field-by-field merging with a hybrid logical clock, React hooks, and a server for Express and MongoDB.",
+      "license": "MIT",
+      "repository": "https://github.com/janegil-staff/fieldsync",
+      "npmUrl": "https://www.npmjs.com/package/fieldsync",
+      "category": "frontend",
+      "createdAt": "2026-12-10T12:05:59.024Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 97
     },
     {
       "name": "fielizator",
@@ -118190,6 +118418,18 @@
       "score": 76
     },
     {
+      "name": "n8n-nodes-flux-4",
+      "version": "1.0.0",
+      "description": "n8n community node for Flux 4 via BeatAPI (flux-3.1-image): Flux 4 watchlist integration running today on BeatAPI live FLUX 3.1 Image (Fast $0.015 / Quality $0.03, 1K–4K, up to 10 free reference images).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/n8n-nodes-flux-4",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-flux-4",
+      "category": "backend",
+      "createdAt": "2026-12-11T03:25:27.406Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 100
+    },
+    {
       "name": "n8n-nodes-fox-schema-sql-builder",
       "version": "0.1.0",
       "description": "Multi-dialect SQL Builder for n8n powered by @foxschema/core (Postgres, MySQL/MariaDB, SQL Server, Oracle). Db2 is not supported.",
@@ -118344,6 +118584,30 @@
       "createdAt": "2026-08-07T17:38:49.617Z",
       "discoveredAt": "2026-08-07T18:42:17.651Z",
       "score": 63
+    },
+    {
+      "name": "n8n-nodes-gpt-image-3",
+      "version": "1.0.0",
+      "description": "n8n community node for GPT Image 3 via BeatAPI (gpt-image-2.6-flare-beta): GPT Image 3 (Aurora) watchlist integration running today on BeatAPI live GPT Image 2.6 Flare & Sunburst Beta (1K $0.013, 4K $0.03, 16 refs & animated GIF).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/n8n-nodes-gpt-image-3",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-gpt-image-3",
+      "category": "backend",
+      "createdAt": "2026-12-11T03:26:26.151Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 100
+    },
+    {
+      "name": "n8n-nodes-grok-imagine-3",
+      "version": "1.0.0",
+      "description": "n8n community node for Grok Imagine 3 via BeatAPI (grok-imagine-video-1.5): Grok Imagine 3 watchlist integration running today on BeatAPI live Grok Imagine Video 1.5 (1–15s 1080p, 64–69% off fal, 7 refs) & companion Image 2.0 ($0.026/img).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/n8n-nodes-grok-imagine-3",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-grok-imagine-3",
+      "category": "backend",
+      "createdAt": "2026-12-11T03:27:17.522Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 100
     },
     {
       "name": "n8n-nodes-grok-official",
@@ -118788,6 +119052,18 @@
       "createdAt": "2026-12-09T10:11:03.163Z",
       "discoveredAt": "2026-12-10T11:10:43.701Z",
       "score": 99
+    },
+    {
+      "name": "n8n-nodes-seedream-6",
+      "version": "1.0.0",
+      "description": "n8n community node for Seedream 6 via BeatAPI (seedream-5.5): Seedream 6 watchlist integration running today on BeatAPI live Seedream 5.5 & Beta (from $0.0149/img, 25% off BytePlus, 10 refs & transparent PNG layers).",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/n8n-nodes-seedream-6",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-seedream-6",
+      "category": "backend",
+      "createdAt": "2026-12-11T03:24:16.422Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 100
     },
     {
       "name": "n8n-nodes-seenby",
@@ -141770,6 +142046,18 @@
       "score": 79
     },
     {
+      "name": "tivrin-mcp",
+      "version": "1.3.1",
+      "description": "Official Tivrin MCP CLI, stdio-to-HTTP bridge & client configurator — connect Claude Desktop, Cursor, Windsurf, VS Code, Cline & Zed to 500,000+ open roles across 34,000+ employers & 28+ international markets.",
+      "license": "MIT",
+      "repository": "https://github.com/tivrin/tivrin-mcp-server",
+      "npmUrl": "https://www.npmjs.com/package/tivrin-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-11T11:44:26.138Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 100
+    },
+    {
       "name": "tkntracker",
       "version": "1.0.0",
       "description": "Track AI tokens across Claude Code, Codex, Cursor, Grok, OpenCode & 20+ agents. Local-first dashboard. One command: tkntracker web",
@@ -148392,6 +148680,18 @@
       "createdAt": "2026-08-07T14:57:56.083Z",
       "discoveredAt": "2026-08-07T15:50:48.842Z",
       "score": 57
+    },
+    {
+      "name": "zynx-ica",
+      "version": "1.0.0",
+      "description": "Modular Instagram Chat API (ICA) library in Node.js powered by HyperMQTT, runtime queue & session engine, network diagnostics, and anti-detection safeguards",
+      "license": "MIT",
+      "repository": "https://github.com/zynxshihab/Zynx-Ica",
+      "npmUrl": "https://www.npmjs.com/package/zynx-ica",
+      "category": "backend",
+      "createdAt": "2026-12-10T13:45:23.585Z",
+      "discoveredAt": "2026-12-11T11:58:13.606Z",
+      "score": 95
     }
   ]
 }
