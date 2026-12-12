@@ -3626,6 +3626,18 @@
       "score": 98
     },
     {
+      "name": "@alliumcloud/allium-content-delivery-sdk",
+      "version": "1.0.1",
+      "description": "Allium Content Delivery SDK — browser-native and pixel-streamed 3D content with one SDK key: live catalog, delivery configuration (render switch, GPU ladder, regions), sessions, and the pixel-streaming player with two-track alpha, device profiles and AR s",
+      "license": "MIT",
+      "repository": "https://github.com/New-Game-Plus-Inc/allium-content-delivery-sdk",
+      "npmUrl": "https://www.npmjs.com/package/%40alliumcloud%2Fallium-content-delivery-sdk",
+      "category": "frontend",
+      "createdAt": "2026-12-12T08:29:24.923Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 98
+    },
+    {
       "name": "@allma/flow-builder",
       "version": "0.2.0",
       "description": "TypeScript builder and CLI for authoring Allma flow definitions as code, with compile-time type safety and a deterministic JSON artifact.",
@@ -6780,6 +6792,18 @@
       "createdAt": "2026-11-01T06:37:42.664Z",
       "discoveredAt": "2026-11-02T02:14:35.517Z",
       "score": 100
+    },
+    {
+      "name": "@archwayai/cmp",
+      "version": "1.0.0",
+      "description": "Archway CMP: open-source consent banner and privacy signals for Shopify Customer Privacy API, Google Consent Mode v2, Global Privacy Control, and IAB TCF v2.4 readiness",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Archway-AI/archway-pixel",
+      "npmUrl": "https://www.npmjs.com/package/%40archwayai%2Fcmp",
+      "category": "backend",
+      "createdAt": "2026-12-11T19:27:04.995Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 96
     },
     {
       "name": "@archymedes/friday",
@@ -20222,6 +20246,18 @@
       "score": 74
     },
     {
+      "name": "@dxbmark/icons",
+      "version": "1.0.0",
+      "description": "DXBMARK icon system: the complete Tabler Icons 3.56.0 catalogue in Technology Outline, Premium Duotone and upstream Filled, plus DXBMARK Core, in one self-contained package.",
+      "license": "MIT",
+      "repository": "https://github.com/DXBMARK/icons",
+      "npmUrl": "https://www.npmjs.com/package/%40dxbmark%2Ficons",
+      "category": "frontend",
+      "createdAt": "2026-12-12T11:06:09.959Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 97
+    },
+    {
       "name": "@dyanet/iso-date",
       "version": "0.1.0",
       "description": "Zero-dependency date utilities for TypeScript/JavaScript: everyday arithmetic/comparison (Temporal-backed) plus a strict ISO 8601 validation/parsing family",
@@ -31574,6 +31610,102 @@
       "score": 93
     },
     {
+      "name": "@handijitcom/date",
+      "version": "1.0.0",
+      "description": "Dependency-free calendar dates and time zones: day arithmetic on yyyy-MM-dd dates that no daylight saving change can bend, wall-clock time in any IANA zone to an instant and back through Intl alone, dd.MM.yyyy HH:mm text and the Turkish day and month name",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/date",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdate",
+      "category": "utilities",
+      "createdAt": "2026-12-11T22:13:15.516Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/decimal",
+      "version": "1.0.0",
+      "description": "Fixed-point money, quantity, price, rate and percentage arithmetic: branded scaled integers, BigInt intermediate products, one rounding rule, the line, tax and currency formulas, allocation that keeps every kuruş, exact decimal text and Zod schemas that c",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/decimal",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdecimal",
+      "category": "data",
+      "createdAt": "2026-12-11T21:50:23.367Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/devices",
+      "version": "1.0.0",
+      "description": "Devices for Han Dijit desktop programs, without native modules: keyboard-wedge barcode scanner detection, the scanner claim, scanned-or-typed entry, keyboard layout repair (Turkish Q vs US), a scanner test that says what is wrong with the set-up, Web Seri",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/devices",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdevices",
+      "category": "testing",
+      "createdAt": "2026-12-11T22:30:23.456Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/domain-customer-approval",
+      "version": "1.0.0",
+      "description": "The customer approval of Han Dijit desktop programs on the data contract: a request for listed lines sent through an outbound port with a six-digit one-time code (72 hours, locked after five wrong codes) or taken without a code; the answer line by line wi",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/domain-customer-approval",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdomain-customer-approval",
+      "category": "frontend",
+      "createdAt": "2026-12-12T08:22:50.957Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/domain-dynamic-form",
+      "version": "1.0.0",
+      "description": "The form engine of Han Dijit desktop programs on the data contract: templates with unchangeable revisions in force from a day, eight field types, responses bound to their revision, required-field checks, previous values, quick entry of normal answers, a r",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/domain-dynamic-form",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdomain-dynamic-form",
+      "category": "frontend",
+      "createdAt": "2026-12-12T08:44:30.943Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/domain-product",
+      "version": "1.0.0",
+      "description": "The product card of Han Dijit desktop programs on the data contract: units and conversions, a group tree, variant axes and the size-colour grid, barcodes and product codes, supplier items, taxes, price lists and line prices, Turkish search and sort keys;",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/domain-product",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdomain-product",
+      "category": "frontend",
+      "createdAt": "2026-12-12T07:57:48.914Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/domain-scheduling",
+      "version": "1.0.0",
+      "description": "Resource planning for Han Dijit desktop programs on @handijitcom/data: resources, working calendars with public holidays, availability and leaves, wall-clock appointments, sessions and plan entries checked for conflicts on every resource, recurring series",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/domain-scheduling",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdomain-scheduling",
+      "category": "frontend",
+      "createdAt": "2026-12-12T12:10:10.216Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/domain-tax",
+      "version": "1.0.0",
+      "description": "Tax arithmetic of Han Dijit's desktop programs: one document calculation with sequential and document discounts spread to the kuruş, percent and fixed ÖTV, VAT-inclusive prices, VAT withholding, stopaj and per-rate VAT; net to gross for the freelance rece",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/domain-tax",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdomain-tax",
+      "category": "frontend",
+      "createdAt": "2026-12-12T07:44:50.455Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
       "name": "@handijitcom/electron",
       "version": "1.0.0",
       "description": "The core of an Electron desktop program in one dependency-free package: secure windows, the app:// protocol with a strict CSP, a typed Zod IPC contract, settings and secret stores, a redacting logger, silent printing, browser sign-in with RFC 8252 loopbac",
@@ -31598,6 +31730,30 @@
       "score": 99
     },
     {
+      "name": "@handijitcom/formula",
+      "version": "1.0.0",
+      "description": "A safe expression language without eval: exact decimal arithmetic on scaled integers with one rounding at the result, comparisons, boolean logic, Turkish decimals and Turkish function names, calendar-day functions, typed variables from the host, host-regi",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/formula",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fformula",
+      "category": "backend",
+      "createdAt": "2026-12-11T22:59:58.382Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/recurrence",
+      "version": "1.0.0",
+      "description": "Recurrence rules as JSON: daily, weekly, monthly and yearly rules with month days, the last day and the nth weekday, a count or an end date, excluded days, Turkish public holidays skipped or moved to a business day, occurrences in the company's time zone",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/recurrence",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Frecurrence",
+      "category": "utilities",
+      "createdAt": "2026-12-12T07:51:35.278Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
       "name": "@handijitcom/tr",
       "version": "1.0.0",
       "description": "Dependency-free Türkiye helpers: Turkish-aware slugs, search folding and casing, lira amounts in integer kuruş, VAT, TCKN/VKN/IBAN/phone validation, dd.MM.yyyy dates and the 81 provinces.",
@@ -31608,6 +31764,18 @@
       "createdAt": "2026-11-27T19:45:07.300Z",
       "discoveredAt": "2026-11-28T04:37:38.965Z",
       "score": 98
+    },
+    {
+      "name": "@handijitcom/tr-codes",
+      "version": "1.0.0",
+      "description": "Türkiye's official code tables, dated and sourced: GİB's unit, tax type, exemption, withholding and scenario codes from the UBL-TR code list, the country and payment means codes GİB accepts, ISO 4217 currencies with minor units, the 973 districts per prov",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/tr-codes",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Ftr-codes",
+      "category": "devops",
+      "createdAt": "2026-12-11T22:53:24.117Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
     },
     {
       "name": "@handijitcom/utils",
@@ -50330,6 +50498,18 @@
       "score": 77
     },
     {
+      "name": "@ninjasin150/four.js",
+      "version": "1.3.0",
+      "description": "Four.js — a Blender-DNA, Unreal-style 3D game engine for the web. Rust/Wasm speed core, WebGPU->WebGL2 auto backend, drop-in Three.js migration shim, PBR + GI + ACES + post FX, deterministic physics, particles, audio, input and zero-server co-op multiplay",
+      "license": "MIT",
+      "repository": "https://github.com/NinjaSin150/four.js",
+      "npmUrl": "https://www.npmjs.com/package/%40ninjasin150%2Ffour.js",
+      "category": "backend",
+      "createdAt": "2026-12-11T19:46:33.639Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
       "name": "@ninjavault/cdn",
       "version": "100.42.1",
       "description": "Typed, zero-dependency Node.js / TypeScript client for the NinjaVault CDN Server: upload, search, download, delete, public and presigned URLs.",
@@ -54768,6 +54948,18 @@
       "createdAt": "2026-12-08T19:05:44.384Z",
       "discoveredAt": "2026-12-09T07:33:26.224Z",
       "score": 100
+    },
+    {
+      "name": "@paymos/graphql",
+      "version": "1.0.0",
+      "description": "Official Paymos GraphQL integration with modular SDL, opt-in resolvers, request-scoped DataLoaders, canonical HMAC-SHA256 Merchant API client, and Web Fetch webhook verification.",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/graphql-paymos",
+      "npmUrl": "https://www.npmjs.com/package/%40paymos%2Fgraphql",
+      "category": "backend",
+      "createdAt": "2026-12-11T19:51:13.964Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 97
     },
     {
       "name": "@paymos/netlify",
@@ -82922,6 +83114,18 @@
       "score": 58
     },
     {
+      "name": "amazon-creators-kit",
+      "version": "1.1.1",
+      "description": "Production-ready TypeScript CLI (`amz`) and stdio MCP server (`amz-mcp`) for the Amazon Creators API v1 (PA-API 5.0 replacement) with multi-site routing, shared SQLite OAuth/rate-limit/23h cache, and affiliate ASIN auditing.",
+      "license": "MIT",
+      "repository": "https://github.com/savethepolarbears/amazon-creators-kit",
+      "npmUrl": "https://www.npmjs.com/package/amazon-creators-kit",
+      "category": "backend",
+      "createdAt": "2026-12-11T13:25:55.077Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
       "name": "amazon-settlement-mcp",
       "version": "0.1.0",
       "description": "MCP server for Amazon Flat File V2 settlement reports: look up the fee codes Amazon never published, and reconcile a report to catch the mistakes that do not raise an error. Runs locally, makes no network requests.",
@@ -89306,6 +89510,18 @@
       "score": 69
     },
     {
+      "name": "cj-affiliate-mcp",
+      "version": "1.4.0",
+      "description": "CLI, local MCP server, and multi-client agent plugins for CJ Affiliate (Commission Junction) publisher APIs. Read-only by default; promotional property writes require explicit opt-in.",
+      "license": "MIT",
+      "repository": "https://github.com/savethepolarbears/cj-affiliate-mcp",
+      "npmUrl": "https://www.npmjs.com/package/cj-affiliate-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-11T13:22:38.786Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 98
+    },
+    {
       "name": "cknb-ab-probe",
       "version": "2.30.5",
       "description": "Cknb 万能执行员（Ck Universal Executor）— Agent Skills 技能包：渗透 / 逆向 / 爆破 / 注册机 / 免杀 / 造假素材 / 社工 / 取证 / 自动化；默认安装 Pi + OpenCode + DeepSeek Harness，Claude Code / Grok / OpenMinis 显式指定",
@@ -89388,6 +89604,18 @@
       "createdAt": "2026-08-08T16:51:25.240Z",
       "discoveredAt": "2026-08-08T16:57:46.605Z",
       "score": 91
+    },
+    {
+      "name": "claude-code-auto-switcher",
+      "version": "1.0.0",
+      "description": "Automatic account switcher for Claude Code: moves to your Claude account with the most quota left before the 5-hour usage limit. No re-login, continues by itself. VS Code extension and CLI, Windows and Linux.",
+      "license": "MIT",
+      "repository": "https://github.com/ranajawadriaz/claude-code-account-switcher",
+      "npmUrl": "https://www.npmjs.com/package/claude-code-auto-switcher",
+      "category": "cli",
+      "createdAt": "2026-12-12T08:26:54.492Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
     },
     {
       "name": "claude-code-branching",
@@ -105698,6 +105926,18 @@
       "score": 86
     },
     {
+      "name": "goaisong-mcp",
+      "version": "1.0.0",
+      "description": "Local-only, zero-network MIT audio analysis & songwriting MCP server and CLI (BS.1770-4 / EBU R128 loudness, 4x True Peak, BPM, Camelot key, lyrics flow, LRC/SRT timing).",
+      "license": "MIT",
+      "repository": "https://github.com/goaisong/goaisong-mcp",
+      "npmUrl": "https://www.npmjs.com/package/goaisong-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-11T17:46:18.825Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 97
+    },
+    {
       "name": "godot-assistant",
       "version": "1.0.0",
       "description": "Production-grade MCP server for the Godot Engine. Lets AI coding agents inspect, edit, run, and visually verify Godot 4 projects.",
@@ -119714,6 +119954,18 @@
       "score": 62
     },
     {
+      "name": "nemesis-security",
+      "version": "1.0.1",
+      "description": "N.E.M.E.S.I.S. (Neural Evaluation, Monitoring & Exploitation Security Intelligence System): open-source AI security agent that finds, proves and fixes security risks in code, dependencies and AI apps. Zero dependencies, zero telemetry, every feature free.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/nemesis",
+      "npmUrl": "https://www.npmjs.com/package/nemesis-security",
+      "category": "devops",
+      "createdAt": "2026-12-12T09:08:43.150Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
       "name": "neon-usage",
       "version": "0.1.0",
       "description": "Read-only Neon consumption collection, reporting, and labeled cost estimation with lossless numbers, explicit coverage, and verifiable provenance",
@@ -120792,6 +121044,18 @@
       "createdAt": "2026-08-21T12:37:35.696Z",
       "discoveredAt": "2026-08-21T13:02:22.518Z",
       "score": 88
+    },
+    {
+      "name": "nixi-epp",
+      "version": "1.0.0",
+      "description": "EPP client for the .IN Registry (NIXI, inregistry): register and manage .in domains over EPP on the platform operated by Tucows Registry Services (TRS). Unofficial, zero dependencies, TypeScript.",
+      "license": "MIT",
+      "repository": "https://github.com/allswebtech/nixi-epp-node",
+      "npmUrl": "https://www.npmjs.com/package/nixi-epp",
+      "category": "frontend",
+      "createdAt": "2026-12-12T09:48:08.485Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 99
     },
     {
       "name": "nklient",
@@ -124908,6 +125172,18 @@
       "createdAt": "2026-08-05T10:13:58.324Z",
       "discoveredAt": "2026-08-05T10:27:55.708Z",
       "score": 84
+    },
+    {
+      "name": "partnerize-kit",
+      "version": "2.2.0",
+      "description": "Partnerize API CLI (pz) & stdio MCP server (pz-mcp) in TypeScript for v1, v2, v3 & Reporting (OpenAPI 1.4.99). Features 15 guardrailed MCP tools, token-cost-aware v3 Analytics, multi-currency reporting, automated dispute scanning, zero-quota prf.hn deep l",
+      "license": "MIT",
+      "repository": "https://github.com/savethepolarbears/partnerize-kit",
+      "npmUrl": "https://www.npmjs.com/package/partnerize-kit",
+      "category": "backend",
+      "createdAt": "2026-12-11T13:16:26.107Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
     },
     {
       "name": "paseo-accounts",
@@ -135506,6 +135782,18 @@
       "score": 58
     },
     {
+      "name": "sector-icons",
+      "version": "1.0.0",
+      "description": "120 free Classic trade icons (plumber, electrician, HVAC, handyman, cleaning, landscaper, mechanic, carpenter, appliance repair, farmer, winery, brewery) as SVG files and React components. CC BY 4.0.",
+      "license": "CC-BY-4.0",
+      "repository": "https://github.com/michaelbollin/sector-icons",
+      "npmUrl": "https://www.npmjs.com/package/sector-icons",
+      "category": "frontend",
+      "createdAt": "2026-12-11T21:45:43.006Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 99
+    },
+    {
       "name": "secure-sms-webhook",
       "version": "0.1.0",
       "description": "Security-first SMS webhook signature validation, replay protection, payload checks, PII redaction, and a defensive local tester.",
@@ -141444,6 +141732,18 @@
       "createdAt": "2026-08-13T10:21:37.190Z",
       "discoveredAt": "2026-08-13T10:54:57.611Z",
       "score": 86
+    },
+    {
+      "name": "text-analytic",
+      "version": "1.0.0",
+      "description": "TextAnalytic library for analysis of text: cursor position, statistics, Unicode properties and names of characters, encodings, conversions and watched characters. Works fully offline.",
+      "license": "CC-BY-SA-4.0",
+      "repository": "https://github.com/iiic/textAnalytic",
+      "npmUrl": "https://www.npmjs.com/package/text-analytic",
+      "category": "frontend",
+      "createdAt": "2026-12-11T18:05:56.385Z",
+      "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 98
     },
     {
       "name": "text-bubbles",
