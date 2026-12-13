@@ -422,6 +422,18 @@
       "score": 95
     },
     {
+      "name": "@1eonardo-dev/monitoring-client",
+      "version": "1.0.0",
+      "description": "Cliente JavaScript/TypeScript para reportar los errores de backends Node.js (Express, Fastify, NestJS, Next.js) a una plataforma de monitoreo de errores.",
+      "license": "MIT",
+      "repository": "https://github.com/1eonardo-dev/monitoring-client-js",
+      "npmUrl": "https://www.npmjs.com/package/%401eonardo-dev%2Fmonitoring-client",
+      "category": "backend",
+      "createdAt": "2026-12-12T16:48:07.112Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 92
+    },
+    {
       "name": "@1jehuang/jcode-sdk",
       "version": "1.0.1",
       "description": "TypeScript SDK for the jcode harness API (protocol v1)",
@@ -21038,6 +21050,18 @@
       "score": 70
     },
     {
+      "name": "@ekwo-ai/aeat-ubl",
+      "version": "0.36.0",
+      "description": "The Spanish B2B electronic invoice of the AEAT public e-invoicing solution (Orden HAC/1028/2026, annex I): EN 16931 in UBL, from a posted document, with every published rule the file breaks named by its identifier. Built on @ekwo-ai/peppol-ubl.",
+      "license": "MIT",
+      "repository": "https://github.com/Ekwo-ai/ekwo-os",
+      "npmUrl": "https://www.npmjs.com/package/%40ekwo-ai%2Faeat-ubl",
+      "category": "devops",
+      "createdAt": "2026-12-12T16:31:35.538Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 90
+    },
+    {
       "name": "@ekwo-ai/camt053",
       "version": "0.4.1",
       "description": "Reads an ISO 20022 bank-to-customer statement (camt.053) into plain objects in TypeScript: account, balances and lines, amounts as decimal strings, and what does not add up. Zero dependencies, its own strict XML reader.",
@@ -26016,6 +26040,18 @@
       "createdAt": "2026-08-01T15:43:36.700Z",
       "discoveredAt": "2026-08-01T15:48:21.608Z",
       "score": 56
+    },
+    {
+      "name": "@ghchinoy/demo-widgets",
+      "version": "1.3.0",
+      "description": "Accessible Lit 3 WebComponents for image comparison, magnify loupes, Markdown docs, and HTML-in-Canvas SVG layers.",
+      "license": "MIT",
+      "repository": "https://github.com/ghchinoy/demo-widgets",
+      "npmUrl": "https://www.npmjs.com/package/%40ghchinoy%2Fdemo-widgets",
+      "category": "utilities",
+      "createdAt": "2026-12-12T18:19:30.760Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 91
     },
     {
       "name": "@ghilteras/opencode-agent-memory",
@@ -31646,6 +31682,18 @@
       "score": 100
     },
     {
+      "name": "@handijitcom/domain-commission",
+      "version": "1.0.0",
+      "description": "Commission and earned pay of Han Dijit desktop programs: pay rules (percentage, per job, hourly, per session, per participant, stage shares, return-job window), tiered sales plans, shares, periods computed from engine facts and rounded once, carry-over, a",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/domain-commission",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdomain-commission",
+      "category": "frontend",
+      "createdAt": "2026-12-12T20:29:04.344Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 100
+    },
+    {
       "name": "@handijitcom/domain-customer-approval",
       "version": "1.0.0",
       "description": "The customer approval of Han Dijit desktop programs on the data contract: a request for listed lines sent through an outbound port with a six-digit one-time code (72 hours, locked after five wrong codes) or taken without a code; the answer line by line wi",
@@ -31682,6 +31730,18 @@
       "score": 100
     },
     {
+      "name": "@handijitcom/domain-safekeeping",
+      "version": "1.0.0",
+      "description": "Customer goods kept by a business for Han Dijit programs: safekeeping records with a tyre set type, shelf bins from domain-stock locations, the first free bin, placement and hand-back by label scan, a custody ledger, a job close guard, uncollected items w",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/domain-safekeeping",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdomain-safekeeping",
+      "category": "frontend",
+      "createdAt": "2026-12-12T20:11:19.546Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 100
+    },
+    {
       "name": "@handijitcom/domain-scheduling",
       "version": "1.0.0",
       "description": "Resource planning for Han Dijit desktop programs on @handijitcom/data: resources, working calendars with public holidays, availability and leaves, wall-clock appointments, sessions and plan entries checked for conflicts on every resource, recurring series",
@@ -31703,6 +31763,18 @@
       "category": "frontend",
       "createdAt": "2026-12-12T07:44:50.455Z",
       "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/domain-treasury",
+      "version": "1.0.0",
+      "description": "Cash, bank, POS, card and loan accounts for Han Dijit desktop programs on @handijitcom/data: collections and payments posted to domain-party, down payments, deposits, transfers, POS payouts, a cheque and note portfolio, cash sessions with counts and hando",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/domain-treasury",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdomain-treasury",
+      "category": "frontend",
+      "createdAt": "2026-12-12T19:06:05.123Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
       "score": 100
     },
     {
@@ -31751,6 +31823,18 @@
       "category": "utilities",
       "createdAt": "2026-12-12T07:51:35.278Z",
       "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/subscription",
+      "version": "1.0.0",
+      "description": "The license, the trial and the add-ons of Han Dijit desktop programs on Electron: Ed25519 license verification with key ids and a clock-rollback guard, the trial and subscription gate, the read-only mode, the add-on check engine-kit takes, add-on keys in",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/subscription",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fsubscription",
+      "category": "frontend",
+      "createdAt": "2026-12-13T06:52:27.977Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
       "score": 100
     },
     {
@@ -47894,6 +47978,18 @@
       "score": 91
     },
     {
+      "name": "@moltmentions/mcp-server",
+      "version": "1.0.0",
+      "description": "MoltMentions MCP server: track how AI engines answer questions about your brand. Stdio wrapper around the hosted server at https://mcp.moltmentions.dev/v1/mcp.",
+      "license": "MIT",
+      "repository": "https://github.com/thrivestack-platform/moltmentions-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40moltmentions%2Fmcp-server",
+      "category": "backend",
+      "createdAt": "2026-12-13T04:36:38.479Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 91
+    },
+    {
       "name": "@molviewer/core",
       "version": "0.3.0",
       "description": "Extensible, offline, web-native 3D molecular viewer for small molecules and MD trajectories.",
@@ -54962,6 +55058,18 @@
       "score": 97
     },
     {
+      "name": "@paymos/moleculer",
+      "version": "1.0.0",
+      "description": "Official Moleculer v0.14/v0.15 service mixin and moleculer-web raw-body webhook integration for Paymos custodial crypto payment processing (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 mainnet networks).",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/moleculer-paymos",
+      "npmUrl": "https://www.npmjs.com/package/%40paymos%2Fmoleculer",
+      "category": "devops",
+      "createdAt": "2026-12-12T12:12:27.617Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 99
+    },
+    {
       "name": "@paymos/netlify",
       "version": "1.0.0",
       "description": "Official Netlify Functions v2, Netlify Edge Functions (Deno), and Netlify Build Plugin integration for Paymos custodial crypto payment processing — Web Crypto HMAC-SHA256 Merchant API client, RFC 9457 ProblemDetails handlers, raw-body webhook verification",
@@ -54983,6 +55091,18 @@
       "category": "backend",
       "createdAt": "2026-12-09T12:23:34.506Z",
       "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 100
+    },
+    {
+      "name": "@paymos/valibot",
+      "version": "1.0.0",
+      "description": "Official Valibot v1 modular schemas, RFC 9457 Problem Details formatting, Web Crypto HMAC-SHA256 signing, and fail-closed webhook verification for Paymos custodial crypto payment processing (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 deposit ne",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/valibot-paymos",
+      "npmUrl": "https://www.npmjs.com/package/%40paymos%2Fvalibot",
+      "category": "data",
+      "createdAt": "2026-12-12T12:18:47.213Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
       "score": 100
     },
     {
@@ -55946,6 +56066,18 @@
       "score": 96
     },
     {
+      "name": "@plusguard/fancybox",
+      "version": "1.0.0",
+      "description": "Fancybox-style lightbox: images, videos, YouTube/Vimeo and page content open from HTML attributes. Galleries with thumbnails, a slideshow, swipe and pinch-zoom, each picture opening from where it was clicked. Works with Lenis, the keyboard and screen read",
+      "license": "MIT",
+      "repository": "https://github.com/omisilli/fancybox",
+      "npmUrl": "https://www.npmjs.com/package/%40plusguard%2Ffancybox",
+      "category": "cli",
+      "createdAt": "2026-12-12T16:07:27.681Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 94
+    },
+    {
       "name": "@plusguard/fit-more-nav",
       "version": "1.4.1",
       "description": "A row that always fits: menu items or tabs that don't fit move to a \"More\" dropdown, by priority, and come back as the row grows. The current one never hides. Completes @plusguard/dropdown; with target-functions for tabs and anchor for long tabs and the a",
@@ -56004,6 +56136,18 @@
       "createdAt": "2026-11-22T14:08:08.091Z",
       "discoveredAt": "2026-11-23T03:37:12.706Z",
       "score": 94
+    },
+    {
+      "name": "@plusguard/sidebar",
+      "version": "1.0.0",
+      "description": "Sidebars in up, main and down floors — from any side, with any motion; opened and closed by @plusguard/target-functions, with Lenis or without. Only the middle floor scrolls, so the close, the title and the button at the bottom are always in reach.",
+      "license": "MIT",
+      "repository": "https://github.com/omisilli/sidebar",
+      "npmUrl": "https://www.npmjs.com/package/%40plusguard%2Fsidebar",
+      "category": "utilities",
+      "createdAt": "2026-12-13T09:50:52.789Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 96
     },
     {
       "name": "@plusguard/spotlight",
@@ -61956,6 +62100,18 @@
       "createdAt": "2026-07-25T15:02:04.782Z",
       "discoveredAt": "2026-07-25T15:20:00.638Z",
       "score": 74
+    },
+    {
+      "name": "@sanirudh17/agate",
+      "version": "1.5.0",
+      "description": "Agate — a local-first Chromium browser agent, browser-automation MCP, and Windows computer-use skill powered by your installed coding agents (OpenCode, Antigravity, Claude Code, Codex, Pi, Grok).",
+      "license": "MIT",
+      "repository": "https://github.com/sanirudh17/Agate",
+      "npmUrl": "https://www.npmjs.com/package/%40sanirudh17%2Fagate",
+      "category": "frontend",
+      "createdAt": "2026-12-13T07:54:40.307Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 95
     },
     {
       "name": "@sanjay-sde/btp-health-check",
@@ -72026,6 +72182,18 @@
       "score": 90
     },
     {
+      "name": "@uginven/agentgear",
+      "version": "0.15.0",
+      "description": "One shared setup for Claude Code, Codex (ChatGPT app) and Antigravity — agent skills, plugins, MCP servers, CLI awareness and global memory/rules (CLAUDE.md / AGENTS.md), installed once and synced to every agent automatically.",
+      "license": "MIT",
+      "repository": "https://github.com/uginven/agentgear",
+      "npmUrl": "https://www.npmjs.com/package/%40uginven%2Fagentgear",
+      "category": "backend",
+      "createdAt": "2026-12-13T09:21:11.643Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 90
+    },
+    {
       "name": "@uiverify/vitest",
       "version": "1.0.0",
       "description": "Vitest browser-mode capture SDK for UI Verify (uiverify.ai): add uiverifyPlugin() to your Vitest config and each browser-mode test archives its final DOM (serialized DOM + resource bytes) to be replayed + visually diffed by UI Verify. Produces an archive",
@@ -73308,6 +73476,18 @@
       "createdAt": "2026-07-29T11:50:53.655Z",
       "discoveredAt": "2026-08-03T15:32:57.343Z",
       "score": 79
+    },
+    {
+      "name": "@vasperastudio/vasperamemory",
+      "version": "1.42.0",
+      "description": "Universal AI memory layer with seamless auto-setup for Claude Code, Cursor, Windsurf, and GitHub Copilot. Intelligent Learning, token savings metrics (tiktoken), and more!",
+      "license": "MIT",
+      "repository": "https://github.com/RCOLKITT/VasperaMemory",
+      "npmUrl": "https://www.npmjs.com/package/%40vasperastudio%2Fvasperamemory",
+      "category": "data",
+      "createdAt": "2026-12-12T21:30:26.775Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 97
     },
     {
       "name": "@vatza/passguard",
@@ -75494,6 +75674,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/budibase-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for low-code platforms of the open-source Budibase kind, a pack for webship-js (Playwright and Cucumber): signing in and its refusal, the account menu and the settings each role may open, the workspace home and its apps, the peop",
+      "license": "MIT",
+      "repository": "https://github.com/webship/budibase-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fbudibase-steps",
+      "category": "testing",
+      "createdAt": "2026-12-13T06:07:11.303Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/bulma-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for the components of any site that uses Bulma 1.0 (and 0.9), a plugin for webship-js (Playwright and Cucumber): dialogs (modals), drop-down menus, the navigation bar and its burger, tabs, notifications and messages, form field s",
@@ -76055,6 +76247,18 @@
       "category": "testing",
       "createdAt": "2026-11-19T12:36:45.388Z",
       "discoveredAt": "2026-11-20T03:54:40.809Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/tooljet-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for low-code app builders of the open-source ToolJet kind, a pack for webship-js (Playwright and Cucumber): signing in and its refusals, the workspace and its apps, its users and their roles, the app builder (dragging a component",
+      "license": "MIT",
+      "repository": "https://github.com/webship/tooljet-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Ftooljet-steps",
+      "category": "testing",
+      "createdAt": "2026-12-12T22:16:50.262Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
       "score": 100
     },
     {
@@ -82226,6 +82430,18 @@
       "score": 98
     },
     {
+      "name": "ai-media-api-benchmarks",
+      "version": "2026.12.13",
+      "description": "Price per output and production render time (median, p90) for every AI image, video, voice and music model on one OpenAI-compatible API. Dated snapshot with a live() refresh.",
+      "license": "MIT",
+      "repository": "https://github.com/founden-bot/ai-media-api-benchmarks",
+      "npmUrl": "https://www.npmjs.com/package/ai-media-api-benchmarks",
+      "category": "backend",
+      "createdAt": "2026-12-13T00:14:19.136Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 97
+    },
+    {
       "name": "ai-model-benchmark-solutions",
       "version": "1.0.0",
       "description": "Curated reference solutions and solution notes for Artificial Analysis Intelligence Index and additional evaluations, plus cybersecurity/agent benchmarks (ExploitGym, CVE-Bench, and peers) and broader agent evals (GAIA, WebArena).",
@@ -83544,6 +83760,18 @@
       "createdAt": "2026-07-30T07:11:51.481Z",
       "discoveredAt": "2026-08-06T10:57:10.940Z",
       "score": 88
+    },
+    {
+      "name": "antigravity-account-monitor",
+      "version": "1.4.0",
+      "description": "Antigravity Account Monitor — Live Quota Tracker, Offline Reset Countdowns & Official/Optional Account Switching for Google Antigravity",
+      "license": "MIT",
+      "repository": "https://github.com/omid-io/antigravity-account-monitor",
+      "npmUrl": "https://www.npmjs.com/package/antigravity-account-monitor",
+      "category": "devops",
+      "createdAt": "2026-12-12T21:27:16.705Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 91
     },
     {
       "name": "antigravity-cli-multi-accounts",
@@ -86328,6 +86556,18 @@
       "createdAt": "2026-08-09T00:53:11.325Z",
       "discoveredAt": "2026-08-09T01:04:40.589Z",
       "score": 90
+    },
+    {
+      "name": "biolang",
+      "version": "1.9.0",
+      "description": "BioLang's sequence, statistics and alignment core for Node and the browser, compiled to WebAssembly. No toolchain required.",
+      "license": "MIT",
+      "repository": "https://github.com/oriclabs/biolang",
+      "npmUrl": "https://www.npmjs.com/package/biolang",
+      "category": "frontend",
+      "createdAt": "2026-12-13T00:38:11.721Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 92
     },
     {
       "name": "biome-plugin-react-use-propswithchildren",
@@ -94272,6 +94512,18 @@
       "createdAt": "2026-07-26T18:46:38.342Z",
       "discoveredAt": "2026-07-29T22:53:38.817Z",
       "score": 85
+    },
+    {
+      "name": "deploy-lint",
+      "version": "0.1.0",
+      "description": "Lint Dockerfiles and rendered Kubernetes manifests (helm template, kustomize build) with hadolint, Conftest/OPA and kube-linter, with expiring exceptions, and enforce the same Rego at admission with Gatekeeper",
+      "license": "MIT",
+      "repository": "https://github.com/davidpeled/deployment-linters",
+      "npmUrl": "https://www.npmjs.com/package/deploy-lint",
+      "category": "testing",
+      "createdAt": "2026-12-12T12:19:46.339Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 90
     },
     {
       "name": "deprecated-tracker",
@@ -124766,6 +125018,18 @@
       "score": 91
     },
     {
+      "name": "pacegate",
+      "version": "2.0.0",
+      "description": "Per-developer usage budgets, model rules and a live usage dashboard for Claude Code teams where every developer has their own seat or a company credential. Hooks only, self-hosted, no proxy. Not affiliated with Anthropic.",
+      "license": "MIT",
+      "repository": "https://github.com/farisbasha/pacegate",
+      "npmUrl": "https://www.npmjs.com/package/pacegate",
+      "category": "utilities",
+      "createdAt": "2026-12-12T13:08:07.673Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 100
+    },
+    {
       "name": "paceproof-cli",
       "version": "0.1.0",
       "description": "CLI + MCP server that verifies Ed25519-signed compute-attestation records from any provider and reports what compute was actually run, by whom, and whether every signature checks out. Read-only reporting layer -- does not sign or generate attestations.",
@@ -133418,6 +133682,18 @@
       "score": 70
     },
     {
+      "name": "reply-as-artifact",
+      "version": "1.1.0",
+      "description": "Answer hard questions with a one-page HTML: the model writes a short Markdown draft; the bundled CLI handles templates, SVG auto-layout and an STE controlled-writing check.",
+      "license": "MIT",
+      "repository": "https://github.com/kunkun9527/reply-as-artifact",
+      "npmUrl": "https://www.npmjs.com/package/reply-as-artifact",
+      "category": "cli",
+      "createdAt": "2026-12-12T22:02:08.689Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 91
+    },
+    {
       "name": "replyonce",
       "version": "0.1.0",
       "description": "Stop your agent from replying, refunding or ticketing twice. Idempotency keys, per-conversation write fencing and an effect ledger for tool-calling agents, webhook handlers and queue workers.",
@@ -137184,6 +137460,18 @@
       "createdAt": "2026-08-14T18:39:34.078Z",
       "discoveredAt": "2026-08-14T18:42:13.168Z",
       "score": 84
+    },
+    {
+      "name": "sinura",
+      "version": "1.0.0",
+      "description": "Modular academic integrity skills (sinura, sinura-structure, sinura-latex) with offline manuscript-guard validator for AI coding agents.",
+      "license": "MIT",
+      "repository": "https://github.com/adnan-rabban/sinura",
+      "npmUrl": "https://www.npmjs.com/package/sinura",
+      "category": "cli",
+      "createdAt": "2026-12-12T14:31:50.592Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 93
     },
     {
       "name": "sitac-core",
@@ -144792,6 +145080,18 @@
       "createdAt": "2026-07-26T01:05:46.217Z",
       "discoveredAt": "2026-07-26T02:00:03.512Z",
       "score": 73
+    },
+    {
+      "name": "validatorjs-next",
+      "version": "1.0.0",
+      "description": "Laravel-compatible validation for JavaScript and TypeScript: the same rules, messages, wildcards and translations as Laravel's Validator, with async rules and a static facade.",
+      "license": "MIT",
+      "repository": "https://github.com/xaamin/validator-js",
+      "npmUrl": "https://www.npmjs.com/package/validatorjs-next",
+      "category": "data",
+      "createdAt": "2026-12-13T05:28:04.279Z",
+      "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 97
     },
     {
       "name": "validoria-mcp",
