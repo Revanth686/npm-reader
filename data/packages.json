@@ -182,6 +182,18 @@
       "score": 77
     },
     {
+      "name": "@0hex01/clientweb-2.5",
+      "version": "2.5.0",
+      "description": "Chromium 156 browser workspace plugin for Terminal9: native GTK takeover window with embedded terminal, private contexts, tabs, downloads, and H.264/AAC media <https://terminal9.neocities.org/clientweb.html>",
+      "license": "MIT",
+      "repository": "https://github.com/0hex01/clientweb_terminal9_plugin-2.5",
+      "npmUrl": "https://www.npmjs.com/package/%400hex01%2Fclientweb-2.5",
+      "category": "frontend",
+      "createdAt": "2026-12-14T03:29:35.334Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 92
+    },
+    {
       "name": "@0hex01/terminal9",
       "version": "2.8.3",
       "description": "Terminal9 - Linux terminal emulator (GTK 3 + VTE) with tabs, split panes, Bash plugins, encrypted history, per-pane network isolation, and sandbox modes. Distributed as a self-contained amd64 .deb.",
@@ -11498,6 +11510,30 @@
       "score": 83
     },
     {
+      "name": "@buffq/prediction-markets-mcp",
+      "version": "1.0.0",
+      "description": "Fast, zero-API-key pure-HTTP Polymarket & Kalshi prediction markets CLI, ESM SDK, and local stdio MCP server with unified L2 orderbook depth, $1k slippage analytics, and deterministic cross-venue arbitrage spread radar.",
+      "license": "MIT",
+      "repository": "https://github.com/buffq/prediction-markets-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40buffq%2Fprediction-markets-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-13T16:15:47.819Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 93
+    },
+    {
+      "name": "@buffq/substack-mcp",
+      "version": "1.0.0",
+      "description": "Fast, zero-API-key pure-HTTP Substack newsletters, posts, leaderboards, search, and author profiles CLI, ESM SDK, and local stdio MCP server with clean Markdown extraction.",
+      "license": "MIT",
+      "repository": "https://github.com/buffq/substack-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40buffq%2Fsubstack-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-13T16:15:32.443Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 91
+    },
+    {
       "name": "@bugban/js",
       "version": "1.0.0",
       "description": "Bugban error & performance monitoring SDK — framework-agnostic JavaScript/TypeScript core for browsers and Node.js.",
@@ -11760,6 +11796,18 @@
       "createdAt": "2026-08-08T04:22:59.794Z",
       "discoveredAt": "2026-08-08T08:30:12.394Z",
       "score": 37
+    },
+    {
+      "name": "@byblackeye/mcp-ops-toolkit",
+      "version": "1.0.0",
+      "description": "Production-ready 30-minute Node.js + TypeScript MCP server boilerplate (stdio + HTTP/SSE) connecting AI agents to external REST/GraphQL metrics APIs, Google Sheets / Webhook sinks, and Slack ops alerts.",
+      "license": "MIT",
+      "repository": "https://github.com/gabrieldave/mcp-ops-toolkit",
+      "npmUrl": "https://www.npmjs.com/package/%40byblackeye%2Fmcp-ops-toolkit",
+      "category": "backend",
+      "createdAt": "2026-12-13T22:01:23.353Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 96
     },
     {
       "name": "@byline/db-mysql",
@@ -15528,6 +15576,18 @@
       "createdAt": "2026-09-02T23:50:00.892Z",
       "discoveredAt": "2026-09-03T04:07:36.909Z",
       "score": 85
+    },
+    {
+      "name": "@craforge/cli",
+      "version": "1.0.0",
+      "description": "Thin CLI & client for CRAForge — validate SBOMs & lockfiles against BSI TR-03183-2 v2.1.0 & EU Cyber Resilience Act (CRA), gate CISA KEV / ENISA EUVD active exploits, emit SARIF 2.1.0, and cross-convert CycloneDX / SPDX.",
+      "license": "MIT",
+      "repository": "https://github.com/Auton-at/craforge-gate",
+      "npmUrl": "https://www.npmjs.com/package/%40craforge%2Fcli",
+      "category": "cli",
+      "createdAt": "2026-12-14T08:33:51.886Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 98
     },
     {
       "name": "@crafter/vcut",
@@ -31682,6 +31742,30 @@
       "score": 100
     },
     {
+      "name": "@handijitcom/domain-billing-schedule",
+      "version": "1.0.0",
+      "description": "Accruals and payment plans of Han Dijit programs on the party ledger: periodic charges with pro-rata first and last periods posted once per period under a unique key (a re-run writes nothing twice), payment plans with a down payment and equal or hand-set",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/domain-billing-schedule",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdomain-billing-schedule",
+      "category": "frontend",
+      "createdAt": "2026-12-14T00:25:53.130Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/domain-case-file",
+      "version": "1.0.0",
+      "description": "Case files of Han Dijit desktop programs: file types whose stages are a @handijitcom/workflow stage set, a stage board with waiting days and colour thresholds, an owner, planned and actual days per file and per stage, stage entry conditions (fields, attac",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/domain-case-file",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdomain-case-file",
+      "category": "frontend",
+      "createdAt": "2026-12-14T00:25:53.143Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 100
+    },
+    {
       "name": "@handijitcom/domain-commission",
       "version": "1.0.0",
       "description": "Commission and earned pay of Han Dijit desktop programs: pay rules (percentage, per job, hourly, per session, per participant, stage shares, return-job window), tiered sales plans, shares, periods computed from engine facts and rounded once, carry-over, a",
@@ -31691,6 +31775,18 @@
       "category": "frontend",
       "createdAt": "2026-12-12T20:29:04.344Z",
       "discoveredAt": "2026-12-13T09:56:08.055Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/domain-contract",
+      "version": "1.0.0",
+      "description": "Maintenance, corporate and safekeeping contracts for Han Dijit programs: a customer account, term, period value, renewal type, notice and renewal task days, increase rate, status flow with lost reason and competitor, draft and renewal revisions with an un",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/domain-contract",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdomain-contract",
+      "category": "frontend",
+      "createdAt": "2026-12-13T23:47:47.212Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
       "score": 100
     },
     {
@@ -31715,6 +31811,18 @@
       "category": "frontend",
       "createdAt": "2026-12-12T08:44:30.943Z",
       "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/domain-opportunity",
+      "version": "1.0.0",
+      "description": "Sales opportunities of Han Dijit desktop programs, kept as @handijitcom/domain-case-file files (stages, waiting days and board are the file's): a source, the record they came from, a location and an object, an expected amount, a decision day, the last con",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/domain-opportunity",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdomain-opportunity",
+      "category": "frontend",
+      "createdAt": "2026-12-14T00:49:53.897Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
       "score": 100
     },
     {
@@ -31751,6 +31859,18 @@
       "category": "frontend",
       "createdAt": "2026-12-12T12:10:10.216Z",
       "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/domain-sla",
+      "version": "1.0.0",
+      "description": "Request priority of Han Dijit desktop programs: priority rules (a fact's value and its points), the score with one point per hour waited (at most 48), the grade (urgent, high, normal, low) with a reasoned override, the breakdown and the queue order.",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/domain-sla",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Fdomain-sla",
+      "category": "frontend",
+      "createdAt": "2026-12-13T23:35:30.778Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
       "score": 100
     },
     {
@@ -32928,6 +33048,18 @@
       "createdAt": "2026-09-05T01:56:31.867Z",
       "discoveredAt": "2026-09-05T04:10:45.685Z",
       "score": 90
+    },
+    {
+      "name": "@hexarainsect/baileys",
+      "version": "1.0.1",
+      "description": "Enhanced Baileys v7 with fixes for newsletter media uploads, plus support for interactive messages, albums, and additional message types.",
+      "license": "MIT",
+      "repository": "https://github.com/hexarainsect/baileys",
+      "npmUrl": "https://www.npmjs.com/package/%40hexarainsect%2Fbaileys",
+      "category": "backend",
+      "createdAt": "2026-12-14T03:24:10.546Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 93
     },
     {
       "name": "@hexcanvas/core",
@@ -50630,6 +50762,18 @@
       "score": 75
     },
     {
+      "name": "@nirholas/forge-satoshi-genesis-signature",
+      "version": "1.1.0",
+      "description": "Check \"signed by Satoshi\" claims and see why hash-only ECDSA signatures prove nothing. Interactive lab, MCP server (stdio + hosted) and REST API: claim checker, forgery, block 170 replay, SIGHASH_SINGLE and Ed25519 demos.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/nirholas/forge-satoshi-genesis-signature",
+      "npmUrl": "https://www.npmjs.com/package/%40nirholas%2Fforge-satoshi-genesis-signature",
+      "category": "backend",
+      "createdAt": "2026-12-13T21:18:36.858Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 100
+    },
+    {
       "name": "@nirholas/rh-mcp",
       "version": "0.1.0",
       "description": "Client-side tooling for a Robinhood Trading MCP connection: enumerate and diff the live tool surface, and enforce policy guardrails on agent-initiated writes before they leave your machine.",
@@ -56088,6 +56232,18 @@
       "createdAt": "2026-11-22T14:08:18.044Z",
       "discoveredAt": "2026-11-23T03:37:12.706Z",
       "score": 94
+    },
+    {
+      "name": "@plusguard/isotope",
+      "version": "1.0.0",
+      "description": "Filter and sort the cards on a page — buttons, checkboxes, search and sort keys as HTML attributes. OR within a group, AND across groups, counts, the choice in the address. On a @plusguard/masonry grid the cards fade out and in and the rest glide into pla",
+      "license": "MIT",
+      "repository": "https://github.com/omisilli/isotope",
+      "npmUrl": "https://www.npmjs.com/package/%40plusguard%2Fisotope",
+      "category": "utilities",
+      "createdAt": "2026-12-13T20:13:10.834Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 96
     },
     {
       "name": "@plusguard/loading-progress",
@@ -65424,6 +65580,18 @@
       "createdAt": "2026-08-08T07:52:10.039Z",
       "discoveredAt": "2026-08-08T08:30:12.394Z",
       "score": 47
+    },
+    {
+      "name": "@softwarity/sliders",
+      "version": "1.0.0",
+      "description": "Material Design 3 sliders for Angular: any number of handles, anchors, push and pull, five sizes, vertical, and a palette mode with oklch gradients and a built-in color picker.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/softwarity/sliders",
+      "npmUrl": "https://www.npmjs.com/package/%40softwarity%2Fsliders",
+      "category": "frontend",
+      "createdAt": "2026-12-14T09:06:26.853Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 93
     },
     {
       "name": "@solankivishal/capacitor-face-liveness",
@@ -75914,6 +76082,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/laravel-rust-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions and features for apps made with the official installer of the framework's Rust edition, a plugin for webship-js (Playwright and Cucumber): the installer app's own pages (welcome, health route, error pages, the debug page check) a",
+      "license": "MIT",
+      "repository": "https://github.com/webship/laravel-rust-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Flaravel-rust-steps",
+      "category": "testing",
+      "createdAt": "2026-12-13T17:27:44.258Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/laravel-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for apps made from the official starter kits, a plugin for webship-js (Playwright and Cucumber): the session and its limits, registration refusals, the password reset through the mail, email verification, password confirmation, t",
@@ -85020,6 +85200,54 @@
       "createdAt": "2026-08-11T17:52:33.144Z",
       "discoveredAt": "2026-08-11T18:50:57.847Z",
       "score": 62
+    },
+    {
+      "name": "au-construction-ai-estimator",
+      "version": "1.0.0",
+      "description": "Zero-dependency MIT CLI and ES module for Australian Construction, Civil & Trades AI tender, quoting, 46-week estimator hours, 2% supplier price-drift margin-leakage exposure, gross-margin floor quarantine, ATO Modulus-89 subcontractor ABN/licence complia",
+      "license": "MIT",
+      "repository": "https://github.com/jeremy665/au-construction-ai-estimator",
+      "npmUrl": "https://www.npmjs.com/package/au-construction-ai-estimator",
+      "category": "build-tools",
+      "createdAt": "2026-12-14T02:35:47.598Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 95
+    },
+    {
+      "name": "au-legal-accounting-ai-audit",
+      "version": "1.0.0",
+      "description": "Zero-dependency MIT CLI and ES module for Australian Law, Accounting & AFSL AI Confidentiality, APES 110 s 114, TPB Code Item 6, Legal Professional Privilege (Evidence Act s 118), Privacy Act APP 8 & APP 1.7-1.9 screening, ATO TFN Modulo-11 redaction, eng",
+      "license": "MIT",
+      "repository": "https://github.com/jeremy665/au-legal-accounting-ai-audit",
+      "npmUrl": "https://www.npmjs.com/package/au-legal-accounting-ai-audit",
+      "category": "cli",
+      "createdAt": "2026-12-14T02:17:45.274Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 93
+    },
+    {
+      "name": "au-supply-chain-ai-validator",
+      "version": "1.0.0",
+      "description": "Zero-dependency MIT CLI and ES module for Australian Freight, 3PL & Mining/METS AI ERP readiness, HVNL Chain of Responsibility (CoR) mass/dimension/manifest & ADG Dangerous Goods validation, FIFO offline idempotent dispatch safety gates, deterministic rat",
+      "license": "MIT",
+      "repository": "https://github.com/jeremy665/au-supply-chain-ai-validator",
+      "npmUrl": "https://www.npmjs.com/package/au-supply-chain-ai-validator",
+      "category": "cli",
+      "createdAt": "2026-12-14T03:56:53.678Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 95
+    },
+    {
+      "name": "au-wholesale-order-validator",
+      "version": "1.0.0",
+      "description": "Zero-dependency MIT CLI and ES module for Australian B2B Wholesale, Foodservice & E-Commerce AI order-entry re-keying ROI, mis-pick & credit-note leakage modelling, deterministic PO line-item SKU/UOM/mixed-GST/price-variance & catch-weight exception gatin",
+      "license": "MIT",
+      "repository": "https://github.com/jeremy665/au-wholesale-order-validator",
+      "npmUrl": "https://www.npmjs.com/package/au-wholesale-order-validator",
+      "category": "cli",
+      "createdAt": "2026-12-14T05:09:41.900Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 94
     },
     {
       "name": "audiobars",
@@ -96902,6 +97130,18 @@
       "score": 94
     },
     {
+      "name": "dsh-context-webchat",
+      "version": "1.0.0",
+      "description": "Embeds a real web chat site (GLM, Qwen, Kimi, Doubao, Yuanbao, ChatGPT, Claude, Gemini, Grok and DeepSeek) in a DSH sidebar tab through the desktop shell's native browser guest, binds one conversation per DSH Session and provider, and fills selected DSH c",
+      "license": "MIT",
+      "repository": "https://github.com/Ckarefulon/dsh-context-webchat",
+      "npmUrl": "https://www.npmjs.com/package/dsh-context-webchat",
+      "category": "frontend",
+      "createdAt": "2026-12-13T09:56:37.683Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 100
+    },
+    {
       "name": "dsh-cost-line",
       "version": "0.1.0",
       "description": "DSH web plugin: a real-pricing usage-cost line beside the official token stats — per-model cost breakdown with a verified price table. / DSH 费用统计行：在官方 Token 用量行旁按模型显示真实费用（按模型分别标注，价格均来自官方定价页）。",
@@ -106188,6 +106428,18 @@
       "createdAt": "2026-12-11T17:46:18.825Z",
       "discoveredAt": "2026-12-12T12:14:08.492Z",
       "score": 97
+    },
+    {
+      "name": "goalprior-mcp",
+      "version": "2.1.0",
+      "description": "Keyless MCP server bridge, Agent Skill (SKILL.md), Claude/Gemini extension & Polymarket/Kalshi Independent Bayesian Prior starter for GoalPrior (625,028 historical football matches, IPF team ratings & SHA-256 seals).",
+      "license": "MIT",
+      "repository": "https://github.com/gmhdsj/goalprior-agent-starter",
+      "npmUrl": "https://www.npmjs.com/package/goalprior-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-13T15:07:40.636Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 93
     },
     {
       "name": "godot-assistant",
@@ -121286,6 +121538,18 @@
       "score": 81
     },
     {
+      "name": "nipli-mcp",
+      "version": "1.0.0",
+      "description": "Local (stdio) MCP server for Nipli: Polish company data from KRS, financial statements, ownership, registry events, EU grants and public tenders.",
+      "license": "MIT",
+      "repository": "https://github.com/getnipli/nipli-mcp",
+      "npmUrl": "https://www.npmjs.com/package/nipli-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-13T19:57:25.777Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 94
+    },
+    {
       "name": "nireq",
       "version": "1.1.0",
       "description": "Tiny fetch HTTP client: URL allowlist (incl. redirects), default timeout, opt-in retry, blob/stream, axios-compatible subset. Zero dependencies.",
@@ -125462,6 +125726,18 @@
       "score": 99
     },
     {
+      "name": "pasteshield",
+      "version": "1.2.12",
+      "description": "Reversible local AI prompt & clipboard secret sanitizer + stdio MCP Server for ChatGPT, Claude, Cursor & VS Code. Redacts API keys, JWTs, DB URIs & internal domains into <OPENAI_KEY_1> placeholders with 1-hotkey AI auto-unmask & .pasteshield.json team pol",
+      "license": "MIT",
+      "repository": "https://github.com/963239327/pasteshield-secret-sanitizer",
+      "npmUrl": "https://www.npmjs.com/package/pasteshield",
+      "category": "frontend",
+      "createdAt": "2026-12-13T23:52:26.276Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 100
+    },
+    {
       "name": "patchthrough",
       "version": "1.0.2",
       "description": "Record the meeting, transcribe it on-device, patch the transcript through to your coding agent — Claude Code, Copilot, Codex, Kimi, opencode, Cursor.",
@@ -128544,6 +128820,18 @@
       "createdAt": "2026-08-03T13:29:16.809Z",
       "discoveredAt": "2026-08-03T15:32:57.343Z",
       "score": 87
+    },
+    {
+      "name": "playback-ux",
+      "version": "2.0.0",
+      "description": "Open-source session replay, heatmaps and product analytics for websites and React Native apps, running in your own Supabase. Without a database it keeps data in the browser, for testing prototypes.",
+      "license": "MIT",
+      "repository": "https://github.com/Scylark/playback",
+      "npmUrl": "https://www.npmjs.com/package/playback-ux",
+      "category": "testing",
+      "createdAt": "2026-12-14T10:13:24.757Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 99
     },
     {
       "name": "playreel",
@@ -139080,6 +139368,18 @@
       "createdAt": "2026-08-09T19:49:20.196Z",
       "discoveredAt": "2026-08-09T20:21:40.218Z",
       "score": 71
+    },
+    {
+      "name": "sqlkiln",
+      "version": "1.0.0",
+      "description": "Zero-boilerplate SQL-first TypeScript ORM & code generator for MySQL and SQLite — generates typed queries, row/insert interfaces, relation loaders, auto-migrations, and seeding from plain .sql files.",
+      "license": "MIT",
+      "repository": "https://github.com/6tarek/sqlkiln",
+      "npmUrl": "https://www.npmjs.com/package/sqlkiln",
+      "category": "data",
+      "createdAt": "2026-12-14T01:46:56.035Z",
+      "discoveredAt": "2026-12-14T10:35:25.074Z",
+      "score": 97
     },
     {
       "name": "sqlriver",
