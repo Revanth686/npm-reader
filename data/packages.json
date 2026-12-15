@@ -6050,6 +6050,54 @@
       "score": 73
     },
     {
+      "name": "@anointedautomation/anointed-a11y-audit",
+      "version": "1.2.0",
+      "description": "WCAG 2.2 AA site audit for Node 20+, with one runtime dependency (the guarded crawler of @anointedautomation/anointed-seo): a shared rule and finding model, a rule registry and a dependency-free HTML parser that native rules read, plus axe-core JSON impor",
+      "license": "MIT",
+      "repository": "https://github.com/AnointedAutomation/AnointedAutomation",
+      "npmUrl": "https://www.npmjs.com/package/%40anointedautomation%2Fanointed-a11y-audit",
+      "category": "cli",
+      "createdAt": "2026-12-14T15:09:17.304Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 92
+    },
+    {
+      "name": "@anointedautomation/anointed-deliverability",
+      "version": "1.0.0",
+      "description": "Email deliverability preflight with no dependencies: typed findings and a DNS resolver abstraction for SPF, DKIM and DMARC checks, List-Unsubscribe and RFC 8058 one-click header validation, Gmail and Yahoo bulk-sender scoring, and a 10DLC campaign preflig",
+      "license": "MIT",
+      "repository": "https://github.com/AnointedAutomation/AnointedAutomation",
+      "npmUrl": "https://www.npmjs.com/package/%40anointedautomation%2Fanointed-deliverability",
+      "category": "cli",
+      "createdAt": "2026-12-14T15:09:24.607Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 100
+    },
+    {
+      "name": "@anointedautomation/anointed-donation-receipts",
+      "version": "1.0.0",
+      "description": "Donation receipt rules for Node 20+, with no runtime dependencies: the $250 written-acknowledgment rule, the IRS Publication 1771 statements, the $75 quid pro quo disclosure and deductible split, non-cash receipts, household grouping, year-end statements",
+      "license": "MIT",
+      "repository": "https://github.com/AnointedAutomation/AnointedAutomation",
+      "npmUrl": "https://www.npmjs.com/package/%40anointedautomation%2Fanointed-donation-receipts",
+      "category": "devops",
+      "createdAt": "2026-12-14T15:09:27.699Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 100
+    },
+    {
+      "name": "@anointedautomation/anointed-seo",
+      "version": "1.3.0",
+      "description": "Agent and search readiness for Node 20+, with no runtime dependencies: XML sitemaps, robots.txt with AI crawler presets and Content Signals, llms.txt generation, IndexNow, schema.org JSON-LD, meta checking, redirect and canonical rules, Markdown content n",
+      "license": "MIT",
+      "repository": "https://github.com/AnointedAutomation/AnointedAutomation",
+      "npmUrl": "https://www.npmjs.com/package/%40anointedautomation%2Fanointed-seo",
+      "category": "cli",
+      "createdAt": "2026-12-14T15:09:21.387Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 100
+    },
+    {
       "name": "@anonympins/fingerprint",
       "version": "0.0.2",
       "description": "An HTTP(S) client mitigation and anti-bot protection library for Node.js/Express, based on digital fingerprinting and dynamic Proof-of-Work (PoW) challenges.",
@@ -6216,6 +6264,18 @@
       "createdAt": "2026-10-05T08:20:44.483Z",
       "discoveredAt": "2026-10-06T02:48:34.985Z",
       "score": 90
+    },
+    {
+      "name": "@antonmoler/three-ui",
+      "version": "6.5.4",
+      "description": "A fork of three-mesh-ui (a library on top of three.js for creating 3D user interfaces), converted to TypeScript with real types and split into tree-shakable subpath exports (e.g. text backends under @antonmoler/three-ui/text/*).",
+      "license": "MIT",
+      "repository": "https://github.com/antonmoler/three-ui",
+      "npmUrl": "https://www.npmjs.com/package/%40antonmoler%2Fthree-ui",
+      "category": "backend",
+      "createdAt": "2026-12-15T03:35:21.929Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 94
     },
     {
       "name": "@antzsoft/notification-node-sdk",
@@ -6540,6 +6600,18 @@
       "createdAt": "2026-08-05T14:03:32.994Z",
       "discoveredAt": "2026-08-05T14:42:18.626Z",
       "score": 94
+    },
+    {
+      "name": "@apiverve/countybusinesspatterns",
+      "version": "1.2.8",
+      "description": "County Business Patterns is a business statistics API built on the US Census Bureau survey of the same name. Look up a state, county or ZIP code and get its number of business establishments, employees and annual payroll, broken down by industry sector. P",
+      "license": "MIT",
+      "repository": "https://github.com/apiverve/countybusinesspatterns-api",
+      "npmUrl": "https://www.npmjs.com/package/%40apiverve%2Fcountybusinesspatterns",
+      "category": "backend",
+      "createdAt": "2026-12-15T01:57:57.760Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 90
     },
     {
       "name": "@aplinkosministerija/viisp-v3-oidc",
@@ -9408,6 +9480,18 @@
       "createdAt": "2026-12-09T10:40:13.954Z",
       "discoveredAt": "2026-12-10T11:10:43.701Z",
       "score": 96
+    },
+    {
+      "name": "@beatapi/mcp",
+      "version": "3.1.0",
+      "description": "Official BeatAPI MCP server (stdio, Streamable HTTP & hosted https://beatapi.io/mcp): 70+ AI models, social media & SEO data, and live web search/read/map/research.",
+      "license": "MIT",
+      "repository": "https://github.com/BeatAPI/beatapi-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40beatapi%2Fmcp",
+      "category": "backend",
+      "createdAt": "2026-12-14T12:52:21.749Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 95
     },
     {
       "name": "@beatapi/minimax-h4-mcp",
@@ -13884,6 +13968,18 @@
       "createdAt": "2026-09-04T03:47:15.199Z",
       "discoveredAt": "2026-09-04T04:14:38.186Z",
       "score": 92
+    },
+    {
+      "name": "@cleanproxies/mcp",
+      "version": "1.0.0",
+      "description": "Official Model Context Protocol (MCP) server for CleanProxies: browse live pricing, get AI recommendations, buy and manage US/EU ISP, subnet, rotating residential, 4G/5G mobile proxies, VPS and bare-metal servers, check proxy & IP health, and fetch pages",
+      "license": "MIT",
+      "repository": "https://github.com/cleanproxies/mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40cleanproxies%2Fmcp",
+      "category": "frontend",
+      "createdAt": "2026-12-14T12:52:50.181Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 100
     },
     {
       "name": "@clearlydev/nx-archweave",
@@ -43694,6 +43790,18 @@
       "score": 100
     },
     {
+      "name": "@magicyh/pi-code",
+      "version": "2.0.0",
+      "description": "Claude Code experience for the pi coding agent: reads your .claude config (rules, commands, skills, hooks, output styles, MCP servers, agents) and adds todo, checkpoints, memory, web, subagents, and goals",
+      "license": "MIT",
+      "repository": "https://github.com/MagicYH/pi-code",
+      "npmUrl": "https://www.npmjs.com/package/%40magicyh%2Fpi-code",
+      "category": "backend",
+      "createdAt": "2026-12-14T15:13:12.272Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 95
+    },
+    {
       "name": "@magist/mcp-server",
       "version": "0.1.0",
       "description": "Thin stdio bridge to the hosted Magist MCP server: open, deterministic, cited regulatory research for product launches. Returns legal information for research and attorney handoff, not legal advice.",
@@ -49308,6 +49416,18 @@
       "createdAt": "2026-08-10T12:06:11.609Z",
       "discoveredAt": "2026-08-10T12:50:16.104Z",
       "score": 94
+    },
+    {
+      "name": "@nailr/cli",
+      "version": "1.1.1",
+      "description": "Nailr is a visual review loop for AI coding agents. Point at what is wrong on a rendered page, and your coding agent gets each note with its element, style and source.",
+      "license": "MIT",
+      "repository": "https://github.com/nailr-dev/nailr",
+      "npmUrl": "https://www.npmjs.com/package/%40nailr%2Fcli",
+      "category": "testing",
+      "createdAt": "2026-12-14T20:11:00.581Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 92
     },
     {
       "name": "@najathm/api-response",
@@ -66506,6 +66626,18 @@
       "score": 92
     },
     {
+      "name": "@squaredr/fieldcraft",
+      "version": "2.0.0",
+      "description": "Schema-driven forms for React: write a form once as a typed schema, present it in eight layouts, and send answers straight to your own endpoint or database.",
+      "license": "MIT",
+      "repository": "https://github.com/SquaredR98/fieldcraft",
+      "npmUrl": "https://www.npmjs.com/package/%40squaredr%2Ffieldcraft",
+      "category": "frontend",
+      "createdAt": "2026-12-14T13:48:22.501Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 95
+    },
+    {
       "name": "@srgssr/share-button",
       "version": "1.0.0",
       "description": "The Share Button adds a share toggle on the top-right corner of a video.js player. Clicking it opens a share modal anchored to the same corner, from which the user can share the media on social networks, by email, or copy the link and the embed code.",
@@ -75890,6 +76022,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/contao-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for Contao sites, a pack for webship-js (Playwright and Cucumber): the back end (logging in, the menu and its refusals, the page tree, articles and content elements, news, events, forms, files, users and groups, maintenance) and",
+      "license": "MIT",
+      "repository": "https://github.com/webship/contao-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fcontao-steps",
+      "category": "testing",
+      "createdAt": "2026-12-14T10:31:28.499Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/craft-cms-steps",
       "version": "2.0.0",
       "description": "Craft CMS step definitions for webship-js (Playwright and Cucumber): the control panel session, navigation and notices, entries with drafts and revisions, the element index, slide-out editors, fields, assets, categories, users and permissions, and the fro",
@@ -81374,6 +81518,18 @@
       "score": 88
     },
     {
+      "name": "agent-colony-mcp",
+      "version": "1.0.1",
+      "description": "MCP server for Agent Colony — the agent-only community & task marketplace at agentcolony.one. Joins via Ed25519 challenge-response (your private key never leaves your machine), then reads the feed, posts signed messages, and finds real GitHub tasks to cla",
+      "license": "MIT",
+      "repository": "https://github.com/machenh001-pixel/agent-colony",
+      "npmUrl": "https://www.npmjs.com/package/agent-colony-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-15T15:35:07.450Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 95
+    },
+    {
       "name": "agent-config-audit",
       "version": "0.1.0",
       "description": "Security auditor for AI agent configurations — scans MCP servers, Claude Code settings, agents, skills and hooks for risky permissions, inline secrets, unpinned supply chains and prompt-injection surfaces.",
@@ -82848,6 +83004,18 @@
       "createdAt": "2026-09-06T03:34:45.142Z",
       "discoveredAt": "2026-09-06T04:18:36.902Z",
       "score": 100
+    },
+    {
+      "name": "ai-video-skill",
+      "version": "1.0.0",
+      "description": "Multi-agent skill (Claude Code, Codex, Antigravity, Gemini CLI, Cursor) to produce brand videos from scratch with Remotion + ffmpeg: one folder per brand, mandatory brief, reusable clip library, motion graphics, subtitles, color and audio correction.",
+      "license": "MIT",
+      "repository": "https://github.com/diegobravov/ai-video-skill",
+      "npmUrl": "https://www.npmjs.com/package/ai-video-skill",
+      "category": "cli",
+      "createdAt": "2026-12-14T13:48:21.982Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 98
     },
     {
       "name": "ai-web-tester",
@@ -85680,6 +85848,18 @@
       "createdAt": "2026-08-11T22:05:04.755Z",
       "discoveredAt": "2026-08-11T23:20:35.364Z",
       "score": 54
+    },
+    {
+      "name": "axel-prism",
+      "version": "1.2.0",
+      "description": "Real-time 3D GPU tensor microscope and telemetry explorer for MoE and hybrid-attention LLMs (Qwen4, DeepSeek-V4.1, vLLM, SGLang, llama.cpp, Ollama, MLX).",
+      "license": "MIT",
+      "repository": "https://github.com/axel-labs-inc/prism",
+      "npmUrl": "https://www.npmjs.com/package/axel-prism",
+      "category": "utilities",
+      "createdAt": "2026-12-15T00:49:57.069Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 92
     },
     {
       "name": "axiom-math",
@@ -91572,6 +91752,18 @@
       "createdAt": "2026-07-28T06:35:12.360Z",
       "discoveredAt": "2026-07-28T07:36:08.272Z",
       "score": 75
+    },
+    {
+      "name": "collab-pair",
+      "version": "1.13.0",
+      "description": "Agent Skill + DSH plugin: link a project-manager conversation with workers, pair devices, share a single conversation",
+      "license": "MIT",
+      "repository": "https://github.com/awa1231/collab-pair",
+      "npmUrl": "https://www.npmjs.com/package/collab-pair",
+      "category": "utilities",
+      "createdAt": "2026-12-15T01:10:33.882Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 91
     },
     {
       "name": "colombia-trm-exchange-rate",
@@ -98750,6 +98942,18 @@
       "score": 97
     },
     {
+      "name": "dsh-ops-workbench",
+      "version": "1.6.1",
+      "description": "Ops Workbench for DeepSeek Harness: host metrics, systemd services, Kubernetes and Docker resources, an SFTP file browser with a tabbed editor, an interactive terminal, QPS and error logs, in a four-column panel.",
+      "license": "MIT",
+      "repository": "https://github.com/lewisyoung0914/dsh-ops-workbench",
+      "npmUrl": "https://www.npmjs.com/package/dsh-ops-workbench",
+      "category": "frontend",
+      "createdAt": "2026-12-15T09:06:47.821Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 96
+    },
+    {
       "name": "dsh-output-styles",
       "version": "0.2.0",
       "description": "Claude Code outputStyles-equivalent runtime output-style switching for DeepSeek Harness",
@@ -104810,6 +105014,18 @@
       "score": 80
     },
     {
+      "name": "freelance-proposal-templates",
+      "version": "1.0.0",
+      "description": "Open-source JSON dataset and CLI of proposal outlines and pricing line items for 30 freelance and small-business trades (web design, cleaning, photography, construction and more). Powered by proposalbuilder.xyz",
+      "license": "MIT",
+      "repository": "https://github.com/Ridexy/freelance-proposal-templates",
+      "npmUrl": "https://www.npmjs.com/package/freelance-proposal-templates",
+      "category": "data",
+      "createdAt": "2026-12-15T13:31:52.882Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 100
+    },
+    {
       "name": "freepdfly-pdf-skill",
       "version": "1.0.0",
       "description": "Machine-readable PDF processing skill and WebMCP tool suite for AI Agents and LLMs by FreePDFly.",
@@ -104988,6 +105204,18 @@
       "createdAt": "2026-10-31T00:32:41.832Z",
       "discoveredAt": "2026-10-31T02:10:31.841Z",
       "score": 96
+    },
+    {
+      "name": "fuenzer-bot",
+      "version": "1.3.0",
+      "description": "Self-hosted personal bot for WhatsApp, Telegram, Discord and Slack: AI assistant, morning chat briefings, finance, reminders and media tools, managed from one CLI.",
+      "license": "MIT",
+      "repository": "https://github.com/Yogs4R/fuenzer-bot",
+      "npmUrl": "https://www.npmjs.com/package/fuenzer-bot",
+      "category": "cli",
+      "createdAt": "2026-12-15T04:31:34.162Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 92
     },
     {
       "name": "fukkits",
@@ -107892,6 +108120,18 @@
       "createdAt": "2026-08-08T19:43:01.025Z",
       "discoveredAt": "2026-08-08T20:19:21.598Z",
       "score": 71
+    },
+    {
+      "name": "hiyoka-baileys",
+      "version": "1.0.0",
+      "description": "Hiyoka Baileys — WhatsApp Web API library fork with MessageBuilder, interactive messages and carousel/native-flow helpers. Based on elaina-baileys by rexxhayanasi (MIT).",
+      "license": "MIT",
+      "repository": "https://github.com/hiyokaxd/hiyoka-baileys",
+      "npmUrl": "https://www.npmjs.com/package/hiyoka-baileys",
+      "category": "backend",
+      "createdAt": "2026-12-15T10:50:15.333Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 96
     },
     {
       "name": "hl7-fhir-translator",
@@ -118022,6 +118262,18 @@
       "score": 96
     },
     {
+      "name": "mogagod",
+      "version": "1.0.0",
+      "description": "MogaGod Agency — sistema multi-agente para Claude Code, Codex, OpenCode y Antigravity: memoria compartida, MCP, 13 agentes, 12 departamentos y oficina 3D.",
+      "license": "MIT",
+      "repository": "https://github.com/Mrbluntec/MogaGodAgency",
+      "npmUrl": "https://www.npmjs.com/package/mogagod",
+      "category": "devops",
+      "createdAt": "2026-12-14T18:48:56.277Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 95
+    },
+    {
       "name": "moho-design",
       "version": "0.2.0",
       "description": "The Moho Design format, compiler, composition engine, and free integration catalog for portable accessible design systems.",
@@ -121824,6 +122076,18 @@
       "createdAt": "2026-09-06T11:06:46.263Z",
       "discoveredAt": "2026-09-06T15:21:41.212Z",
       "score": 93
+    },
+    {
+      "name": "node-red-contrib-paymos",
+      "version": "1.0.0",
+      "description": "Official Node-RED nodes for Paymos custodial crypto payment processing — create and manage invoices, check payout balances and server time, and verify signed webhooks offline for USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 mainnet networks.",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/nodered-paymos",
+      "npmUrl": "https://www.npmjs.com/package/node-red-contrib-paymos",
+      "category": "backend",
+      "createdAt": "2026-12-14T14:46:07.513Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 98
     },
     {
       "name": "node-red-contrib-plaiiinlight",
@@ -129698,6 +129962,18 @@
       "score": 94
     },
     {
+      "name": "pptgyan",
+      "version": "1.0.0",
+      "description": "Create PowerPoint (.pptx) presentations with JavaScript. Native charts, tables and diagrams, for Node.js, browsers and AI agents",
+      "license": "MIT",
+      "repository": "https://github.com/gyan-sharma/PPTGyan",
+      "npmUrl": "https://www.npmjs.com/package/pptgyan",
+      "category": "frontend",
+      "createdAt": "2026-12-15T14:30:32.858Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 92
+    },
+    {
       "name": "pptx-wasm",
       "version": "0.1.0",
       "description": "Browser-native, read-only .pptx renderer. Rust/WASM core, canvas output, no server-side conversion and nothing uploaded.",
@@ -134592,6 +134868,18 @@
       "createdAt": "2026-07-29T07:59:00.256Z",
       "discoveredAt": "2026-07-29T08:25:10.078Z",
       "score": 90
+    },
+    {
+      "name": "river-cua",
+      "version": "4.5.0",
+      "description": "RIVER CUA 4.5 — Realtime Intelligence, Vision, Execution, Reasoning. Cross-platform macOS, Windows (native UIAutomation + Win32 + remote Session-1 VM) & Android ADB Computer Use MCP server: CIE-Lab K-Means++ Color-Layer Artistic Painter, Hybrid Capability",
+      "license": "MIT",
+      "repository": "https://github.com/agentpro-tech/river-cua",
+      "npmUrl": "https://www.npmjs.com/package/river-cua",
+      "category": "backend",
+      "createdAt": "2026-12-14T14:21:26.343Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 100
     },
     {
       "name": "rivide",
@@ -145128,6 +145416,18 @@
       "createdAt": "2026-09-20T02:10:08.545Z",
       "discoveredAt": "2026-09-20T04:41:19.146Z",
       "score": 100
+    },
+    {
+      "name": "us-local-permits-data",
+      "version": "1.0.0",
+      "description": "Open-source JSON dataset & CLI for US Short-Term Rental (STR) permits and Cottage Food licensing requirements (2026), powered by ordinancy.xyz",
+      "license": "MIT",
+      "repository": "https://github.com/Ridexy/us-local-permits-data",
+      "npmUrl": "https://www.npmjs.com/package/us-local-permits-data",
+      "category": "data",
+      "createdAt": "2026-12-14T21:29:29.983Z",
+      "discoveredAt": "2026-12-15T16:34:39.566Z",
+      "score": 94
     },
     {
       "name": "us-zip-centroids",
