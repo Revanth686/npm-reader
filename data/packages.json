@@ -2570,6 +2570,18 @@
       "score": 100
     },
     {
+      "name": "@ahmadghouri/auto-import",
+      "version": "0.1.0",
+      "description": "auto-import by ahmadghouri: use components, hooks and helpers without writing import statements. React, Next.js (Turbopack + webpack), Vite, and plain Node.js/Express.",
+      "license": "MIT",
+      "repository": "https://github.com/ahmadghouri/auto-import",
+      "npmUrl": "https://www.npmjs.com/package/%40ahmadghouri%2Fauto-import",
+      "category": "testing",
+      "createdAt": "2026-12-17T00:57:04.833Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 86
+    },
+    {
       "name": "@ahmadqarshi/react-native-swake",
       "version": "1.0.0",
       "description": "React Native SDK for Swake — feedback infrastructure for mobile apps",
@@ -19826,6 +19838,18 @@
       "score": 72
     },
     {
+      "name": "@drawdb/node-sql-parser",
+      "version": "5.4.1",
+      "description": "SQL parser with wider DDL coverage, maintained by drawDB (fork of node-sql-parser)",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/drawdb-io/node-sql-parser",
+      "npmUrl": "https://www.npmjs.com/package/%40drawdb%2Fnode-sql-parser",
+      "category": "data",
+      "createdAt": "2026-12-16T17:33:25.983Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 86
+    },
+    {
       "name": "@drb0r1s/use-responsive-obj",
       "version": "1.0.0",
       "description": "A React hook that resolves the correct value for the current breakpoint from a single responsive object, using default or custom breakpoints.",
@@ -22512,6 +22536,30 @@
       "createdAt": "2026-08-12T22:57:36.666Z",
       "discoveredAt": "2026-08-12T23:19:09.424Z",
       "score": 62
+    },
+    {
+      "name": "@evensly/content-schemas",
+      "version": "1.10.0",
+      "description": "The Evensly published-JSON contract: Zod schemas, canonical serialization, and fixtures for consuming content published by the Evensly platform.",
+      "license": "MIT",
+      "repository": "https://github.com/evenslyhq/lamgig-platform",
+      "npmUrl": "https://www.npmjs.com/package/%40evensly%2Fcontent-schemas",
+      "category": "data",
+      "createdAt": "2026-12-16T17:41:20.951Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 86
+    },
+    {
+      "name": "@evensly/tracking",
+      "version": "1.1.0",
+      "description": "What an Evensly business's Next.js website reports of what its visitors do: page views, items, the cart, checkout, searches and the booking's steps, the visitor id and the yes for Canada, the EU and the UK, on the Evensly events API.",
+      "license": "MIT",
+      "repository": "https://github.com/evenslyhq/lamgig-platform",
+      "npmUrl": "https://www.npmjs.com/package/%40evensly%2Ftracking",
+      "category": "frontend",
+      "createdAt": "2026-12-16T17:41:34.625Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 90
     },
     {
       "name": "@everframe/react-native",
@@ -35222,6 +35270,18 @@
       "score": 53
     },
     {
+      "name": "@ikonra/wacable",
+      "version": "0.2.0",
+      "description": "WhatsApp Web client for Node.js with its own protocol engine and Signal encryption (MIT, TypeScript): crash-safe sessions, smart reconnects, multi-line management, inbound journal, human-paced sending and protocol-level tracing.",
+      "license": "MIT",
+      "repository": "https://github.com/iKonra/wacable",
+      "npmUrl": "https://www.npmjs.com/package/%40ikonra%2Fwacable",
+      "category": "testing",
+      "createdAt": "2026-12-17T00:25:51.630Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 90
+    },
+    {
       "name": "@illodev/workfile",
       "version": "0.1.0",
       "description": "Repository-native protocol and local MCP server for Work, Docs, History and durable project Memory.",
@@ -39818,6 +39878,18 @@
       "score": 83
     },
     {
+      "name": "@koda-plus/medusa-plugin-ceneo",
+      "version": "0.1.1",
+      "description": "Ceneo by Koda Plus: the Ceneo XML offer feed from the Medusa catalog with Ceneo categories, attributes and a problem list per variant, Zaufane Opinie (trusted reviews) with checkout consent, Kup Teraz orders imported as Medusa orders with confirmation and",
+      "license": "MIT",
+      "repository": "https://github.com/Koda-Plus/medusa-integrations",
+      "npmUrl": "https://www.npmjs.com/package/%40koda-plus%2Fmedusa-plugin-ceneo",
+      "category": "utilities",
+      "createdAt": "2026-12-16T22:59:47.549Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 90
+    },
+    {
       "name": "@koda-plus/medusa-plugin-inpost",
       "version": "0.2.0",
       "description": "InPost by Koda Plus: Paczkomat parcel lockers and InPost courier for Medusa, with cash on delivery, on the InPost ShipX API. A fulfillment provider with four options, shipments created only from a plan you read first (off by default), PDF labels through t",
@@ -41327,6 +41399,18 @@
       "category": "devops",
       "createdAt": "2026-08-12T16:57:13.499Z",
       "discoveredAt": "2026-08-12T17:45:07.626Z",
+      "score": 88
+    },
+    {
+      "name": "@late-in-autumn/execute-powershell-dsh",
+      "version": "1.2.0",
+      "description": "DeepSeek Harness plugin: PowerShell 7.4+ execution with verbatim stdin transport, UTF-8/CLIXML-safe output, fail-fast native exit codes, an in-process AST safety pre-check, and optional persistent sessions (DSH port of @late-in-autumn/execute-powershell).",
+      "license": "MIT",
+      "repository": "https://github.com/late-in-autumn/execute-powershell-dsh",
+      "npmUrl": "https://www.npmjs.com/package/%40late-in-autumn%2Fexecute-powershell-dsh",
+      "category": "cli",
+      "createdAt": "2026-12-16T12:36:26.642Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
       "score": 88
     },
     {
@@ -43236,6 +43320,18 @@
       "createdAt": "2026-09-14T14:04:54.100Z",
       "discoveredAt": "2026-09-14T18:00:56.439Z",
       "score": 96
+    },
+    {
+      "name": "@ltr8/internet",
+      "version": "1.0.0",
+      "description": "The text forms of network identifiers, each to its RFC: URI and IRI references, IPv4 and IPv6 addresses, CIDR networks, EUI-48 and EUI-64 addresses, host names (IDNA2008), hosts, hosts with a port, mailboxes and URI Templates. Two dependencies, @ltr8/unic",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/ltr8-io/ltr8-internet-typescript",
+      "npmUrl": "https://www.npmjs.com/package/%40ltr8%2Finternet",
+      "category": "data",
+      "createdAt": "2026-12-17T02:34:26.280Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 100
     },
     {
       "name": "@ltr8/unicode-identifier",
@@ -52502,6 +52598,18 @@
       "score": 44
     },
     {
+      "name": "@ogds/uswds",
+      "version": "3.14.0",
+      "description": "Open source UI components and visual style guide for U.S. government websites",
+      "license": "SEE LICENSE IN LICENSE.md",
+      "repository": "https://github.com/open-government-design-system/uswds",
+      "npmUrl": "https://www.npmjs.com/package/%40ogds%2Fuswds",
+      "category": "utilities",
+      "createdAt": "2026-12-16T18:55:38.478Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 87
+    },
+    {
       "name": "@oge-ui/bpmn",
       "version": "0.11.0",
       "description": "Signal-based Angular BPMN 2.0 editor: a from-scratch, dependency-free modeler with its own BPMN XML + diagram-interchange engine, orthogonal routing, undo/redo and a keyboard-accessible canvas — no watermark. Source-available commercial license (free for",
@@ -59856,6 +59964,18 @@
       "createdAt": "2026-12-11T05:58:49.198Z",
       "discoveredAt": "2026-12-11T11:58:13.606Z",
       "score": 99
+    },
+    {
+      "name": "@reigniteperformance/profiler",
+      "version": "1.1.4",
+      "description": "A configurable Node.js profiler for collecting memory dumps and traces based on performance thresholds",
+      "license": "MIT",
+      "repository": "https://github.com/Reignite-Software-Performance/profiler.node",
+      "npmUrl": "https://www.npmjs.com/package/%40reigniteperformance%2Fprofiler",
+      "category": "data",
+      "createdAt": "2026-12-16T19:08:42.620Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 90
     },
     {
       "name": "@reintersect/svelte-check",
@@ -76478,6 +76598,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/phoenix-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for apps built with Phoenix, a pack for webship-js (Playwright and Cucumber): live pages waited on until their socket is connected and no event is waiting for the server, forms checked as they are typed in and sent, the errors be",
+      "license": "MIT",
+      "repository": "https://github.com/webship/phoenix-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fphoenix-steps",
+      "category": "testing",
+      "createdAt": "2026-12-16T19:22:37.748Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/phorge-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for Phorge, the open-source software development platform, a pack for webship-js (Playwright and Cucumber): logging in and out, a new task, one task with its comments, status, priority, assignee, project tags and subscribers, a p",
@@ -76535,6 +76667,18 @@
       "category": "testing",
       "createdAt": "2026-12-04T23:09:51.506Z",
       "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/react-router-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for apps built with React Router in framework mode (the successor of Remix), a pack for webship-js (Playwright and Cucumber): hydration and client-side navigation, active and pending links, loaders and their pending states, forms",
+      "license": "MIT",
+      "repository": "https://github.com/webship/react-router-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Freact-router-steps",
+      "category": "testing",
+      "createdAt": "2026-12-16T12:38:13.211Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
       "score": 100
     },
     {
@@ -80471,6 +80615,18 @@
       "category": "cli",
       "createdAt": "2026-09-09T11:08:01.937Z",
       "discoveredAt": "2026-09-13T04:32:59.175Z",
+      "score": 90
+    },
+    {
+      "name": "@zukhruf/model-discovery",
+      "version": "0.8.609",
+      "description": "Find the local AI models of one machine: discoverers read the Hugging Face cache, Ollama, LM Studio, llama.cpp, app folders, a disk walk or Spotlight, and ModelInventory merges them, each model once by device and inode.",
+      "license": "MIT",
+      "repository": "https://github.com/JanuaryLabs/zukhruf",
+      "npmUrl": "https://www.npmjs.com/package/%40zukhruf%2Fmodel-discovery",
+      "category": "utilities",
+      "createdAt": "2026-12-17T02:09:43.980Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
       "score": 90
     },
     {
@@ -85224,6 +85380,18 @@
       "createdAt": "2026-10-27T14:19:37.100Z",
       "discoveredAt": "2026-10-28T02:05:03.745Z",
       "score": 89
+    },
+    {
+      "name": "ask-or-flag",
+      "version": "0.1.0",
+      "description": "Drop-in wrappers for @clack/prompts, @inquirer/prompts and prompts that never hang without a terminal and tell AI agents and CI exactly which flag or env var answers each question.",
+      "license": "MIT",
+      "repository": "https://github.com/Maxkxkxk/ask-or-flag",
+      "npmUrl": "https://www.npmjs.com/package/ask-or-flag",
+      "category": "cli",
+      "createdAt": "2026-12-16T19:47:05.250Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 88
     },
     {
       "name": "ask-trivium",
@@ -99782,6 +99950,18 @@
       "score": 100
     },
     {
+      "name": "dsh-privacy",
+      "version": "1.0.0",
+      "description": "Privacy kit for DeepSeek Harness: UTC-only model time context and Tor egress through the local Orbot HTTP proxy.",
+      "license": "MIT",
+      "repository": "https://github.com/0xWill-A/dsh-privacy-kit",
+      "npmUrl": "https://www.npmjs.com/package/dsh-privacy",
+      "category": "backend",
+      "createdAt": "2026-12-16T12:09:30.623Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 87
+    },
+    {
       "name": "dsh-project-guard",
       "version": "1.0.1",
       "description": "Permission guard for DeepSeek Harness: work inside the workspace is never interrupted, and only the extra permission a call asks for is judged — machine-safe actions pass, system changes ask with a consequence analysis, destructive ones are refused.",
@@ -105626,6 +105806,18 @@
       "score": 100
     },
     {
+      "name": "game-arabizer",
+      "version": "1.0.0",
+      "description": "AI-powered Arabic localization pipeline for games: extract strings from JSON/CSV/PO/YAML/Ren'Py/RPG Maker/Godot files, translate with OpenAI/Claude/Gemini (or offline mock), protect placeholders, enforce glossaries, reshape Arabic for engines without RTL",
+      "license": "MIT",
+      "repository": "https://github.com/6afe/game-arabizer",
+      "npmUrl": "https://www.npmjs.com/package/game-arabizer",
+      "category": "utilities",
+      "createdAt": "2026-12-16T23:19:16.772Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 93
+    },
+    {
       "name": "game-harness",
       "version": "1.0.0",
       "description": "Release-grade browser QA primitives for TypeScript games: silent Playwright/Vitest sessions, deterministic screenshots, runtime proof, and Lighthouse gates.",
@@ -107640,6 +107832,18 @@
       "createdAt": "2026-08-14T10:02:28.655Z",
       "discoveredAt": "2026-08-14T10:50:54.851Z",
       "score": 73
+    },
+    {
+      "name": "hackmyip-mcp",
+      "version": "2.0.0",
+      "description": "The no-key IP intelligence MCP server: IP lookup, VPN/datacenter check, IP purity, DNS, WHOIS, blocklists. Remote at https://hackmyip.com/mcp, or `npx -y hackmyip-mcp` over stdio.",
+      "license": "MIT",
+      "repository": "https://github.com/0xvibly/hackmyip-mcp",
+      "npmUrl": "https://www.npmjs.com/package/hackmyip-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-17T02:55:15.773Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 90
     },
     {
       "name": "hafez",
@@ -110210,6 +110414,18 @@
       "score": 62
     },
     {
+      "name": "insomnia-plugin-paymos",
+      "version": "1.0.0",
+      "description": "Official Paymos plugin for Insomnia: auto-sign Paymos Merchant API v1 HMAC-SHA256 requests and generate or verify X-Webhook-Signature headers.",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/insomnia-plugin-paymos",
+      "npmUrl": "https://www.npmjs.com/package/insomnia-plugin-paymos",
+      "category": "backend",
+      "createdAt": "2026-12-16T15:47:57.521Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 94
+    },
+    {
       "name": "insomnia-plugin-response-budget",
       "version": "1.0.0",
       "description": "Local-only Insomnia response budget reports for body size, JSON depth, array length, and payload complexity.",
@@ -110652,6 +110868,18 @@
       "createdAt": "2026-08-11T05:02:21.935Z",
       "discoveredAt": "2026-08-11T06:52:24.905Z",
       "score": 83
+    },
+    {
+      "name": "irondocuments",
+      "version": "2.0.0",
+      "description": "Modern, TypeScript-native PDF processing library with streaming, AI integration, and performance optimizations. Production-ready with comprehensive features.",
+      "license": "AGPL-3.0-or-later",
+      "repository": "https://github.com/nervosys/IronDocuments",
+      "npmUrl": "https://www.npmjs.com/package/irondocuments",
+      "category": "frontend",
+      "createdAt": "2026-12-16T18:56:20.575Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 95
     },
     {
       "name": "iryx-ui",
@@ -123854,6 +124082,18 @@
       "score": 90
     },
     {
+      "name": "open-backlink-kit",
+      "version": "3.3.0",
+      "description": "Zero-dependency Open SEO/GEO & White-Hat Backlink Closed-Loop Toolkit: 13-point zero-JS page & whole-site auditor, dual SEO/AI scores, AI fix pack, 90-day Transition Rank lock, local stdio MCP server, AI Agent Skill, and Chrome/Edge Extension.",
+      "license": "MIT",
+      "repository": "https://github.com/Alexanderhe1212/open-backlink-kit",
+      "npmUrl": "https://www.npmjs.com/package/open-backlink-kit",
+      "category": "backend",
+      "createdAt": "2026-12-16T12:57:00.955Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 100
+    },
+    {
       "name": "open-codebase-index",
       "version": "0.21.0",
       "description": "Host-neutral semantic codebase search with embeddings, symbol discovery, and call-graph tooling",
@@ -133874,6 +134114,18 @@
       "score": 100
     },
     {
+      "name": "reaforge",
+      "version": "1.0.1",
+      "description": "Static, evidence-led APK understanding MCP server built on the upstream REA MCP server, with one-command install and client registration.",
+      "license": "MIT",
+      "repository": "https://github.com/Mohammedsayeed-builder/REAforge",
+      "npmUrl": "https://www.npmjs.com/package/reaforge",
+      "category": "backend",
+      "createdAt": "2026-12-16T16:49:05.106Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 93
+    },
+    {
       "name": "real-shadows",
       "version": "1.0.0",
       "description": "shadows that follow the real sun. computes the sun's (or at night, the moon's) actual position for a location and drives your css shadows to match. zero dependencies.",
@@ -136826,6 +137078,18 @@
       "score": 100
     },
     {
+      "name": "secondjudge-mcp",
+      "version": "0.16.0",
+      "description": "Free MIT MCP server that gives coding agents a second opinion. 12 typed tools verify claims against evidence, review diffs, screen untrusted content, and gate completion claims.",
+      "license": "MIT",
+      "repository": "https://github.com/xenstar/second-judge",
+      "npmUrl": "https://www.npmjs.com/package/secondjudge-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-16T11:16:17.355Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 87
+    },
+    {
       "name": "secondpass",
       "version": "0.1.1",
       "description": "Two-stage security scanner: a free deterministic regex pass, then an AI pass that adjudicates each candidate inside an agentOS sandbox. An Apache-2.0 derivative of Vercel's deepsec, with no Vercel dependency.",
@@ -137124,6 +137388,18 @@
       "createdAt": "2026-08-08T10:56:43.203Z",
       "discoveredAt": "2026-08-08T12:30:05.212Z",
       "score": 68
+    },
+    {
+      "name": "senior-fde",
+      "version": "1.0.0",
+      "description": "Forward Deployed Engineering as 11 Agent Skills. Turn discovery and OT/ERP constraints into a validated BRD, SRD, UML, plan, MVP, and verification — without the agent writing code ahead of spec.",
+      "license": "MIT",
+      "repository": "https://github.com/Harrypatria/senior-fde",
+      "npmUrl": "https://www.npmjs.com/package/senior-fde",
+      "category": "cli",
+      "createdAt": "2026-12-16T12:28:38.322Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 99
     },
     {
       "name": "senior-skills",
@@ -146138,6 +146414,18 @@
       "score": 100
     },
     {
+      "name": "vectorctc",
+      "version": "3.0.0",
+      "description": "Vector CTC (Code Traffic Control) — a local-first MCP server, CLI, and Runway Gate that stops AI architectural drift before bad bytes hit disk.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Cimbro-LLC/vectorctc",
+      "npmUrl": "https://www.npmjs.com/package/vectorctc",
+      "category": "backend",
+      "createdAt": "2026-12-16T21:18:19.664Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 94
+    },
+    {
       "name": "vektr-design-system",
       "version": "2.0.1",
       "description": "Official design tokens, React components, and multi-theme presets for Vektr Design System",
@@ -149604,6 +149892,18 @@
       "createdAt": "2026-08-08T04:54:07.691Z",
       "discoveredAt": "2026-08-08T05:30:36.627Z",
       "score": 67
+    },
+    {
+      "name": "youtube-transcript-ai",
+      "version": "1.0.0",
+      "description": "YouTube transcript MCP server for Claude Desktop, Cursor, Windsurf, Cline and any MCP client: transcripts, search inside videos, channel tracking and research. Hosted by youtube-transcript.ai.",
+      "license": "MIT",
+      "repository": "https://github.com/zxl777/youtube-transcript-mcp",
+      "npmUrl": "https://www.npmjs.com/package/youtube-transcript-ai",
+      "category": "backend",
+      "createdAt": "2026-12-16T22:48:19.715Z",
+      "discoveredAt": "2026-12-17T03:07:20.884Z",
+      "score": 91
     },
     {
       "name": "youtube-trends-api",
