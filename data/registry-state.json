@@ -1,19 +1,43 @@
 {
   "schemaVersion": 1,
-  "lastSequence": 153274202,
-  "lastRunAt": "2026-12-17T03:07:20.884Z",
+  "lastSequence": 153590324,
+  "lastRunAt": "2026-12-18T01:59:59.827Z",
   "initializedAt": "2026-07-25T12:19:44.344Z",
   "pendingPackages": [
     {
       "name": "@tipona666/opencode-zen-free-auth",
-      "attempts": 6
+      "attempts": 7
     },
     {
       "name": "@kunalraut/rich-text-editor",
-      "attempts": 5
+      "attempts": 6
     },
     {
-      "name": "@cirodam/migrate",
+      "name": "@threerouter/dsh-videogen",
+      "attempts": 1
+    },
+    {
+      "name": "@ohos-ports/ep_hash_auth",
+      "attempts": 1
+    },
+    {
+      "name": "@threerouter/dsh-imagevideo",
+      "attempts": 1
+    },
+    {
+      "name": "@threerouter/dshimagevideo",
+      "attempts": 1
+    },
+    {
+      "name": "@xavismith/resume-mcp",
+      "attempts": 1
+    },
+    {
+      "name": "@ohos-ports/travi-javascript-scaffolder",
+      "attempts": 1
+    },
+    {
+      "name": "@knotplane/core",
       "attempts": 1
     }
   ]

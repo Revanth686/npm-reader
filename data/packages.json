@@ -722,6 +722,18 @@
       "score": 76
     },
     {
+      "name": "@6afe/bayan",
+      "version": "1.2.0",
+      "description": "Bayān (بيان) — dependency-free Arabic text utilities for JavaScript and TypeScript (ESM + CJS): search normalization, highlighting, fuzzy search, tafqeet, Arabizi (Franco-Arabic), keyboard-layout fix, light stemming, stopwords, Arabic date parsing, curren",
+      "license": "MIT",
+      "repository": "https://github.com/6afe/arabic-text-kit",
+      "npmUrl": "https://www.npmjs.com/package/%406afe%2Fbayan",
+      "category": "data",
+      "createdAt": "2026-12-17T10:36:37.703Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 98
+    },
+    {
       "name": "@7ii/newtun",
       "version": "1.0.31",
       "description": "NewTun Client - Multi-protocol tunnel forwarding CLI tool (tcp/udp/http/https/ws/wss/sse), designed for network infrastructure management and development environments",
@@ -2940,6 +2952,18 @@
       "createdAt": "2026-09-16T14:19:54.257Z",
       "discoveredAt": "2026-09-16T16:40:45.878Z",
       "score": 85
+    },
+    {
+      "name": "@aijacob/preflight",
+      "version": "1.2.0",
+      "description": "Pre-launch security audit for AI-built apps: leaked keys, Supabase RLS, Firebase rules, unprotected routes, Stripe webhooks, AI cost abuse. A Claude skill and a zero-dependency CLI.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/preflight",
+      "npmUrl": "https://www.npmjs.com/package/%40aijacob%2Fpreflight",
+      "category": "cli",
+      "createdAt": "2026-12-17T08:20:50.954Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 98
     },
     {
       "name": "@aimform/apps",
@@ -57398,6 +57422,18 @@
       "score": 99
     },
     {
+      "name": "@preternix/sdk",
+      "version": "1.0.0",
+      "description": "Call 17 Apify Actors from TypeScript or JavaScript with typed inputs, per-run spend caps and paginated results. No runtime dependencies.",
+      "license": "MIT",
+      "repository": "https://github.com/DeepMine-Research/preternix-sdk-js",
+      "npmUrl": "https://www.npmjs.com/package/%40preternix%2Fsdk",
+      "category": "backend",
+      "createdAt": "2026-12-17T20:05:38.514Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 93
+    },
+    {
       "name": "@priemskiyyy/trace",
       "version": "0.1.0",
       "description": "Typed, provider-independent product analytics for TypeScript: events declared once, identity that stays right while providers start, consent that gates delivery, and receipts that say what happened.",
@@ -63482,6 +63518,54 @@
       "score": 82
     },
     {
+      "name": "@selimcan/astronomy-calendar",
+      "version": "1.0.0",
+      "description": "Clean-room astronomical calendar conversions, two-part Julian Dates, explicit historical cutover policies, and UTC/TAI/TT/UT1/TDB time scale transforms.",
+      "license": "MIT",
+      "repository": "https://github.com/selimcancom/astronomy-calendar",
+      "npmUrl": "https://www.npmjs.com/package/%40selimcan%2Fastronomy-calendar",
+      "category": "data",
+      "createdAt": "2026-12-17T19:12:36.924Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 95
+    },
+    {
+      "name": "@selimcan/celestial-mechanics",
+      "version": "1.0.0",
+      "description": "Clean-room TypeScript ephemeris, IAU 2006/2000B reference frame reduction, astrometric/apparent observation, and passage search library.",
+      "license": "MIT",
+      "repository": "https://github.com/selimcancom/celestial-mechanics",
+      "npmUrl": "https://www.npmjs.com/package/%40selimcan%2Fcelestial-mechanics",
+      "category": "build-tools",
+      "createdAt": "2026-12-17T19:12:45.540Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 93
+    },
+    {
+      "name": "@selimcan/lunar-ephemeris",
+      "version": "1.0.0",
+      "description": "Pure TypeScript lunar ephemeris using ELP-2000/82 series, WGS-84 topocentric parallax, exact phase root-finding, moonrise/moonset/transit events, and moonless sky windows.",
+      "license": "MIT",
+      "repository": "https://github.com/selimcancom/lunar-ephemeris",
+      "npmUrl": "https://www.npmjs.com/package/%40selimcan%2Flunar-ephemeris",
+      "category": "build-tools",
+      "createdAt": "2026-12-17T19:12:51.962Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 97
+    },
+    {
+      "name": "@selimcan/solar-ephemeris",
+      "version": "1.0.0",
+      "description": "High-precision offline solar position, sunrise/sunset, twilight, solar noon/nadir, and golden/blue hour light windows in pure TypeScript ESM.",
+      "license": "MIT",
+      "repository": "https://github.com/selimcancom/solar-ephemeris",
+      "npmUrl": "https://www.npmjs.com/package/%40selimcan%2Fsolar-ephemeris",
+      "category": "build-tools",
+      "createdAt": "2026-12-17T19:12:48.948Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 94
+    },
+    {
       "name": "@selzerey/zoro-icons",
       "version": "1.0.0",
       "description": "Consistent, verified SVG icons: lint any icon set (grid, padding, strokes, colours, pixel alignment, safety, animation), optimize safely, render contact sheets, build React/Vue/web-component/sprite packages, and generate favicons and iOS/Android app icons",
@@ -68726,6 +68810,30 @@
       "score": 69
     },
     {
+      "name": "@syncfusion/ej2-webmcp",
+      "version": "36.1.28",
+      "description": "WebMCP platform package for Syncfusion EJ2 controls: the WebMcp entry point (Inject, register, configure, disable) and one injectable module per control, running on @syncfusion/ej2-webmcp-core.",
+      "license": "SEE LICENSE IN license",
+      "repository": "https://github.com/syncfusion/ej2-javascript-ui-controls",
+      "npmUrl": "https://www.npmjs.com/package/%40syncfusion%2Fej2-webmcp",
+      "category": "data",
+      "createdAt": "2026-12-17T12:22:56.195Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 97
+    },
+    {
+      "name": "@syncfusion/ej2-webmcp-core",
+      "version": "36.1.28",
+      "description": "Shared WebMCP runtime for Syncfusion EJ2 controls: execution pipeline, policy and PII masking, RBAC, approval, limits, audit and the browser WebMCP transport. Contains no control code.",
+      "license": "SEE LICENSE IN license",
+      "repository": "https://github.com/syncfusion/ej2-javascript-ui-controls",
+      "npmUrl": "https://www.npmjs.com/package/%40syncfusion%2Fej2-webmcp-core",
+      "category": "frontend",
+      "createdAt": "2026-12-17T12:22:09.403Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 96
+    },
+    {
       "name": "@synchain/opentune-mcp",
       "version": "0.1.0",
       "description": "OpenTune MCP Server (by Synchain): a local MCP (stdio) server that lets AI agents operate OpenTune Standalone and reports every result in a clear, structured form.",
@@ -71364,6 +71472,18 @@
       "createdAt": "2026-08-05T17:22:28.123Z",
       "discoveredAt": "2026-08-05T17:58:42.701Z",
       "score": 74
+    },
+    {
+      "name": "@timonics/rate-limit",
+      "version": "1.0.0",
+      "description": "Production-grade rate limiting for Timonics services (NestJS, Express, Node.js): fixed/sliding window, token bucket, leaky bucket and failure-counter lockout over Redis or in-memory stores. Used by cerberus.",
+      "license": "MIT",
+      "repository": "https://github.com/Timonics/rate-limit",
+      "npmUrl": "https://www.npmjs.com/package/%40timonics%2Frate-limit",
+      "category": "backend",
+      "createdAt": "2026-12-17T09:51:06.703Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 100
     },
     {
       "name": "@timonwa/firebase-hooks",
@@ -77042,6 +77162,18 @@
       "score": 56
     },
     {
+      "name": "@wester.toliveira/spec-man",
+      "version": "4.0.0",
+      "description": "Multi-agent Specification-Driven Development (SDD) CLI for existing codebases (lite, control, learn) with deterministic diff enforcement, unforgeable human gates, and 14 AI harnesses",
+      "license": "MIT",
+      "repository": "https://github.com/westertoliveira/SpecMan",
+      "npmUrl": "https://www.npmjs.com/package/%40wester.toliveira%2Fspec-man",
+      "category": "cli",
+      "createdAt": "2026-12-17T14:56:45.926Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 98
+    },
+    {
       "name": "@wgalleti/wskills",
       "version": "0.1.0",
       "description": "Skills reutilizáveis para Claude Code: frontend Vue 3 + PrimeVue 4 + suite W*, padrão de MR/commits e documento de projeto.",
@@ -81218,6 +81350,18 @@
       "score": 88
     },
     {
+      "name": "acp-quota-shield",
+      "version": "1.2.1",
+      "description": "Zero-dependency multi-core ACP & Codex app-server bridge with Quota Shield — deterministic, cache-preserving tool-output compression, lossless spill-to-disk recall, and cross-core session handoff.",
+      "license": "MIT",
+      "repository": "https://github.com/huyntcua/acp-quota-shield",
+      "npmUrl": "https://www.npmjs.com/package/acp-quota-shield",
+      "category": "backend",
+      "createdAt": "2026-12-17T03:52:39.680Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 99
+    },
+    {
       "name": "acp2api",
       "version": "1.0.1",
       "description": "OpenAI-compatible HTTP server over ACP agents. Use Claude Code, Codex, opencode or any ACP CLI from anything that speaks the OpenAI API but does not speak ACP yet.",
@@ -81336,6 +81480,18 @@
       "createdAt": "2026-09-23T02:23:18.803Z",
       "discoveredAt": "2026-09-23T04:31:37.319Z",
       "score": 88
+    },
+    {
+      "name": "ada-ally",
+      "version": "1.3.0",
+      "description": "ADA (Adaptive Digital Ally): a multi-agent companion platform with living light-figure avatars, a cortex that thinks in stages, and long-term memory. Every character, persona, voice and look is yours to customise.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/ada",
+      "npmUrl": "https://www.npmjs.com/package/ada-ally",
+      "category": "data",
+      "createdAt": "2026-12-17T08:05:29.486Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 100
     },
     {
       "name": "add-fabien-skills",
@@ -81492,6 +81648,18 @@
       "createdAt": "2026-08-14T19:02:30.640Z",
       "discoveredAt": "2026-08-14T22:41:27.316Z",
       "score": 41
+    },
+    {
+      "name": "adproof",
+      "version": "1.0.0",
+      "description": "Ad copy linter for Meta, Google Ads, LinkedIn and TikTok. Character limits, policy risk phrases, hook strength, CTA fit to objective, Andromeda creative diversity and rewrite briefs. Zero dependencies. CLI, GitHub Action, MCP server and Claude skill.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/adproof",
+      "npmUrl": "https://www.npmjs.com/package/adproof",
+      "category": "backend",
+      "createdAt": "2026-12-17T08:12:53.235Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 100
     },
     {
       "name": "adscapi",
@@ -87062,6 +87230,18 @@
       "score": 79
     },
     {
+      "name": "berthpass",
+      "version": "1.2.1",
+      "description": "Self-hosted OTP verification by email, WhatsApp and SMS: REST API, SDKs, widget, WordPress and Shopify integrations, MCP server and a deployment audit.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/berthpass",
+      "npmUrl": "https://www.npmjs.com/package/berthpass",
+      "category": "backend",
+      "createdAt": "2026-12-17T08:18:14.416Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 95
+    },
+    {
       "name": "besouro",
       "version": "0.2.0",
       "description": "On-device developer tools for React Native / Expo: network, WebSocket, Socket.IO, console, notifications, element, view hierarchy, files, Redux, Zustand, Jotai, AsyncStorage and MMKV inspectors in a draggable in-app panel.",
@@ -92138,6 +92318,18 @@
       "score": 79
     },
     {
+      "name": "colorwander-colors",
+      "version": "1.6.2",
+      "description": "Zero-dependency perceptual color science toolkit & multi-culture traditional color datasets (588 Chinese, 250 Japanese Nippon, 151 English) from ColorWander (朝色夕拾): CIEDE2000 color naming with neutral-tone guard & palette deduplication, OKLab 3-layer phot",
+      "license": "MIT",
+      "repository": "https://github.com/bryant24hao/colorwander",
+      "npmUrl": "https://www.npmjs.com/package/colorwander-colors",
+      "category": "frontend",
+      "createdAt": "2026-12-17T18:07:57.958Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 100
+    },
+    {
       "name": "colson-arch-theme",
       "version": "1.0.1",
       "description": "Omarchy-grade theming for GNOME on Arch Linux and any GNOME distro: 133 themes, 660 wallpapers, generated GNOME Shell + GTK theming, Ghostty/Neovim/btop, live-preview picker, wallpaper rotation, day/night scheduling, true-black Graphite base.",
@@ -92280,6 +92472,18 @@
       "createdAt": "2026-08-06T12:17:20.884Z",
       "discoveredAt": "2026-08-06T12:54:14.409Z",
       "score": 75
+    },
+    {
+      "name": "compact-lab-mcp",
+      "version": "1.0.0",
+      "description": "MCP server and CLI for Midnight Compact build integrity and cost guardrails: compile contracts, parse diagnostics, measure and gate circuit costs, compare designs, check readiness, and probe the devnet.",
+      "license": "MIT",
+      "repository": "https://github.com/Ennyw/compact-lab-mcp",
+      "npmUrl": "https://www.npmjs.com/package/compact-lab-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-17T09:55:58.122Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 98
     },
     {
       "name": "companies-house-screening-mcp",
@@ -95736,6 +95940,18 @@
       "createdAt": "2026-11-25T15:36:25.959Z",
       "discoveredAt": "2026-11-26T04:49:09.670Z",
       "score": 98
+    },
+    {
+      "name": "dhad-cli",
+      "version": "1.0.0",
+      "description": "Arabic and RTL checker for websites. Finds pages that render left to right, unmirrored layouts and icons, scrambled phone numbers, broken Arabic text, untranslated strings, wrong hreflang and drift between the English and Arabic versions, and fixes the me",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/dhad",
+      "npmUrl": "https://www.npmjs.com/package/dhad-cli",
+      "category": "backend",
+      "createdAt": "2026-12-17T08:19:38.408Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 100
     },
     {
       "name": "di-provider",
@@ -100620,6 +100836,18 @@
       "createdAt": "2026-09-11T14:14:36.874Z",
       "discoveredAt": "2026-09-11T16:20:44.341Z",
       "score": 98
+    },
+    {
+      "name": "dsh-tela",
+      "version": "1.0.1",
+      "description": "Unofficial Windows plugin for DeepSeek Harness (DSH) that installs, configures, and drives the local tela (MiniMax-H3 / H3-Image) engine, with first/last-frame, reference, long-video, text-to-image, image-edit, redraw, person-swap, scene-change, RelayVSR",
+      "license": "MIT",
+      "repository": "https://github.com/gjunyoung/dsh-tela",
+      "npmUrl": "https://www.npmjs.com/package/dsh-tela",
+      "category": "devops",
+      "createdAt": "2026-12-17T18:23:17.995Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 96
     },
     {
       "name": "dsh-terminal",
@@ -112574,6 +112802,18 @@
       "score": 94
     },
     {
+      "name": "kiss-i18n",
+      "version": "1.0.0",
+      "description": "Zero-config, lightweight Node.js i18n runtime & Express SSR middleware with JSON/SQLite storage, lazy caching, and an auto-translate CLI (DeepL, Google, AWS, LibreTranslate). Just KISS.",
+      "license": "MIT",
+      "repository": "https://github.com/frieder-kraus/kiss-i18n",
+      "npmUrl": "https://www.npmjs.com/package/kiss-i18n",
+      "category": "backend",
+      "createdAt": "2026-12-17T15:22:19.662Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 98
+    },
+    {
       "name": "kit-ui-js",
       "version": "1.0.0",
       "description": "UI-Kit — M3 黑白极简风格的 Vue 3 组件库（无构建，可直接通过 CDN 引入）。Buttons, Inputs, Select (searchable/multiple), Dialog, Confirm, Toast, Dropdown, Tabs, Table 等 22+ 组件。",
@@ -123458,6 +123698,18 @@
       "score": 79
     },
     {
+      "name": "offing",
+      "version": "1.0.1",
+      "description": "See what your competitors change, before your customers do. Watches pricing, headlines, offers, CTAs, tracking pixels and new pages, then reports what moved and why it matters.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/offing",
+      "npmUrl": "https://www.npmjs.com/package/offing",
+      "category": "devops",
+      "createdAt": "2026-12-17T08:20:34.651Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 97
+    },
+    {
       "name": "offshoot-fanout",
       "version": "0.1.0",
       "description": "Propagate a template change down to all its descendant repos via `original` git remotes, with dry-run and conflict reporting. The maintainer-side companion to offshoot.",
@@ -130610,6 +130862,18 @@
       "score": 98
     },
     {
+      "name": "preternix-migrate",
+      "version": "2.0.0",
+      "description": "Scan code and workflows for Apify Actor references, compare costs using bundled Store prices and preview changes to Actor IDs and output columns offline.",
+      "license": "MIT",
+      "repository": "https://github.com/DeepMine-Research/preternix-migrate",
+      "npmUrl": "https://www.npmjs.com/package/preternix-migrate",
+      "category": "backend",
+      "createdAt": "2026-12-17T20:05:52.505Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 95
+    },
+    {
       "name": "prettier-plugin-auto-sort-imports",
       "version": "1.1.0",
       "description": "Zero-config Prettier plugin that sorts and groups imports with blank lines between groups. Discovers your tsconfig/jsconfig path aliases automatically - no regex configuration. Works with TypeScript and JavaScript, frontend and backend.",
@@ -131244,6 +131508,18 @@
       "createdAt": "2026-09-26T07:25:56.220Z",
       "discoveredAt": "2026-09-26T16:14:56.782Z",
       "score": 92
+    },
+    {
+      "name": "pulsechain-analytics",
+      "version": "1.0.0",
+      "description": "Tools that answer questions about PulseChain: how much of a token one transaction sent a wallet, what a wallet held at a past block, how two tokens' prices compare over time, and what of a wallet's moves Summ, a crypto tax calculator, lacks.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/nottoseethesun/pulsechain-analytics",
+      "npmUrl": "https://www.npmjs.com/package/pulsechain-analytics",
+      "category": "utilities",
+      "createdAt": "2026-12-17T08:00:59.775Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 100
     },
     {
       "name": "punani-powerd",
@@ -145454,6 +145730,18 @@
       "score": 81
     },
     {
+      "name": "ultrathink-decision-desk",
+      "version": "1.6.0",
+      "description": "Zero-config MCP bridge, CLI & SDK for Ultrathink Agent Decision Desk (SEC XBRL/Form 4, Polymarket and Kalshi quotes, token risk indicators, registry and VAT checks, web-to-markdown, x402 Base/Solana USDC)",
+      "license": "MIT",
+      "repository": "https://github.com/ijgc1020/ultrathink-decision-desk",
+      "npmUrl": "https://www.npmjs.com/package/ultrathink-decision-desk",
+      "category": "backend",
+      "createdAt": "2026-12-17T03:12:30.817Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 100
+    },
+    {
       "name": "umactually",
       "version": "0.6.19",
       "description": "Provider-agnostic PR review action with redaction and SonarQube import.",
@@ -146652,6 +146940,18 @@
       "createdAt": "2026-07-28T09:45:41.968Z",
       "discoveredAt": "2026-07-28T10:27:05.698Z",
       "score": 73
+    },
+    {
+      "name": "vesyra",
+      "version": "1.0.0",
+      "description": "The frugal, secure control plane for coding agents. Drive Claude Code, Codex, local and in-browser models and any ACP agent from desktop or phone, with live token metering, prompt slimming, auto-switching, a memory cache and phone approvals.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/vesyra",
+      "npmUrl": "https://www.npmjs.com/package/vesyra",
+      "category": "frontend",
+      "createdAt": "2026-12-17T08:21:47.054Z",
+      "discoveredAt": "2026-12-18T01:59:59.827Z",
+      "score": 100
     },
     {
       "name": "vet-script",
