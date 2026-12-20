@@ -11882,6 +11882,18 @@
       "score": 63
     },
     {
+      "name": "@bun-win32/overlay-dx",
+      "version": "1.0.0",
+      "description": "DirectX 11 + DirectComposition GPU-accelerated overlays for Bun on Windows — zero-copy per-pixel transparency, analytic SDF shapes, Gaussian shadows, 1-pass outlined text, conic gradients, blend modes, MSAA, blur, and 3D. Pure bun:ffi, no native build.",
+      "license": "MIT",
+      "repository": "https://github.com/ObscuritySRL/bun-win32",
+      "npmUrl": "https://www.npmjs.com/package/%40bun-win32%2Foverlay-dx",
+      "category": "build-tools",
+      "createdAt": "2026-12-19T13:57:12.346Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 98
+    },
+    {
       "name": "@bunbrowser/mcp",
       "version": "1.0.0",
       "description": "Ultra-fast Model Context Protocol (MCP) server for browser automation powered by Bun.WebView",
@@ -20508,6 +20520,18 @@
       "createdAt": "2026-08-13T10:50:19.944Z",
       "discoveredAt": "2026-08-13T11:40:08.101Z",
       "score": 90
+    },
+    {
+      "name": "@duplex-sdk/expo-callkit-telecom",
+      "version": "1.0.2",
+      "description": "Duplex's fork of expo-callkit-telecom (CallKit and Jetpack Core-Telecom for Expo), patched to build with @livekit/react-native-webrtc 150 and later. Used by @duplex-sdk/telcom-adapter.",
+      "license": "MIT",
+      "repository": "https://github.com/majortyga/duplex",
+      "npmUrl": "https://www.npmjs.com/package/%40duplex-sdk%2Fexpo-callkit-telecom",
+      "category": "frontend",
+      "createdAt": "2026-12-19T11:29:24.555Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 96
     },
     {
       "name": "@durable-streams/server-cloudflare",
@@ -32219,6 +32243,18 @@
       "category": "backend",
       "createdAt": "2026-12-11T22:59:58.382Z",
       "discoveredAt": "2026-12-12T12:14:08.492Z",
+      "score": 100
+    },
+    {
+      "name": "@handijitcom/license",
+      "version": "1.0.0",
+      "description": "The license key of Han Dijit desktop programs on Electron: activation with a key bound to one computer, Ed25519 license tokens with key ids verified offline, a clock-rollback guard, a background check, the read-only mode, and the React activation screen,",
+      "license": "MIT",
+      "repository": "https://github.com/handijit/license",
+      "npmUrl": "https://www.npmjs.com/package/%40handijitcom%2Flicense",
+      "category": "frontend",
+      "createdAt": "2026-12-19T12:49:31.714Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
       "score": 100
     },
     {
@@ -76334,6 +76370,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/ant-design-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for apps built with the Ant Design component set, a pack for webship-js (Playwright and Cucumber): form items and their validation messages, select boxes, cascading selects, date and time pickers, tables (sort, filter, search, pa",
+      "license": "MIT",
+      "repository": "https://github.com/webship/ant-design-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fant-design-steps",
+      "category": "testing",
+      "createdAt": "2026-12-19T20:07:19.623Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/aspnet-core-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for the account pages every ASP.NET Core app with individual accounts has, a plugin for webship-js (Playwright and Cucumber): log in and out and the refusals of the login form, two-factor sign-in with a code worked out from the a",
@@ -76343,6 +76391,18 @@
       "category": "testing",
       "createdAt": "2026-11-21T16:28:50.045Z",
       "discoveredAt": "2026-11-22T02:55:13.713Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/baserow-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for no-code databases of the open-source Baserow kind, a pack for webship-js (Playwright and Cucumber): signing in and its refusals, the sign-up form's refusals, the workspaces and their members, a table's grid (rows, fields, sea",
+      "license": "MIT",
+      "repository": "https://github.com/webship/baserow-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fbaserow-steps",
+      "category": "testing",
+      "createdAt": "2026-12-19T14:27:35.683Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
       "score": 100
     },
     {
@@ -76427,6 +76487,18 @@
       "category": "testing",
       "createdAt": "2026-11-19T12:57:41.540Z",
       "discoveredAt": "2026-11-20T03:54:40.809Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/contact-form-7-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for forms on WordPress with Contact Form 7, a plugin for webship-js (Playwright and Cucumber): the front-end form (its fields, the submission and the plugin's answer, the validation messages of each field, the acceptance box and",
+      "license": "MIT",
+      "repository": "https://github.com/webship/contact-form-7-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fcontact-form-7-steps",
+      "category": "testing",
+      "createdAt": "2026-12-19T17:18:42.750Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
       "score": 100
     },
     {
@@ -76523,6 +76595,18 @@
       "category": "testing",
       "createdAt": "2026-12-10T10:56:24.190Z",
       "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/elementor-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for sites built with the Elementor page builder on WordPress (the free plugin), a plugin for webship-js (Playwright and Cucumber): opening a page in the builder, the widgets panel (search, add by dragging into the page, select, t",
+      "license": "MIT",
+      "repository": "https://github.com/webship/elementor-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Felementor-steps",
+      "category": "testing",
+      "createdAt": "2026-12-19T17:37:36.355Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
       "score": 100
     },
     {
@@ -76706,6 +76790,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/memos-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for self-hosted notes apps of the Memos kind, a pack for webship-js (Playwright and Cucumber): signing in and its refusals, the first administrator, sign-up refusals and whether sign-up is open, writing a note with tags and markd",
+      "license": "MIT",
+      "repository": "https://github.com/webship/memos-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fmemos-steps",
+      "category": "testing",
+      "createdAt": "2026-12-20T00:52:34.681Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/metabase-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for Metabase, a plugin for webship-js (Playwright and Cucumber): steps for business intelligence — signing in as the admin or a user the scenario made, a wrong password refused, the session cookies kept safe for the scheme, peopl",
@@ -76739,6 +76835,18 @@
       "category": "testing",
       "createdAt": "2026-11-21T10:40:44.586Z",
       "discoveredAt": "2026-11-22T02:55:13.713Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/ojs-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for the open-source journal publishing system, a pack for webship-js (Playwright and Cucumber): the login form and its refusals, role-based access, the public journal (current issue, archives, an article, search), registration re",
+      "license": "MIT",
+      "repository": "https://github.com/webship/ojs-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fojs-steps",
+      "category": "testing",
+      "createdAt": "2026-12-19T17:01:47.437Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
       "score": 100
     },
     {
@@ -76838,6 +76946,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/phpmyadmin-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for the web database manager, a pack for webship-js (Playwright and Cucumber): the cookie login form and its refusals, databases, tables and tabs as the privileges of an account allow, browsing rows (columns, cells, sorting, page",
+      "license": "MIT",
+      "repository": "https://github.com/webship/phpmyadmin-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fphpmyadmin-steps",
+      "category": "testing",
+      "createdAt": "2026-12-19T18:44:26.563Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/plane-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for Plane, the open-source project and work management software (Community Edition), a pack for webship-js (Playwright and Cucumber): logging in and out and its refusals, a project and who may open it, the work item list, one wor",
@@ -76862,6 +76982,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/prometheus-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for open-source metrics servers of the Prometheus kind (the web UI and the HTTP API), a pack for webship-js (Playwright and Cucumber): the query page with an expression (the table and the graph, the time range, stacked or not, th",
+      "license": "MIT",
+      "repository": "https://github.com/webship/prometheus-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fprometheus-steps",
+      "category": "testing",
+      "createdAt": "2026-12-19T23:35:29.531Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/rails-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for Ruby on Rails apps, a plugin for webship-js (Playwright and Cucumber): steps for the conventions of a Rails app — users made and removed through the app's own console, signing in and out with its authentication generator, a s",
@@ -76871,6 +77003,18 @@
       "category": "testing",
       "createdAt": "2026-12-04T23:09:51.506Z",
       "discoveredAt": "2026-12-05T04:09:58.048Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/react-admin-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for admin apps built with the single-page admin framework React Admin, a pack for webship-js (Playwright and Cucumber): the login page and the account menu, the menu, lists (search, filters, sort, pagination, row selection and bu",
+      "license": "MIT",
+      "repository": "https://github.com/webship/react-admin-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Freact-admin-steps",
+      "category": "testing",
+      "createdAt": "2026-12-19T12:46:05.527Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
       "score": 100
     },
     {
@@ -76907,6 +77051,18 @@
       "category": "testing",
       "createdAt": "2026-11-25T09:27:27.260Z",
       "discoveredAt": "2026-11-26T04:49:09.670Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/shadcn-ui-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for apps built with shadcn/ui on its Radix base: modals and sheets, action menus, pickers, comboboxes and the command palette, tabs, accordion items, popovers, tooltips, toasts, checkboxes, switches, radio options and form errors",
+      "license": "MIT",
+      "repository": "https://github.com/webship/shadcn-ui-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fshadcn-ui-steps",
+      "category": "testing",
+      "createdAt": "2026-12-19T19:01:13.928Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
       "score": 100
     },
     {
@@ -76958,6 +77114,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/storybook-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for component workshops built with Storybook, a pack for webship-js (Playwright and Cucumber): the sidebar and its story tree, the search, opening a story or a docs page, the canvas frame and what a story renders in it, the contr",
+      "license": "MIT",
+      "repository": "https://github.com/webship/storybook-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fstorybook-steps",
+      "category": "testing",
+      "createdAt": "2026-12-19T19:02:30.666Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/strapi-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for the Strapi admin panel, a plugin for webship-js (Playwright and Cucumber): the admin login and logout; the Content Manager list with its search, filters, sorting, columns, pages and bulk publish, unpublish and delete; the edi",
@@ -76967,6 +77135,18 @@
       "category": "testing",
       "createdAt": "2026-11-20T02:47:53.135Z",
       "discoveredAt": "2026-11-20T03:54:40.809Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/streamlit-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for data apps built with Streamlit, a pack for webship-js (Playwright and Cucumber): waiting for the app to finish its run, widgets found by their labels (text boxes, numbers, sliders, drop-downs, multi-selects, boxes, toggles, c",
+      "license": "MIT",
+      "repository": "https://github.com/webship/streamlit-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fstreamlit-steps",
+      "category": "testing",
+      "createdAt": "2026-12-19T23:12:30.587Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
       "score": 100
     },
     {
@@ -76991,6 +77171,18 @@
       "category": "testing",
       "createdAt": "2026-11-26T06:53:45.393Z",
       "discoveredAt": "2026-11-27T04:52:48.705Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/swagger-ui-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for the API docs page most OpenAPI services serve (Swagger UI), a plugin for webship-js (Playwright and Cucumber): the definition menu and the address box, the operations by tag and the filter, expanding an operation, Try it out",
+      "license": "MIT",
+      "repository": "https://github.com/webship/swagger-ui-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fswagger-ui-steps",
+      "category": "testing",
+      "createdAt": "2026-12-19T22:16:24.543Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
       "score": 100
     },
     {
@@ -77066,6 +77258,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/webform-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for the forms of Drupal sites built with the Webform module, a plugin for webship-js (Playwright and Cucumber): the form builder (a new form, elements with their options, required, a condition, the confirmation, email handlers),",
+      "license": "MIT",
+      "repository": "https://github.com/webship/webform-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fwebform-steps",
+      "category": "testing",
+      "createdAt": "2026-12-19T22:27:50.171Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/woocommerce-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for shops on WordPress with WooCommerce, a plugin for webship-js (Playwright and Cucumber): the product list (sorting, pages, categories, search), the product page (options, quantity, add to cart), the mini cart, the cart (quanti",
@@ -77075,6 +77279,18 @@
       "category": "testing",
       "createdAt": "2026-11-19T16:29:09.402Z",
       "discoveredAt": "2026-11-20T03:54:40.809Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/yii-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for apps built on the Yii framework, a pack for webship-js (Playwright and Cucumber): the login form and its refusals, remember me, role-based access, the welcome, error and debug pages and the debug toolbar, forms checked in the",
+      "license": "MIT",
+      "repository": "https://github.com/webship/yii-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fyii-steps",
+      "category": "testing",
+      "createdAt": "2026-12-19T14:41:28.851Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
       "score": 100
     },
     {
@@ -97718,6 +97934,18 @@
       "score": 90
     },
     {
+      "name": "dsh-chat-findbar",
+      "version": "1.0.0",
+      "description": "Sublime-style find bar for the current DeepSeek Harness chat: cycle matches with Enter, see the full sentence, and keep the chat and result list in sync. English by default, Russian for Russian Harness locales.",
+      "license": "MIT",
+      "repository": "https://github.com/Maximalist1x/dsh-chat-findbar",
+      "npmUrl": "https://www.npmjs.com/package/dsh-chat-findbar",
+      "category": "utilities",
+      "createdAt": "2026-12-19T18:16:54.426Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 96
+    },
+    {
       "name": "dsh-chat-image-lightbox",
       "version": "1.7.5",
       "description": "对话里的图值得被认真看：点一下全屏灯箱（缩放/拖拽平移/下载另存/左右翻页），一键把会话内的图收成可调列数的缩略图网格，或整块隐藏（不留空白）；本地图 TIFF/HEIC 自动无损转码，网图被防盗链拦截时自动转存本地显示。| Chat images get a proper look: full-screen lightbox (zoom / drag pan / download / prev-next), a conversation-wide thumbnail grid with adjustab",
@@ -97824,6 +98052,18 @@
       "createdAt": "2026-11-01T09:21:12.365Z",
       "discoveredAt": "2026-11-02T02:14:35.517Z",
       "score": 90
+    },
+    {
+      "name": "dsh-claude-native",
+      "version": "1.1.0",
+      "description": "Claude Native provider for DeepSeek Harness, following opencode's official Claude Agent SDK approach. Typically >90% prompt-cache hit in steady state, and follows Anthropic's current authentication and branding policies.",
+      "license": "MIT",
+      "repository": "https://github.com/Archmonger/dsh-claude-native",
+      "npmUrl": "https://www.npmjs.com/package/dsh-claude-native",
+      "category": "devops",
+      "createdAt": "2026-12-19T23:59:06.508Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 100
     },
     {
       "name": "dsh-claude-preset-turbo",
@@ -107954,6 +108194,18 @@
       "score": 84
     },
     {
+      "name": "grove-vcs",
+      "version": "1.0.0",
+      "description": "Grove is a distributed version control system written in pure JavaScript. It stores data in the Git object format and talks to GitHub and any Git server over HTTPS and SSH.",
+      "license": "MIT",
+      "repository": "https://github.com/therajarshichakraborty/my-own-git",
+      "npmUrl": "https://www.npmjs.com/package/grove-vcs",
+      "category": "backend",
+      "createdAt": "2026-12-19T12:23:50.100Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 97
+    },
+    {
       "name": "grove-worktree",
       "version": "0.5.0",
       "description": "A grove of git worktrees: every branch gets its own running stack, on its own ports.",
@@ -108300,6 +108552,18 @@
       "createdAt": "2026-07-29T14:37:35.586Z",
       "discoveredAt": "2026-07-29T15:45:20.548Z",
       "score": 81
+    },
+    {
+      "name": "handoff-courier",
+      "version": "1.0.0",
+      "description": "Install the Handoff Courier skills for Claude. Turns a finished design into a pack that engineers and their coding agents build from: acceptance criteria tied to Figma nodes, a Figma check, Jetpack Compose that compiles and draws, a leak scan and a zip.",
+      "license": "MIT",
+      "repository": "https://github.com/jainulabudeenm/handoff-courier",
+      "npmUrl": "https://www.npmjs.com/package/handoff-courier",
+      "category": "build-tools",
+      "createdAt": "2026-12-19T12:14:07.650Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 97
     },
     {
       "name": "handoff-protocol",
@@ -131486,6 +131750,18 @@
       "score": 64
     },
     {
+      "name": "proof-cv",
+      "version": "2.1.0",
+      "description": "Evidence-first CV, resume and application quality skill system. Portable agent skill that turns real experience into specific, traceable writing with factual verification, document readability checks and no AI-detector theatre.",
+      "license": "MIT",
+      "repository": "https://github.com/Harrypatria/proof-cv",
+      "npmUrl": "https://www.npmjs.com/package/proof-cv",
+      "category": "devops",
+      "createdAt": "2026-12-20T00:51:23.055Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 100
+    },
+    {
       "name": "proof-of-usage",
       "version": "1.0.0",
       "description": "Proof of Usage (PoU/1.0): record that a system used a work, and prove which version — a provenance format that sits beside any licence",
@@ -138878,6 +139154,18 @@
       "score": 66
     },
     {
+      "name": "signalk-auto-diskclone-pro",
+      "version": "1.0.0",
+      "description": "Your boat computer, cloned and ready to swap in. Automatic bootable backups to USB disks that take turns, checked after every copy, with disk health, Telegram reports and an alarm if a backup disk goes missing.",
+      "license": "AGPL-3.0-or-later",
+      "repository": "https://github.com/Aitonos/signalk-auto-diskclone-pro",
+      "npmUrl": "https://www.npmjs.com/package/signalk-auto-diskclone-pro",
+      "category": "backend",
+      "createdAt": "2026-12-19T20:14:09.630Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 99
+    },
+    {
       "name": "signalk-bignumbers",
       "version": "0.0.7",
       "description": "Big, high-contrast number displays for SignalK — mast and repeater screens for racing, one to three values per screen, managed centrally so each screen needs no local config.",
@@ -142020,6 +142308,18 @@
       "createdAt": "2026-08-02T04:42:36.523Z",
       "discoveredAt": "2026-08-02T05:31:45.592Z",
       "score": 80
+    },
+    {
+      "name": "sudd-skill",
+      "version": "1.16.0",
+      "description": "sudd (sudd-skill) — Auto-translate and compress Thai & non-English prompts into crisp technical English via lite sub-process models for Claude Code, Antigravity (agy CLI), Gemini CLI, OpenCode, Codex CLI, JCode, Qwen CLI, DeepSeek Harness App (Mac + Windo",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/sufarwee/sudd-skill",
+      "npmUrl": "https://www.npmjs.com/package/sudd-skill",
+      "category": "cli",
+      "createdAt": "2026-12-19T11:46:24.262Z",
+      "discoveredAt": "2026-12-20T01:44:36.684Z",
+      "score": 100
     },
     {
       "name": "sugarsense-glucose-units",
