@@ -6,14 +6,14 @@ Packages are selected from the public npm registry using deterministic metadata 
 
 ## Categories
 
-- [Testing (959)](packages/testing.md)
-- [Frontend (2727)](packages/frontend.md)
-- [Backend (3043)](packages/backend.md)
-- [Data and Databases (1074)](packages/data.md)
-- [Build Tools (1047)](packages/build-tools.md)
-- [Command Line (1134)](packages/cli.md)
+- [Testing (964)](packages/testing.md)
+- [Frontend (2734)](packages/frontend.md)
+- [Backend (3049)](packages/backend.md)
+- [Data and Databases (1076)](packages/data.md)
+- [Build Tools (1049)](packages/build-tools.md)
+- [Command Line (1136)](packages/cli.md)
 - [DevOps (608)](packages/devops.md)
-- [Utilities (2024)](packages/utilities.md)
+- [Utilities (2025)](packages/utilities.md)
 
 ## Automation
 

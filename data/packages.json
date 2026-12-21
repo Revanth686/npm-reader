@@ -3662,6 +3662,18 @@
       "score": 70
     },
     {
+      "name": "@alipajand/agent-context-doctor",
+      "version": "1.4.0",
+      "description": "A deterministic CLI that audits repository agent context files for quality, safety, contradictions, stale commands, and generic placeholder content.",
+      "license": "MIT",
+      "repository": "https://github.com/alipajand/agent-context-doctor",
+      "npmUrl": "https://www.npmjs.com/package/%40alipajand%2Fagent-context-doctor",
+      "category": "cli",
+      "createdAt": "2026-12-20T22:52:30.528Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 94
+    },
+    {
       "name": "@aliqubit/core",
       "version": "0.1.0",
       "description": "Deterministic fault-injection harness that classifies the honest retry-safety of an external side effect.",
@@ -9900,6 +9912,30 @@
       "createdAt": "2026-08-04T18:36:51.337Z",
       "discoveredAt": "2026-08-04T20:02:30.667Z",
       "score": 71
+    },
+    {
+      "name": "@berrybell-kit/accounting",
+      "version": "0.1.0",
+      "description": "Accounting connect as an installable module: the owner connects Xero or QuickBooks Online with OAuth, maps sales, fees, tax rates and the clearing account, and paid orders, invoices, payments, refunds, subscription payments and Stripe fees are sent on the",
+      "license": "MIT",
+      "repository": "https://github.com/BerryBellAI/berrybell-kit",
+      "npmUrl": "https://www.npmjs.com/package/%40berrybell-kit%2Faccounting",
+      "category": "data",
+      "createdAt": "2026-12-20T23:45:01.803Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 90
+    },
+    {
+      "name": "@berrybell-kit/calendar-sync",
+      "version": "0.1.0",
+      "description": "Two-way sync between bookings and staff calendars as an installable module: each staff member connects Google Calendar or Microsoft 365 with OAuth and the narrowest permissions, busy time in their calendar is never offered or booked (enforced by Postgres",
+      "license": "MIT",
+      "repository": "https://github.com/BerryBellAI/berrybell-kit",
+      "npmUrl": "https://www.npmjs.com/package/%40berrybell-kit%2Fcalendar-sync",
+      "category": "data",
+      "createdAt": "2026-12-20T23:45:23.963Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 90
     },
     {
       "name": "@berrydev-ai/deepseek-mcp",
@@ -31488,6 +31524,18 @@
       "createdAt": "2026-08-04T15:23:14.933Z",
       "discoveredAt": "2026-08-04T16:52:41.345Z",
       "score": 78
+    },
+    {
+      "name": "@gullycore/cli",
+      "version": "0.8.2",
+      "description": "The gullycore command: swap, pools, liquidity, launches, locks, fees and chains on Gully Core from a terminal, simulated and guarded, plus hosted sites, airdrops, splits and hook scaffolding. MIT; signs only with an encrypted keystore or a hardware wallet",
+      "license": "MIT",
+      "repository": "https://github.com/gully-core/gully-core-sdk",
+      "npmUrl": "https://www.npmjs.com/package/%40gullycore%2Fcli",
+      "category": "cli",
+      "createdAt": "2026-12-20T13:08:23.938Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 90
     },
     {
       "name": "@gunsnprices/node-red-gunsnprices",
@@ -56210,6 +56258,18 @@
       "score": 66
     },
     {
+      "name": "@pi-web-harness/adapter-webextension",
+      "version": "1.0.0",
+      "description": "Browser extension adapter for Pi Web Harness: a background host for Chrome's service worker and Firefox's event page, and reconnecting clients for extension pages and content scripts.",
+      "license": "MIT",
+      "repository": "https://github.com/bingoYB/pi-web-harness",
+      "npmUrl": "https://www.npmjs.com/package/%40pi-web-harness%2Fadapter-webextension",
+      "category": "frontend",
+      "createdAt": "2026-12-20T13:04:33.701Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 90
+    },
+    {
       "name": "@picassio/pi-agent-browser-native",
       "version": "0.2.73",
       "description": "pi extension that exposes agent-browser as a native tool for browser automation",
@@ -56630,6 +56690,18 @@
       "score": 96
     },
     {
+      "name": "@plusguard/comparer",
+      "version": "1.0.0",
+      "description": "Compare anything side by side: pick items from their cards, keep them in a tray, see only what differs, and share the comparison as a link. For watches, sofas, rooms, plans. No dependencies, for any HTML or React.",
+      "license": "MIT",
+      "repository": "https://github.com/omisilli/comparer",
+      "npmUrl": "https://www.npmjs.com/package/%40plusguard%2Fcomparer",
+      "category": "frontend",
+      "createdAt": "2026-12-20T10:32:46.596Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 100
+    },
+    {
       "name": "@plusguard/fancybox",
       "version": "1.0.0",
       "description": "Fancybox-style lightbox: images, videos, YouTube/Vimeo and page content open from HTML attributes. Galleries with thumbnails, a slideshow, swipe and pinch-zoom, each picture opening from where it was clicked. Works with Lenis, the keyboard and screen read",
@@ -56738,6 +56810,18 @@
       "score": 96
     },
     {
+      "name": "@plusguard/social-proof",
+      "version": "1.0.0",
+      "description": "Social proof for online stores: small cards in a corner — someone just bought, added to cart, left a review, people on the site right now — and counts on the page: people viewing now, sold in the last 24 hours. Your site's own data, nothing made up: fresh",
+      "license": "MIT",
+      "repository": "https://github.com/omisilli/social-proof",
+      "npmUrl": "https://www.npmjs.com/package/%40plusguard%2Fsocial-proof",
+      "category": "frontend",
+      "createdAt": "2026-12-20T22:22:51.801Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 100
+    },
+    {
       "name": "@plusguard/spotlight",
       "version": "1.2.1",
       "description": "A large logo lit by the pointer: a dim, grainy wordmark that brightens in a soft circle around the cursor — or stays dark until the pointer finds it. From HTML attributes, for any SVG; light and dark, with or without Lenis. Zero dependencies. CSS included",
@@ -56747,6 +56831,18 @@
       "category": "frontend",
       "createdAt": "2026-11-22T14:08:32.022Z",
       "discoveredAt": "2026-11-23T03:37:12.706Z",
+      "score": 100
+    },
+    {
+      "name": "@plusguard/video",
+      "version": "1.0.0",
+      "description": "A silent film behind a banner, and films with sound that wait for a press: the picture at once, its own file for phone and wide screens, a play/pause button, low power mode handled. No dependencies, for any HTML or React.",
+      "license": "MIT",
+      "repository": "https://github.com/omisilli/video",
+      "npmUrl": "https://www.npmjs.com/package/%40plusguard%2Fvideo",
+      "category": "frontend",
+      "createdAt": "2026-12-20T12:39:51.090Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
       "score": 100
     },
     {
@@ -76394,6 +76490,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/authelia-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for apps behind the open-source sign-in portal, a pack for webship-js (Playwright and Cucumber): the portal's sign-in page and its refusals, \"Remember me\", one-factor and two-factor sign-in with one-time codes worked out from the",
+      "license": "MIT",
+      "repository": "https://github.com/webship/authelia-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fauthelia-steps",
+      "category": "testing",
+      "createdAt": "2026-12-21T01:48:08.566Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/baserow-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for no-code databases of the open-source Baserow kind, a pack for webship-js (Playwright and Cucumber): signing in and its refusals, the sign-up form's refusals, the workspaces and their members, a table's grid (rows, fields, sea",
@@ -76622,6 +76730,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/excalidraw-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for the open-source whiteboard (Excalidraw), a plugin for webship-js (Playwright and Cucumber): drawing rectangles, diamonds, ellipses, arrows, lines and free-hand strokes, adding texts and labels, connecting shapes with arrows,",
+      "license": "MIT",
+      "repository": "https://github.com/webship/excalidraw-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fexcalidraw-steps",
+      "category": "testing",
+      "createdAt": "2026-12-21T01:41:53.028Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/filament-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions for admin panels built on a Laravel app, a plugin for webship-js (Playwright and Cucumber): the panel's navigation, its pages and breadcrumbs, the dashboard widgets (stats, charts, tables), the tables of its resources (search, so",
@@ -76631,6 +76751,18 @@
       "category": "testing",
       "createdAt": "2026-11-20T23:30:47.173Z",
       "discoveredAt": "2026-11-21T03:51:13.685Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/firefly-iii-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for the open-source personal finance manager, a pack for webship-js (Playwright and Cucumber): the first account of a new site (sign-up and the welcome form), the sign-in form and its refusals, the owner's system settings, asset,",
+      "license": "MIT",
+      "repository": "https://github.com/webship/firefly-iii-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Ffirefly-iii-steps",
+      "category": "testing",
+      "createdAt": "2026-12-20T14:39:27.856Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
       "score": 100
     },
     {
@@ -76718,6 +76850,18 @@
       "score": 100
     },
     {
+      "name": "@webship-js/krayin-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for the open-source CRM, a pack for webship-js (Playwright and Cucumber): the admin login and its refusals, leads (create, the pipeline board and its stages, won and lost), persons and organizations, products, quotes, activities",
+      "license": "MIT",
+      "repository": "https://github.com/webship/krayin-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Fkrayin-steps",
+      "category": "testing",
+      "createdAt": "2026-12-20T16:41:16.617Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 100
+    },
+    {
       "name": "@webship-js/laravel-rust-steps",
       "version": "2.0.0",
       "description": "Cucumber step definitions and features for apps made with the official installer of the framework's Rust edition, a plugin for webship-js (Playwright and Cucumber): the installer app's own pages (welcome, health route, error pages, the debug page check) a",
@@ -76739,6 +76883,18 @@
       "category": "testing",
       "createdAt": "2026-11-19T10:15:08.006Z",
       "discoveredAt": "2026-11-20T03:54:40.809Z",
+      "score": 100
+    },
+    {
+      "name": "@webship-js/listmonk-steps",
+      "version": "2.0.0",
+      "description": "Cucumber step definitions for open-source newsletter and mailing list managers of the listmonk kind (Go and PostgreSQL), a pack for webship-js (Playwright and Cucumber): the first-run form, the login and what each role may see, mailing lists (public or pr",
+      "license": "MIT",
+      "repository": "https://github.com/webship/listmonk-steps",
+      "npmUrl": "https://www.npmjs.com/package/%40webship-js%2Flistmonk-steps",
+      "category": "testing",
+      "createdAt": "2026-12-20T13:38:35.826Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
       "score": 100
     },
     {
@@ -87768,6 +87924,18 @@
       "createdAt": "2026-08-13T12:48:29.410Z",
       "discoveredAt": "2026-08-13T12:51:39.870Z",
       "score": 64
+    },
+    {
+      "name": "bindguard",
+      "version": "1.0.0",
+      "description": "Static inbound-bind checker for local and demo servers. Reports listen() calls, Vite/webpack dev-server configs, and package scripts that would bind all interfaces instead of 127.0.0.1.",
+      "license": "MIT",
+      "repository": "https://github.com/apexhive-hq/bindguard",
+      "npmUrl": "https://www.npmjs.com/package/bindguard",
+      "category": "backend",
+      "createdAt": "2026-12-20T22:51:21.066Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 92
     },
     {
       "name": "binforge",
@@ -100934,6 +101102,18 @@
       "score": 76
     },
     {
+      "name": "dsh-session-split",
+      "version": "0.3.87",
+      "description": "DSH Split View (DSH分屏插件): view multiple DeepSeek Harness sessions side by side in a resizable grid with one shared prompt box, clear active-pane focus and per-title status colors, so you can manage attention and monitor tasks at a glance.",
+      "license": "MIT",
+      "repository": "https://github.com/lfslang/dsh-session-split",
+      "npmUrl": "https://www.npmjs.com/package/dsh-session-split",
+      "category": "utilities",
+      "createdAt": "2026-12-20T14:34:08.626Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 90
+    },
+    {
       "name": "dsh-session-sync",
       "version": "0.1.1",
       "description": "Cross-device sync for DeepSeek Harness sessions: a dedicated git mirror of the session store, append-only three-way merge with keep-both + fork conflict resolution, /sync command, sync_pull/sync_push/sync_status tools, and configurable auto push/pull",
@@ -103116,6 +103296,18 @@
       "createdAt": "2026-11-10T03:26:17.530Z",
       "discoveredAt": "2026-11-10T04:32:17.553Z",
       "score": 100
+    },
+    {
+      "name": "erp-sidecar",
+      "version": "0.2.0",
+      "description": "Unofficial open-source smart proxy gateway, OAuth2+PKCE lock, rate limiter, webhook fan-out, SQL/BI sync, Web UI, MCP server, Mercado Pago, Mercado Livre, Evolution API (WhatsApp) & Receita Federal RTC bridge for Bling v3 and Olist/Tiny ERP.",
+      "license": "MIT",
+      "repository": "https://github.com/asleugim/erp-sidecar",
+      "npmUrl": "https://www.npmjs.com/package/erp-sidecar",
+      "category": "backend",
+      "createdAt": "2026-12-20T20:56:38.044Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 90
     },
     {
       "name": "error-san",
@@ -108516,6 +108708,18 @@
       "createdAt": "2026-08-19T14:24:03.707Z",
       "discoveredAt": "2026-08-29T06:53:02.577Z",
       "score": 84
+    },
+    {
+      "name": "halftone-editor",
+      "version": "0.2.0",
+      "description": "Layered image editing for the browser: open, adjust, filter, add text and shapes, mask, transform, undo and export PNG/JPEG/WebP/PSD and more. On-device background removal. The engine behind the Halftone photo editor.",
+      "license": "MIT",
+      "repository": "https://github.com/s1mplyy/halftone",
+      "npmUrl": "https://www.npmjs.com/package/halftone-editor",
+      "category": "frontend",
+      "createdAt": "2026-12-20T13:54:43.935Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 90
     },
     {
       "name": "halon-sdk",
@@ -114362,6 +114566,18 @@
       "score": 75
     },
     {
+      "name": "levelpdf-mcp",
+      "version": "2.9.1",
+      "description": "Zero-dependency European EN 16931 E-Invoicing, Peppol to PDF, PDF to UBL, 381 Credit Note, EU VAT / GoBD Audit, 2011/7/EU Late-Payment Dunning, DATEV/FEC Accounting & SEPA Treasury MCP Server (13 tools: offline 9-country EU VAT & Peppol EAS checksums, SEP",
+      "license": "MIT",
+      "repository": "https://github.com/francis-lhj1994/levelpdf-mcp",
+      "npmUrl": "https://www.npmjs.com/package/levelpdf-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-20T11:09:52.861Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 100
+    },
+    {
       "name": "liarjs",
       "version": "0.1.0",
       "description": "Score a browser against itself — does its JavaScript fingerprint match what the network layer actually saw? CLI + library for Playwright, Puppeteer and any browser with a debug port.",
@@ -118752,6 +118968,18 @@
       "createdAt": "2026-12-05T08:36:05.487Z",
       "discoveredAt": "2026-12-06T03:45:12.965Z",
       "score": 100
+    },
+    {
+      "name": "metatraderapi",
+      "version": "1.0.0",
+      "description": "Official Node.js and TypeScript SDK for MetaTrader API (metatraderapi.net): REST, WebSocket stream and provisioning for MT4 and MT5 accounts.",
+      "license": "MIT",
+      "repository": "https://github.com/metatraderapi-dev/metatraderapi-node",
+      "npmUrl": "https://www.npmjs.com/package/metatraderapi",
+      "category": "backend",
+      "createdAt": "2026-12-20T14:43:54.628Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 94
     },
     {
       "name": "metis-admin-dashboard",
@@ -130682,6 +130910,18 @@
       "score": 77
     },
     {
+      "name": "poker-cortex-mcp",
+      "version": "1.0.0",
+      "description": "MCP server for PokerCortex: let Claude Code, Codex, Claude Desktop or Cursor read the presolved poker solver library, walk preflop and postflop trees, deal and solve boards with custom sizing and ranges, lock nodes and re-solve, read flop reports, keep sa",
+      "license": "MIT",
+      "repository": "https://github.com/PokerCortex-Solutions/poker-cortex-mcp",
+      "npmUrl": "https://www.npmjs.com/package/poker-cortex-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-20T15:21:58.518Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 100
+    },
+    {
       "name": "poketokenbar-sync",
       "version": "1.0.0",
       "description": "Pi coding agent extension that syncs your pi token usage into PokeTokenBar's OpenCode data path (legacy storage/message JSON).",
@@ -131496,6 +131736,18 @@
       "createdAt": "2026-08-03T17:52:27.695Z",
       "discoveredAt": "2026-08-05T16:21:22.907Z",
       "score": 80
+    },
+    {
+      "name": "problemist",
+      "version": "0.1.0",
+      "description": "Chess problem toolkit: orthodox and fairy FEN, Popeye problem documents and translation, perft-verified legal move generation, SVG diagrams and LaTeX export. No dependencies; runs in Node.js and browsers.",
+      "license": "AGPL-3.0",
+      "repository": "https://github.com/chessviewer-org/problemist",
+      "npmUrl": "https://www.npmjs.com/package/problemist",
+      "category": "frontend",
+      "createdAt": "2026-12-20T13:49:33.103Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 90
     },
     {
       "name": "process-ai",
@@ -134544,6 +134796,18 @@
       "createdAt": "2026-09-29T09:32:32.256Z",
       "discoveredAt": "2026-09-30T01:55:04.164Z",
       "score": 100
+    },
+    {
+      "name": "react-native-xiaomi-watch",
+      "version": "1.0.0",
+      "description": "Open-source React Native SDK for connecting to Xiaomi & Redmi Watches (HyperOS / Vela OS / MiWear) via standalone SPP RFCOMM & BLE 0xFE95 without Mi Fitness.",
+      "license": "MIT",
+      "repository": "https://github.com/binhitdn/react-native-xiaomi-watch",
+      "npmUrl": "https://www.npmjs.com/package/react-native-xiaomi-watch",
+      "category": "frontend",
+      "createdAt": "2026-12-20T05:41:32.395Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 95
     },
     {
       "name": "react-number-word-converter",
@@ -138134,6 +138398,18 @@
       "score": 61
     },
     {
+      "name": "semantic-markdown",
+      "version": "8.0.0",
+      "description": "Semantic Markdown (.smd): Markdown for developers, PMs and AI agents. Render, validate, convert and create token-efficient agent views — library + `smd` CLI, zero dependencies.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/bislink360/semantic-markdown",
+      "npmUrl": "https://www.npmjs.com/package/semantic-markdown",
+      "category": "backend",
+      "createdAt": "2026-12-20T23:55:38.189Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 97
+    },
+    {
       "name": "semantic-selector",
       "version": "0.1.0",
       "description": "Generate a semantic, identity-only CSS selector for a DOM element — ranks each ancestor by meaningful identity (id/url/name/class/ARIA), never by position; resolves ambiguity out-of-band rather than via positional ordinals",
@@ -140652,6 +140928,18 @@
       "createdAt": "2026-08-15T03:16:47.353Z",
       "discoveredAt": "2026-08-15T04:21:38.044Z",
       "score": 66
+    },
+    {
+      "name": "space-fluid-sandbox",
+      "version": "1.0.0",
+      "description": "A lightweight, zero-dependency TypeScript library for interactive fluid-like particle simulations with planetary gravity and atmospheric physics on HTML5 Canvas 2D.",
+      "license": "MIT",
+      "repository": "https://github.com/MosheHatab/space-fluid-sandbox",
+      "npmUrl": "https://www.npmjs.com/package/space-fluid-sandbox",
+      "category": "build-tools",
+      "createdAt": "2026-12-20T22:20:38.194Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 96
     },
     {
       "name": "space-invaders-tui",
@@ -144288,6 +144576,18 @@
       "createdAt": "2026-09-06T13:17:57.016Z",
       "discoveredAt": "2026-09-06T15:21:41.212Z",
       "score": 87
+    },
+    {
+      "name": "three-rattle",
+      "version": "1.0.0",
+      "description": "three.rt — Three.js-style 3D engine with a Rattle core, import-free WASM SIMD128, WebGPU and WebGL2 renderers, and TypeScript declarations",
+      "license": "MIT",
+      "repository": "https://github.com/0xHayd3n/threert",
+      "npmUrl": "https://www.npmjs.com/package/three-rattle",
+      "category": "build-tools",
+      "createdAt": "2026-12-20T18:46:19.933Z",
+      "discoveredAt": "2026-12-21T01:56:09.458Z",
+      "score": 93
     },
     {
       "name": "three-rtt",
