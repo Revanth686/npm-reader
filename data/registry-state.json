@@ -1,27 +1,35 @@
 {
   "schemaVersion": 1,
-  "lastSequence": 154815391,
-  "lastRunAt": "2026-12-23T03:12:01.500Z",
+  "lastSequence": 155133084,
+  "lastRunAt": "2026-12-24T03:04:33.883Z",
   "initializedAt": "2026-07-25T12:19:44.344Z",
   "pendingPackages": [
     {
-      "name": "@ohos-ports/backstage-plugin-codescene",
+      "name": "@ohos-npm-ports/vitiate-engine",
       "attempts": 1
     },
     {
-      "name": "@izumisy-tailor/copilot-review-agent",
+      "name": "@jckj/convert",
       "attempts": 1
     },
     {
-      "name": "@ohos-npm-ports/get-windows",
+      "name": "@hiapi/hiapi-cloud-widget-kit",
       "attempts": 1
     },
     {
-      "name": "@subaud-tools/pi-hooks",
+      "name": "@ohos-ports/micham-sftp-mock-server",
       "attempts": 1
     },
     {
-      "name": "@sdxc/profanity",
+      "name": "@react-runtime/core",
+      "attempts": 1
+    },
+    {
+      "name": "@react-runtime/lint",
+      "attempts": 1
+    },
+    {
+      "name": "@beyond.dev/sdk",
       "attempts": 1
     }
   ]

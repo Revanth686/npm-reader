@@ -2822,6 +2822,18 @@
       "score": 59
     },
     {
+      "name": "@ai-workspace-lab/dsh-chat-import",
+      "version": "0.27.0",
+      "description": "Import conversation history from 25+ AI coding agents into DeepSeek Harness as resumable sessions — tool calls, reasoning and results kept intact, with reverse export. | 把 25+ AI 编程 Agent 的聊天记录导入 DeepSeek Harness 继续对话，保留工具调用、推理与结果，支持反向导出。",
+      "license": "MIT",
+      "repository": "https://github.com/shipyard-products/dsh-chat-import",
+      "npmUrl": "https://www.npmjs.com/package/%40ai-workspace-lab%2Fdsh-chat-import",
+      "category": "data",
+      "createdAt": "2026-12-23T03:08:46.592Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 90
+    },
+    {
       "name": "@ai-zen/socket-pty",
       "version": "0.1.0",
       "description": "Lightweight PTY transport exposed over a socket — anyone can connect and read/write a managed terminal process. Cross-platform (Windows ConPTY via node-pty).",
@@ -2844,6 +2856,18 @@
       "createdAt": "2026-08-30T06:00:41.323Z",
       "discoveredAt": "2026-08-30T16:33:33.661Z",
       "score": 92
+    },
+    {
+      "name": "@aiao/rx-plugin-team",
+      "version": "0.0.31",
+      "description": "Team collaboration for AiaoRX on Supabase: membership and invitations (six permissions, rx_caller_grants derived from the member table), a private per-team channel with change and revoke events and presence, commit-graph exchange (upload by expected head,",
+      "license": "MIT",
+      "repository": "https://github.com/aiao-io/aiao",
+      "npmUrl": "https://www.npmjs.com/package/%40aiao%2Frx-plugin-team",
+      "category": "utilities",
+      "createdAt": "2026-12-23T16:58:52.556Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 90
     },
     {
       "name": "@aibuildinfra/humancraft",
@@ -16812,6 +16836,18 @@
       "createdAt": "2026-09-13T13:41:12.533Z",
       "discoveredAt": "2026-09-13T16:05:49.078Z",
       "score": 91
+    },
+    {
+      "name": "@danjelp/ngx-assistant",
+      "version": "0.1.0",
+      "description": "Angular 21 AI assistant UI over the AG-UI protocol: an aside chat, an inline prompt, browser tools, approvals and undo. The host registers what the assistant can see and do; the models stay in the backend. Ships a framework-free engine entry point.",
+      "license": "MIT",
+      "repository": "https://github.com/dpeqini/ngx-assistant",
+      "npmUrl": "https://www.npmjs.com/package/%40danjelp%2Fngx-assistant",
+      "category": "frontend",
+      "createdAt": "2026-12-23T10:22:39.232Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 90
     },
     {
       "name": "@dankest-llc/xchain-sdk",
@@ -55898,6 +55934,18 @@
       "score": 100
     },
     {
+      "name": "@paymos/better-auth",
+      "version": "1.0.0",
+      "description": "Zero-runtime-dependency Better Auth plugin for Paymos custodial crypto payments (USDT, USDC, USD1, DAI, and gold-backed XAUT) with authenticated invoice endpoints, constant-time X-Webhook-Signature verification, RFC 9457 ProblemDetails, and typed client p",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/better-auth-paymos",
+      "npmUrl": "https://www.npmjs.com/package/%40paymos%2Fbetter-auth",
+      "category": "build-tools",
+      "createdAt": "2026-12-23T06:50:43.705Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 93
+    },
+    {
       "name": "@paymos/cypress-plugin",
       "version": "1.0.0",
       "description": "Official Cypress plugin for Paymos — Node E2E tasks, typed custom commands, canonical HMAC-SHA256 request signing, and signed webhook delivery/verification for custodial stablecoin and gold-backed XAUT payment flows.",
@@ -55934,6 +55982,18 @@
       "score": 97
     },
     {
+      "name": "@paymos/hardhat",
+      "version": "1.0.0",
+      "description": "Zero-runtime-dependency Hardhat 3 plugin for Paymos custodial crypto payment verification, offline webhook HMAC-SHA256 validation, server clock-skew checks, Hosted Checkout validation, and canonical EVM network metadata.",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/hardhat-paymos",
+      "npmUrl": "https://www.npmjs.com/package/%40paymos%2Fhardhat",
+      "category": "backend",
+      "createdAt": "2026-12-23T06:50:23.745Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 91
+    },
+    {
       "name": "@paymos/moleculer",
       "version": "1.0.0",
       "description": "Official Moleculer v0.14/v0.15 service mixin and moleculer-web raw-body webhook integration for Paymos custodial crypto payment processing (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 mainnet networks).",
@@ -55955,6 +56015,18 @@
       "category": "backend",
       "createdAt": "2026-12-09T22:02:11.585Z",
       "discoveredAt": "2026-12-10T11:10:43.701Z",
+      "score": 100
+    },
+    {
+      "name": "@paymos/qwik",
+      "version": "1.0.0",
+      "description": "Official Qwik & Qwik City integration for Paymos custodial crypto payment processing — pure Web Crypto HMAC-SHA256 Merchant API v1 client, Qwik City onPost webhook handler with RFC 9457 Problem Details and bounded deduplication, and browser-safe resumable",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/qwik-paymos",
+      "npmUrl": "https://www.npmjs.com/package/%40paymos%2Fqwik",
+      "category": "frontend",
+      "createdAt": "2026-12-19T09:57:51.918Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
       "score": 100
     },
     {
@@ -64718,6 +64790,18 @@
       "score": 88
     },
     {
+      "name": "@shib-00/shibarium-observatory-mcp",
+      "version": "1.0.5",
+      "description": "SHIBARIUM OBSERVATORY MCP server: read-only, zero-API-key, zero-dependency pre-flight bytecode triage and transaction/approval simulator (ERC-20 approve, Permit, Permit2, multicall) for AI agents on Shibarium & Base.",
+      "license": "MIT",
+      "repository": "https://github.com/shib-00/shibarium-observatory",
+      "npmUrl": "https://www.npmjs.com/package/%40shib-00%2Fshibarium-observatory-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-23T22:52:10.627Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 100
+    },
+    {
       "name": "@shibuchapagain13/pub-sub-service",
       "version": "1.0.0",
       "description": "Production-ready RabbitMQ pub/sub service and message queue toolkit for Node.js and TypeScript",
@@ -72828,6 +72912,18 @@
       "createdAt": "2026-11-12T11:06:05.649Z",
       "discoveredAt": "2026-11-13T03:19:07.481Z",
       "score": 90
+    },
+    {
+      "name": "@trohde/capviz",
+      "version": "1.1.1",
+      "description": "Draw one business capability model in 42 views, and each view answers one question. Reads Excel and ArchiMate, writes PowerPoint, and works with 3,000 capabilities. A TypeScript library without dependencies, for the browser and for Node.",
+      "license": "MIT",
+      "repository": "https://github.com/ThomasRohde/CapViz",
+      "npmUrl": "https://www.npmjs.com/package/%40trohde%2Fcapviz",
+      "category": "frontend",
+      "createdAt": "2026-12-24T01:33:18.823Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 100
     },
     {
       "name": "@truenix/agent-browser",
@@ -85272,6 +85368,18 @@
       "createdAt": "2026-12-15T21:44:04.691Z",
       "discoveredAt": "2026-12-16T10:08:01.759Z",
       "score": 100
+    },
+    {
+      "name": "angular-sketch-ruler",
+      "version": "3.3.1",
+      "description": "> 是一个基于 Angular + TypeScript 的标尺组件库，由 [vue3-sketch-ruler](https://github.com/kakajun/vue3-sketch-ruler) 翻译而来，与 Vue / React 版本共用 `@sketch-ruler/core` 与 `@sketch-ruler/canvas` 底层引擎。适用于低代码平台、大屏可视化、做图工具等场景，提供类似 Photoshop 的缩放、平移与标尺辅助线体验。",
+      "license": "MIT",
+      "repository": "https://github.com/kakajun/angular-sketch-ruler",
+      "npmUrl": "https://www.npmjs.com/package/angular-sketch-ruler",
+      "category": "frontend",
+      "createdAt": "2026-12-23T10:16:20.362Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 94
     },
     {
       "name": "angular-unit-of-work",
@@ -100490,6 +100598,18 @@
       "score": 73
     },
     {
+      "name": "dsh-onboard-sync",
+      "version": "10.0.0",
+      "description": "Onboard Sync — share team development workflows and guardrails in a private GitHub repo; sync them into DSH prompts and onboard_* tools, compile them into DeepSeek Flow workflows, switch context recipes, check delivery health, and see local usage insights",
+      "license": "SEE LICENSE IN LICENSE",
+      "repository": "https://github.com/kanghelyu/dsh-onboard-sync",
+      "npmUrl": "https://www.npmjs.com/package/dsh-onboard-sync",
+      "category": "devops",
+      "createdAt": "2026-12-23T07:51:33.151Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 98
+    },
+    {
       "name": "dsh-oneclick",
       "version": "1.1.1",
       "description": "One-click Windows installer for the official DeepSeek Harness web app (@deepseek-ai/dsh): Node.js, the DSH CLI, an optional literature knowledge-base plugin with its Python engine and retrieval models, and a desktop shortcut that just works. Third-party h",
@@ -101244,6 +101364,18 @@
       "createdAt": "2026-08-24T14:54:39.826Z",
       "discoveredAt": "2026-08-27T22:10:36.836Z",
       "score": 88
+    },
+    {
+      "name": "dsh-qols",
+      "version": "1.1.0",
+      "description": "Quality-of-life extras for DeepSeek Harness: an Auto model that picks the cheapest model and effort for every task, session cost, and Prompt Studio for skills, commands, rules, agent presets and the global AGENTS.md.",
+      "license": "MIT",
+      "repository": "https://github.com/Kalashya/dsh-qols",
+      "npmUrl": "https://www.npmjs.com/package/dsh-qols",
+      "category": "utilities",
+      "createdAt": "2026-12-24T02:35:09.017Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 96
     },
     {
       "name": "dsh-qq-bridge",
@@ -102336,6 +102468,18 @@
       "createdAt": "2026-09-29T16:20:55.924Z",
       "discoveredAt": "2026-10-24T01:26:18.291Z",
       "score": 98
+    },
+    {
+      "name": "dsh-wechat-analysis",
+      "version": "1.1.1",
+      "description": "DeepSeek Harness plugin that turns WeChat group chats into visual, evidence-grounded and actionable Chinese insight reports, with 10 role-based templates and purpose-specific recommendations. Contact: hello@haozilinag.com; QQ group: 248780384.",
+      "license": "MIT",
+      "repository": "https://github.com/no-drool-cat/dsh-wechat-analysis",
+      "npmUrl": "https://www.npmjs.com/package/dsh-wechat-analysis",
+      "category": "devops",
+      "createdAt": "2026-12-23T05:53:05.231Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 93
     },
     {
       "name": "dsh-wechat-bridge",
@@ -106694,6 +106838,30 @@
       "score": 85
     },
     {
+      "name": "framestrip",
+      "version": "1.2.1",
+      "description": "See a web animation as one image. framestrip freezes a page's clock, plays a click, hover or page load frame by frame, and gives you (or your coding agent) a filmstrip, the measured motion and what is wrong with it. CLI and MCP server.",
+      "license": "MIT",
+      "repository": "https://github.com/lucianbudeanu/framestrip",
+      "npmUrl": "https://www.npmjs.com/package/framestrip",
+      "category": "testing",
+      "createdAt": "2026-12-23T13:39:46.809Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 97
+    },
+    {
+      "name": "france-indemnite-licenciement-2027",
+      "version": "1.0.0",
+      "description": "Moteur de calcul open source des indemnités de licenciement, rupture conventionnelle et PSE en France : budget 2027, case 0XX et CSG/CRDS.",
+      "license": "MIT",
+      "repository": "https://github.com/lzlz4466/france-indemnite-licenciement-2027",
+      "npmUrl": "https://www.npmjs.com/package/france-indemnite-licenciement-2027",
+      "category": "devops",
+      "createdAt": "2026-12-24T02:45:14.478Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 93
+    },
+    {
       "name": "frappe-gantt-aggregation",
       "version": "1.0.1",
       "description": "Upgraded version of frappe-gantt with support of multiple tasks per row and other features.",
@@ -108120,6 +108288,18 @@
       "createdAt": "2026-08-11T20:20:30.587Z",
       "discoveredAt": "2026-08-11T20:35:55.479Z",
       "score": 64
+    },
+    {
+      "name": "givagent-mcp",
+      "version": "5.3.1",
+      "description": "Install GivAgent remote MCP server in 5 seconds: cut AI doc and OpenAPI tokens by 90%, check live package CVEs, official errors, and verified fixes.",
+      "license": "MIT",
+      "repository": "https://github.com/seankwon816/givagent-mcp",
+      "npmUrl": "https://www.npmjs.com/package/givagent-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-24T01:48:00.861Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 94
     },
     {
       "name": "givemotion",
@@ -112716,6 +112896,18 @@
       "createdAt": "2026-09-23T11:52:57.715Z",
       "discoveredAt": "2026-09-23T16:42:51.715Z",
       "score": 89
+    },
+    {
+      "name": "jiefeng-amazon-mcp",
+      "version": "1.0.0",
+      "description": "Official CLI & stdio-to-HTTP bridge for JieFeng Amazon MCP (借风析品) — 68 Amazon seller analytics, keyword research, 24H PPC dayparting & 2026 FBA profit tools across 14 marketplaces. Free to use upon login (30,000 free monthly credits).",
+      "license": "MIT",
+      "repository": "https://github.com/hnnu09/jiefeng-amazon-mcp",
+      "npmUrl": "https://www.npmjs.com/package/jiefeng-amazon-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-23T09:25:26.771Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 100
     },
     {
       "name": "jiffy-messaging",
@@ -122330,6 +122522,18 @@
       "score": 74
     },
     {
+      "name": "nanite-swarm",
+      "version": "1.6.7",
+      "description": "Zero-worktree parallel TypeScript, JavaScript/JSX, Vite, and Next.js nanite-swarm engine: shared-memory compiler daemon, 1-hop prompt slicing, blast-radius caller finder, crash-atomic WAL undo, MCP server, and 3-wave runner (1:1 mirror of swarm-repo).",
+      "license": "MIT",
+      "repository": "https://github.com/sachio222/nanite-swarm",
+      "npmUrl": "https://www.npmjs.com/package/nanite-swarm",
+      "category": "frontend",
+      "createdAt": "2026-12-23T19:45:04.319Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 100
+    },
+    {
       "name": "nanocah",
       "version": "2.1.5",
       "description": "A coding agent harness built on a nano Cordis plugin runtime: workspace boundary, built-in / git / testing tools, permission approval, observability and an E2E evaluation suite.",
@@ -124092,6 +124296,18 @@
       "createdAt": "2026-08-12T17:23:58.178Z",
       "discoveredAt": "2026-08-12T17:45:07.626Z",
       "score": 56
+    },
+    {
+      "name": "nodebb-plugin-paymos",
+      "version": "1.0.0",
+      "description": "Accept crypto payments in NodeBB with Paymos — 4 stablecoins (USDT, USDC, USD1, DAI) and gold-backed XAUT across 13 mainnet networks, canonical HMAC-SHA256 API client, and fail-closed verified webhook receiver.",
+      "license": "MIT",
+      "repository": "https://github.com/Paymos-labs/nodebb-paymos",
+      "npmUrl": "https://www.npmjs.com/package/nodebb-plugin-paymos",
+      "category": "backend",
+      "createdAt": "2026-12-19T09:19:17.779Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 92
     },
     {
       "name": "nodebb-plugin-rank-badges",
@@ -131534,6 +131750,18 @@
       "score": 94
     },
     {
+      "name": "polyinterior",
+      "version": "1.1.0",
+      "description": "1,001 furniture and household 3D models with three levels of detail and three finishes: a browser viewer, and a command line that searches the catalog and exports standalone GLBs. Models download on demand from GitHub.",
+      "license": "MIT",
+      "repository": "https://github.com/henry-luo/polyinterior",
+      "npmUrl": "https://www.npmjs.com/package/polyinterior",
+      "category": "frontend",
+      "createdAt": "2026-12-23T05:32:25.538Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 100
+    },
+    {
       "name": "polymarket-kalshi-arbitrage-bot",
       "version": "1.0.0",
       "description": "Production-ready, low-latency dual-leg cross-venue arbitrage bot between Polymarket and Kalshi powered by NaxosData API",
@@ -136094,6 +136322,30 @@
       "score": 88
     },
     {
+      "name": "remark-guillemets",
+      "version": "1.0.0",
+      "description": "Remark plugin to turn paired `<<` `>>` into guillemets `«` `»` with a customizable inner space, the same way in markdown and MDX",
+      "license": "MIT",
+      "repository": "https://github.com/ipikuka/remark-guillemets",
+      "npmUrl": "https://www.npmjs.com/package/remark-guillemets",
+      "category": "utilities",
+      "createdAt": "2026-12-23T20:34:36.467Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 92
+    },
+    {
+      "name": "remark-mdx-tolerant",
+      "version": "1.0.0",
+      "description": "Remark plugin for MDX to keep the parser from crashing on `<<`, `<=`, `<-`, `<3` and unclosed `<br>` and `<hr>`",
+      "license": "MIT",
+      "repository": "https://github.com/ipikuka/remark-mdx-tolerant",
+      "npmUrl": "https://www.npmjs.com/package/remark-mdx-tolerant",
+      "category": "utilities",
+      "createdAt": "2026-12-23T20:18:32.736Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 91
+    },
+    {
       "name": "remarkable-axi",
       "version": "1.0.0",
       "description": "Send articles and documents to a reMarkable tablet and manage its cloud files — an agent-ergonomic CLI",
@@ -138624,6 +138876,18 @@
       "createdAt": "2026-09-20T12:21:59.736Z",
       "discoveredAt": "2026-09-20T15:55:23.242Z",
       "score": 90
+    },
+    {
+      "name": "search-first-agent",
+      "version": "14.0.0",
+      "description": "Model-First 3-Tier Router (Scout -> Ask -> Prune -> Load), Balanced 3-Lane MCP, Zero-Trust L2 Skill Vault, Auto-Skill Merger & Deterministic Safety Guardrails",
+      "license": "MIT",
+      "repository": "https://github.com/TITNsenpai/search-first",
+      "npmUrl": "https://www.npmjs.com/package/search-first-agent",
+      "category": "utilities",
+      "createdAt": "2026-12-23T08:14:31.194Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 95
     },
     {
       "name": "seasons-fall",
@@ -149762,6 +150026,18 @@
       "score": 58
     },
     {
+      "name": "wasitme",
+      "version": "1.12.0",
+      "description": "CLI and MCP server to compare Vitest, Jest and Playwright failures against Git, bisect regressions and verify fixes.",
+      "license": "MIT",
+      "repository": "https://github.com/xia0ne/WasItMe",
+      "npmUrl": "https://www.npmjs.com/package/wasitme",
+      "category": "testing",
+      "createdAt": "2026-12-24T01:38:45.717Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 91
+    },
+    {
       "name": "wasm-crypto-hash",
       "version": "1.0.0",
       "description": "Ultra-fast WebAssembly cryptographic suite for browsers, Node.js, and Cloudflare Workers (workerd): SHA-2/3, BLAKE3, KMAC, SHAKE, ChaCha20-Poly1305, XChaCha20, Post-Quantum (ML-KEM/ML-DSA), Argon2, TOTP, BIP-39, Shamir SSS, and hardware KMS signing.",
@@ -151478,6 +151754,18 @@
       "score": 65
     },
     {
+      "name": "xwk-select",
+      "version": "2.0.0",
+      "description": "Accessible, zero-dependency searchable dropdown that progressively enhances native <select> elements with groups, tags, multi-select, and WordPress/Elementor support.",
+      "license": "MIT",
+      "repository": "https://github.com/x01works/xwk-select",
+      "npmUrl": "https://www.npmjs.com/package/xwk-select",
+      "category": "utilities",
+      "createdAt": "2026-12-23T19:34:46.975Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 96
+    },
+    {
       "name": "xyflow-nexus",
       "version": "1.0.0",
       "description": "An expansive, production-ready node-based design system, workflow pattern library, and component suite built exclusively for React Flow v12 (@xyflow/react) and Next.js.",
@@ -151560,6 +151848,18 @@
       "createdAt": "2026-10-18T03:42:52.439Z",
       "discoveredAt": "2026-10-18T05:12:16.628Z",
       "score": 94
+    },
+    {
+      "name": "yavicontrol",
+      "version": "1.0.2",
+      "description": "Let Claude Code and OpenAI Codex control the Chrome you are already signed in to: an MCP server, a local bridge and a Chrome extension.",
+      "license": "MIT",
+      "repository": "https://github.com/Yavinesh2025/YaviControl",
+      "npmUrl": "https://www.npmjs.com/package/yavicontrol",
+      "category": "frontend",
+      "createdAt": "2026-12-23T05:34:48.463Z",
+      "discoveredAt": "2026-12-24T03:04:33.883Z",
+      "score": 93
     },
     {
       "name": "yeow-fflate",
