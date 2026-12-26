@@ -2990,6 +2990,18 @@
       "score": 85
     },
     {
+      "name": "@aijacob/nocap",
+      "version": "1.0.0",
+      "description": "Security scanner for AI agent skills, plugins and MCP servers. Finds malware, prompt injection and hidden instructions before you install.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/nocap",
+      "npmUrl": "https://www.npmjs.com/package/%40aijacob%2Fnocap",
+      "category": "backend",
+      "createdAt": "2026-12-25T17:25:38.508Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 93
+    },
+    {
       "name": "@aijacob/pagelift",
       "version": "1.1.1",
       "description": "Landing page CRO audit. Finds why a page is not converting: hero clarity, CTAs, proof, trust, forms, copy, speed, tracking, rendered mobile view and ad message match. Zero dependencies. CLI, GitHub Action and Claude skill.",
@@ -3023,6 +3035,18 @@
       "category": "testing",
       "createdAt": "2026-12-18T11:48:33.758Z",
       "discoveredAt": "2026-12-19T01:57:06.839Z",
+      "score": 97
+    },
+    {
+      "name": "@aijacob/skillissue",
+      "version": "1.0.0",
+      "description": "Malware scanner for AI agent skills and plugins. Checks a skill before you install it and audits the ones you already have. Nothing is run, nothing is uploaded, zero dependencies.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/skillissue",
+      "npmUrl": "https://www.npmjs.com/package/%40aijacob%2Fskillissue",
+      "category": "cli",
+      "createdAt": "2026-12-25T16:24:02.527Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
       "score": 97
     },
     {
@@ -51338,6 +51362,18 @@
       "score": 44
     },
     {
+      "name": "@nice2dev/assets-3d-games",
+      "version": "1.0.0",
+      "description": "CC0 3D models for Nice2Dev games: characters with animation clip libraries, hex / road / dungeon tiles, kitchen and food, city, vehicle and nature kits in one convention (metres, +Y up, front +Z), with a typed catalog and an on-demand loader",
+      "license": "MIT",
+      "repository": "https://github.com/NiceToDev/NiceToDev.UI",
+      "npmUrl": "https://www.npmjs.com/package/%40nice2dev%2Fassets-3d-games",
+      "category": "cli",
+      "createdAt": "2026-12-26T01:45:24.754Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 100
+    },
+    {
       "name": "@nick5757/app-atlas",
       "version": "0.19.0",
       "description": "Understand any app - including the one your AI built. An interactive, always-accurate atlas of your application.",
@@ -57218,6 +57254,18 @@
       "score": 94
     },
     {
+      "name": "@plusguard/product-drawer",
+      "version": "1.0.0",
+      "description": "A product drawer for online stores: a tab at the edge of the screen opens shelves to swipe — best sellers, sale, new in, complete the look — with add to cart on each card. Opens by itself only if you ask: after a while and a scroll, once a visit. Your sto",
+      "license": "MIT",
+      "repository": "https://github.com/omisilli/product-drawer",
+      "npmUrl": "https://www.npmjs.com/package/%40plusguard%2Fproduct-drawer",
+      "category": "frontend",
+      "createdAt": "2026-12-25T17:41:42.894Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 100
+    },
+    {
       "name": "@plusguard/scroll-canvas",
       "version": "1.1.2",
       "description": "Apple-style scroll scenes: an image sequence drawn on a canvas, frame by frame, driven by your own GSAP ScrollTrigger — titles and buttons on the same timeline. Sharp on Retina, lighter frames for phones, loads in a smart order, rests on a still frame for",
@@ -58080,6 +58128,18 @@
       "createdAt": "2026-10-30T21:00:16.604Z",
       "discoveredAt": "2026-10-31T02:10:31.841Z",
       "score": 89
+    },
+    {
+      "name": "@primecoderin/fast-ui-angular",
+      "version": "1.0.0",
+      "description": "Accessible Angular 19-22 UI component library and design system built on Angular CDK, Signals, and Tailwind CSS 4 — 166 standalone components, 29 signal primitives, reactive forms, pure SVG charts, TipTap rich text editor, dark mode, RTL, and runtime them",
+      "license": "MIT",
+      "repository": "https://github.com/primecoderIN/fast-ui-angular",
+      "npmUrl": "https://www.npmjs.com/package/%40primecoderin%2Ffast-ui-angular",
+      "category": "frontend",
+      "createdAt": "2026-12-25T14:53:38.247Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 100
     },
     {
       "name": "@primethoughts/primecredence-sdk",
@@ -59294,6 +59354,18 @@
       "score": 66
     },
     {
+      "name": "@qualixar/brief2motion",
+      "version": "2.0.0",
+      "description": "Studio-grade website motion and UI skill for Claude Code, Codex, Antigravity, Hermes, Qoder, and Cursor: 12 zero-dependency WebGL2 shaders, React/Next.js + Tailwind v4 + shadcn/ui parity, studio UI blocks, self-hosted pro typography, and real-Chrome verif",
+      "license": "MIT",
+      "repository": "https://github.com/qualixar/brief2motion",
+      "npmUrl": "https://www.npmjs.com/package/%40qualixar%2Fbrief2motion",
+      "category": "frontend",
+      "createdAt": "2026-12-25T17:34:57.391Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 100
+    },
+    {
       "name": "@quantheonix/chatbot",
       "version": "0.1.0",
       "description": "Embeddable React AI chatbot widget with streaming responses, authentication, Markdown rendering, and conversation support.",
@@ -60348,6 +60420,18 @@
       "createdAt": "2026-09-02T14:10:34.068Z",
       "discoveredAt": "2026-09-02T16:27:26.013Z",
       "score": 94
+    },
+    {
+      "name": "@rdxdata/mcp-server",
+      "version": "1.0.0",
+      "description": "MCP server for the RDX Data Network: 23 pay-per-call data APIs for AI agents (crypto, DeFi, Web3 security, web utilities, commodities), paid with an API key, Skyfire or USDC over x402.",
+      "license": "MIT",
+      "repository": "https://github.com/dautonb/rdxdata-mcp-ts",
+      "npmUrl": "https://www.npmjs.com/package/%40rdxdata%2Fmcp-server",
+      "category": "backend",
+      "createdAt": "2026-12-25T05:43:44.599Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 98
     },
     {
       "name": "@reaan_dev/devops-skill",
@@ -69708,6 +69792,18 @@
       "createdAt": "2026-08-03T21:36:18.149Z",
       "discoveredAt": "2026-08-03T22:05:36.466Z",
       "score": 91
+    },
+    {
+      "name": "@szq20000510/skillguard",
+      "version": "1.0.0",
+      "description": "Local-first supply-chain firewall and compounding lesson engine for AI coding agent skills (0-token static audits, OWASP ASI/AST & MITRE ATLAS aligned)",
+      "license": "MIT",
+      "repository": "https://github.com/sheziqiangsb26-design/SkillGuard",
+      "npmUrl": "https://www.npmjs.com/package/%40szq20000510%2Fskillguard",
+      "category": "utilities",
+      "createdAt": "2026-12-25T14:29:32.889Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 95
     },
     {
       "name": "@t0mer/n8n-nodes-shodan-internetdb",
@@ -84806,6 +84902,18 @@
       "score": 60
     },
     {
+      "name": "aintmathing",
+      "version": "1.0.0",
+      "description": "Spellcheck for numbers. Finds totals that don't add up, wrong percentages and dates on the wrong weekday in PDF, Word, Excel, PowerPoint and Markdown files. No AI, no upload.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/aintmathing",
+      "npmUrl": "https://www.npmjs.com/package/aintmathing",
+      "category": "cli",
+      "createdAt": "2026-12-25T15:50:44.293Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 97
+    },
+    {
       "name": "aiomatrix",
       "version": "0.3.1",
       "description": "Aiogram-like framework for Matrix bots: routers, filters, FSM, inline keyboards, E2EE and MiniApps",
@@ -94152,6 +94260,18 @@
       "createdAt": "2026-07-28T22:41:29.298Z",
       "discoveredAt": "2026-07-28T22:52:08.088Z",
       "score": 69
+    },
+    {
+      "name": "convex-sim",
+      "version": "1.52.0",
+      "description": "High-performance drop-in replacement for convex-test with persistent CoW B+Trees, row-count-independent snapshot()/fork(), deterministic OCC t.race(), and differential verification against convex-local-backend.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/filipemsilv4/convex-sim",
+      "npmUrl": "https://www.npmjs.com/package/convex-sim",
+      "category": "testing",
+      "createdAt": "2026-12-26T02:44:24.629Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 96
     },
     {
       "name": "convo-eval",
@@ -106814,6 +106934,18 @@
       "score": 75
     },
     {
+      "name": "forkproof",
+      "version": "1.0.0",
+      "description": "Forkproof: Building on Ethereum post PQAI. A skill for any AI: design, test, audit and review DeFi contracts for Ethereum, today and after the coming forks. With a local review app and a website of the review.",
+      "license": "MIT",
+      "repository": "https://github.com/glue-finance/eth-pqai-forkproof-skill",
+      "npmUrl": "https://www.npmjs.com/package/forkproof",
+      "category": "testing",
+      "createdAt": "2026-12-25T16:11:22.440Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 100
+    },
+    {
       "name": "formco-core",
       "version": "0.6.0",
       "description": "Lightweight, re-render conscious form controls for React",
@@ -107040,6 +107172,18 @@
       "createdAt": "2026-12-24T02:45:14.478Z",
       "discoveredAt": "2026-12-24T03:04:33.883Z",
       "score": 93
+    },
+    {
+      "name": "francesco-audit",
+      "version": "2.0.0",
+      "description": "Francesco 2.0 — AI-first, zero-dependency skill for statutory audit and the Italian supervisory body (collegio sindacale, sindaco unico): incremental Markdown wiki, dated regulation register, Markdown/CSV/HTML outputs. Includes a Node CLI (npx francesco-a",
+      "license": "MIT",
+      "repository": "https://github.com/xh74d82hl/francesco",
+      "npmUrl": "https://www.npmjs.com/package/francesco-audit",
+      "category": "cli",
+      "createdAt": "2026-12-25T10:05:21.350Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 100
     },
     {
       "name": "frappe-gantt-aggregation",
@@ -109130,6 +109274,18 @@
       "score": 95
     },
     {
+      "name": "greenhouse-jobs-scraper-mcp",
+      "version": "2.0.0",
+      "description": "Fast Go MCP server for 5,642 live US & EU Greenhouse boards (191K+ hydrated jobs, refreshed every 2h) with multi-zone pay_input_ranges, ?questions=true, ?gh_jid= single-job lookup, 29 MB /offices streaming, official LinkedIn/YC/SEC firmographics, and Cros",
+      "license": "MIT",
+      "repository": "https://github.com/yun87457-web/greenhouse-jobs-scraper-mcp",
+      "npmUrl": "https://www.npmjs.com/package/greenhouse-jobs-scraper-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-26T02:10:37.911Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 96
+    },
+    {
       "name": "greensaver",
       "version": "1.2.1",
       "description": "Blazing fast and accurate glob matcher written in JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions.",
@@ -111156,6 +111312,18 @@
       "createdAt": "2026-08-07T22:01:32.293Z",
       "discoveredAt": "2026-08-07T22:26:27.657Z",
       "score": 78
+    },
+    {
+      "name": "human-body-3d",
+      "version": "1.0.0",
+      "description": "A 3D human body for your website or app: real anatomy with 1,838 named parts to show, color and press, and a 3D pain map people mark. React, React Native, HTML tag, plain JavaScript.",
+      "license": "MIT",
+      "repository": "https://github.com/founden-bot/human-body-3d",
+      "npmUrl": "https://www.npmjs.com/package/human-body-3d",
+      "category": "frontend",
+      "createdAt": "2026-12-25T03:24:50.027Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 96
     },
     {
       "name": "human-hindsight",
@@ -113630,6 +113798,30 @@
       "score": 100
     },
     {
+      "name": "kairos-audit-sampler",
+      "version": "1.0.0",
+      "description": "Delimiter-hardened deterministic SHA-256 spot-audit sampler (< 5.4e-16 TVD uniformity, pre-trim pipe/NUL rejection, 128 UTF-8 byte identifier cap, NUL-delimited domain hashing) with zero external runtime dependencies.",
+      "license": "MIT",
+      "repository": "https://github.com/daster79/kairos-audit-sampler",
+      "npmUrl": "https://www.npmjs.com/package/kairos-audit-sampler",
+      "category": "frontend",
+      "createdAt": "2026-12-25T06:26:48.249Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 98
+    },
+    {
+      "name": "kairos-demurrage",
+      "version": "1.0.0",
+      "description": "Flat Sybil-invariant demurrage over (liquid + escrowed) balances using overflow-free exact integer and BigInt math (0.00% whale-split or escrow-hiding evasion).",
+      "license": "MIT",
+      "repository": "https://github.com/daster79/kairos-demurrage",
+      "npmUrl": "https://www.npmjs.com/package/kairos-demurrage",
+      "category": "build-tools",
+      "createdAt": "2026-12-25T06:25:36.710Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 95
+    },
+    {
       "name": "kairos-lang",
       "version": "1.0.1",
       "description": "Kairos schedule definition language — reference implementation (CLI + evaluator, zero runtime dependencies)",
@@ -113640,6 +113832,30 @@
       "createdAt": "2026-09-13T15:56:03.425Z",
       "discoveredAt": "2026-09-14T04:38:39.761Z",
       "score": 86
+    },
+    {
+      "name": "kairos-probation-tree",
+      "version": "1.0.0",
+      "description": "Sleeper-cell-resistant staked probation bond tree with permanent 20% (2,000 bps) residual floor, anti-rehypothecation collateral locking, sibling lock isolation, atomic backdate rejection, and overflow-free 128-bit/BigInt taper arithmetic.",
+      "license": "MIT",
+      "repository": "https://github.com/daster79/kairos-probation-tree",
+      "npmUrl": "https://www.npmjs.com/package/kairos-probation-tree",
+      "category": "utilities",
+      "createdAt": "2026-12-25T06:26:08.985Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 94
+    },
+    {
+      "name": "kairos-reputation-debt",
+      "version": "1.0.0",
+      "description": "Persistent Non-Resettable Reputation Debt Ledger — eliminates R_min=0 zero-floor resets with debt-first retirement, 10,000 bps mandatory auditing, E1 dispatch banning, 64-bit saturating arithmetic, and 65,536-entry FIFO replay protection.",
+      "license": "MIT",
+      "repository": "https://github.com/daster79/kairos-reputation-debt",
+      "npmUrl": "https://www.npmjs.com/package/kairos-reputation-debt",
+      "category": "utilities",
+      "createdAt": "2026-12-25T06:27:11.244Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 93
     },
     {
       "name": "kaivo",
@@ -123374,6 +123590,18 @@
       "score": 90
     },
     {
+      "name": "neuroscience-design",
+      "version": "3.0.0",
+      "description": "Recovery checks for a save action in a web page: what the page shows and how many writes it sends when the answer is slow, rejected or lost, or the control is activated twice. Runs a browser on loopback against an isolated local fixture with synthetic dat",
+      "license": "MIT",
+      "repository": "https://github.com/pawelmamcarz/neuroscience-design",
+      "npmUrl": "https://www.npmjs.com/package/neuroscience-design",
+      "category": "testing",
+      "createdAt": "2026-12-25T15:27:46.333Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 96
+    },
+    {
       "name": "neveroversell",
       "version": "0.1.0",
       "description": "Holds that cannot oversell: Postgres reservations with TTL, a payment phase, idempotent two-path confirmation, a concurrent-safe sweeper and a drift check. One migration, one thin client, the guarantee enforced by the database.",
@@ -124572,6 +124800,18 @@
       "createdAt": "2026-08-09T01:28:36.983Z",
       "discoveredAt": "2026-08-09T03:25:18.693Z",
       "score": 68
+    },
+    {
+      "name": "nogif",
+      "version": "1.0.0",
+      "description": "Turn terminal commands into an animated SVG for your README. Runs your real commands, follows light and dark mode, and fails CI when the demo goes out of date. An alternative to terminal GIFs.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/nogif",
+      "npmUrl": "https://www.npmjs.com/package/nogif",
+      "category": "cli",
+      "createdAt": "2026-12-25T16:20:40.815Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 99
     },
     {
       "name": "nohumans",
@@ -129794,6 +130034,18 @@
       "score": 59
     },
     {
+      "name": "pi-fileguard",
+      "version": "1.1.0",
+      "description": "Ask before Pi reads your files: protect .env, csv, xlsx, a folder or any file by name, in the code Pi writes, the commands it runs and its tools; block what must never be read",
+      "license": "MIT",
+      "repository": "https://github.com/locovamos/pi-fileguard",
+      "npmUrl": "https://www.npmjs.com/package/pi-fileguard",
+      "category": "data",
+      "createdAt": "2026-12-25T18:54:13.729Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 97
+    },
+    {
       "name": "pi-fin-prism",
       "version": "0.1.0",
       "description": "Unified, natively async financial data interface over 同花顺/万得/妙想 for pi — every answer carries source/tier/ts provenance; AI driven by verified data, not noise.",
@@ -133862,6 +134114,18 @@
       "score": 90
     },
     {
+      "name": "ragforge-db",
+      "version": "1.2.0",
+      "description": "RagForge — a segmented vector database for RAG: JSON segments, IVF routing, payload index, hybrid BM25, int8/1-bit quantisation, durable writes. Zero runtime dependencies.",
+      "license": "MIT",
+      "repository": "https://github.com/chaudharyvivek1/RagForge",
+      "npmUrl": "https://www.npmjs.com/package/ragforge-db",
+      "category": "data",
+      "createdAt": "2026-12-25T17:57:57.823Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 97
+    },
+    {
       "name": "ragproof",
       "version": "0.1.0",
       "description": "Self-correcting RAG answers and CI eval gates that block the merge when hallucination rate crosses your threshold",
@@ -136596,6 +136860,18 @@
       "createdAt": "2026-12-05T00:08:22.810Z",
       "discoveredAt": "2026-12-05T04:09:58.048Z",
       "score": 91
+    },
+    {
+      "name": "remora-mcp",
+      "version": "1.1.0",
+      "description": "Private localhost MCP server and CLI that lets your AI assistant work inside your real browser (Chrome, Opera GX, Brave, Edge, Firefox, Safari).",
+      "license": "MIT",
+      "repository": "https://github.com/XoreDev/Remora",
+      "npmUrl": "https://www.npmjs.com/package/remora-mcp",
+      "category": "frontend",
+      "createdAt": "2026-12-25T19:05:58.064Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 94
     },
     {
       "name": "remote-cp-node",
@@ -139403,6 +139679,18 @@
       "category": "frontend",
       "createdAt": "2026-10-09T00:11:03.516Z",
       "discoveredAt": "2026-10-09T02:51:58.258Z",
+      "score": 100
+    },
+    {
+      "name": "sellfirst",
+      "version": "1.0.0",
+      "description": "Validate a startup idea before you build it. Locks a demand test (landing page smoke test, fake door, outreach, interviews, pre-orders) with pass and kill lines from your own numbers, then reads it with exact statistics. Agent skill, plugin and CLI.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/sellfirst",
+      "npmUrl": "https://www.npmjs.com/package/sellfirst",
+      "category": "testing",
+      "createdAt": "2026-12-25T16:28:01.263Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
       "score": 100
     },
     {
@@ -151500,6 +151788,18 @@
       "createdAt": "2026-08-08T17:54:17.593Z",
       "discoveredAt": "2026-08-08T18:24:36.518Z",
       "score": 63
+    },
+    {
+      "name": "works-on-mine",
+      "version": "1.0.0",
+      "description": "Cross-platform checker for code. Finds what in a repo will break on Windows, macOS or Linux before someone else hits it, and explains errors that only happen on another machine.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/womm",
+      "npmUrl": "https://www.npmjs.com/package/works-on-mine",
+      "category": "data",
+      "createdAt": "2026-12-25T16:35:55.097Z",
+      "discoveredAt": "2026-12-26T02:49:41.884Z",
+      "score": 97
     },
     {
       "name": "workshere",
