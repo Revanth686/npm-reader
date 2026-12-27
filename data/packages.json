@@ -758,6 +758,30 @@
       "score": 58
     },
     {
+      "name": "@9bzero/env-check",
+      "version": "0.3.0",
+      "description": "Zero-dependency CLI and library that validates .env against .env.example and the keys your code actually reads: missing/extra/empty keys, duplicates, placeholders, secrets committed in the template, undocumented code references, and type hints (url/port/b",
+      "license": "MIT",
+      "repository": "https://github.com/9bzero/env-check",
+      "npmUrl": "https://www.npmjs.com/package/%409bzero%2Fenv-check",
+      "category": "cli",
+      "createdAt": "2026-12-26T20:39:57.121Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 90
+    },
+    {
+      "name": "@9bzero/image-budget",
+      "version": "0.3.0",
+      "description": "Zero-dependency CLI that enforces web image budgets in CI: per-format file-size limits, image-count and total page-weight budgets, baseline regression checks, dimensions parsed from PNG/JPEG/WebP/GIF/SVG/AVIF headers, oversized-for-display warnings, and G",
+      "license": "MIT",
+      "repository": "https://github.com/9bzero/image-budget",
+      "npmUrl": "https://www.npmjs.com/package/%409bzero%2Fimage-budget",
+      "category": "data",
+      "createdAt": "2026-12-26T20:39:58.837Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 90
+    },
+    {
       "name": "@9matesu/autotask",
       "version": "0.1.1",
       "description": "Terminal queue supervisor and execution orchestrator for AI coding agents",
@@ -7478,6 +7502,18 @@
       "score": 98
     },
     {
+      "name": "@arpadroid/module",
+      "version": "1.1.0",
+      "description": "Comprehensive build system and development toolkit for JavaScript/TypeScript projects with unified Rollup, Storybook, Jest, and ESLint configuration.",
+      "license": "MIT",
+      "repository": "https://github.com/arpadroid/module",
+      "npmUrl": "https://www.npmjs.com/package/%40arpadroid%2Fmodule",
+      "category": "testing",
+      "createdAt": "2026-12-26T17:08:08.353Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 94
+    },
+    {
       "name": "@arrai-innovations/vitepress-theme",
       "version": "1.0.0",
       "description": "The shared Arrai Innovations documentation theme for VitePress.",
@@ -10994,6 +11030,18 @@
       "score": 88
     },
     {
+      "name": "@blueheartsworkshop/date-time-picker",
+      "version": "1.8.1",
+      "description": "Modern shadcn/ui-based DateTimePicker component library built with React 19, Tailwind CSS v4, Radix UI, react-day-picker v10, and date-fns v4.",
+      "license": "MIT",
+      "repository": "https://github.com/BlueHeartsWorkShop/date-time-picker",
+      "npmUrl": "https://www.npmjs.com/package/%40blueheartsworkshop%2Fdate-time-picker",
+      "category": "frontend",
+      "createdAt": "2026-12-27T00:01:58.806Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 94
+    },
+    {
       "name": "@bluemarker/teamleader-focus-js-sdk",
       "version": "1.2.1",
       "description": "Fully typed, zero-dependency TypeScript SDK for the Teamleader Focus API. Auto-generated from the official OpenAPI spec. Works in Node.js, Deno, and browsers.",
@@ -11004,6 +11052,18 @@
       "createdAt": "2026-09-24T13:25:18.031Z",
       "discoveredAt": "2026-09-24T16:59:57.388Z",
       "score": 95
+    },
+    {
+      "name": "@blueprintr/core",
+      "version": "1.2.0",
+      "description": "Package search, metadata and install plans for 16 registries across every major language: npm, JSR, PyPI, conda-forge, Maven Central, NuGet, crates.io, Go, Packagist, RubyGems, pub.dev, Hex, CRAN, CPAN, Clojars and Hackage",
+      "license": "MIT",
+      "repository": "https://github.com/BlueprintrApp/blueprintr-core",
+      "npmUrl": "https://www.npmjs.com/package/%40blueprintr%2Fcore",
+      "category": "data",
+      "createdAt": "2026-12-26T19:55:37.500Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 94
     },
     {
       "name": "@bnomei/emdash-mika",
@@ -86762,6 +86822,18 @@
       "score": 82
     },
     {
+      "name": "ashby-jobs-scraper-mcp",
+      "version": "2.0.0",
+      "description": "Fast Go MCP server for 3,771 live Ashby boards (66K+ hydrated jobs, refreshed every 2h) with dual-layer multi-tier USD salaries + Notion/Cohere JD recovery, OpenAI Hybrid fix, applicationForm questions, recursive /teams & /departments trees, ?ashby_jid= s",
+      "license": "MIT",
+      "repository": "https://github.com/yun87457-web/ashby-jobs-scraper-mcp",
+      "npmUrl": "https://www.npmjs.com/package/ashby-jobs-scraper-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-26T06:22:15.140Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 100
+    },
+    {
       "name": "ashiro-engine",
       "version": "5.0.1",
       "description": "Universal, framework-agnostic core engine for WhatsApp bots — AI fallback, uploader, plugin registry, health check, and more. Built by Azure Ashiro for the Lycount community.",
@@ -91634,6 +91706,18 @@
       "score": 91
     },
     {
+      "name": "chinese-llm-coding-kit",
+      "version": "1.0.0",
+      "description": "Zero-dependency CLI, config templates & TTFT benchmark for using 16 top Chinese LLMs (DeepSeek V4.1 Flash/V4 Pro, Kimi K3.1 Pro, Qwen4 Max, GLM-5.4, MiniMax M4) in Claude Code, OpenCode, Cursor & Cline.",
+      "license": "MIT",
+      "repository": "https://github.com/liubinwork-ux/chinese-llm-coding-kit",
+      "npmUrl": "https://www.npmjs.com/package/chinese-llm-coding-kit",
+      "category": "cli",
+      "createdAt": "2026-12-26T10:01:42.981Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 93
+    },
+    {
       "name": "chinese-script-policy",
       "version": "1.0.0",
       "description": "Harness-neutral Traditional Chinese enforcer and offline converter: agent skill, DSH bundle or CLI. Flags four axes - Simplified-only glyphs, Traditional-only glyphs, Cantonese colloquialisms, Japanese-only kanji and words - and converts in three independ",
@@ -93576,6 +93660,18 @@
       "createdAt": "2026-08-12T08:39:57.613Z",
       "discoveredAt": "2026-08-12T09:03:28.465Z",
       "score": 92
+    },
+    {
+      "name": "color-palate",
+      "version": "1.0.0",
+      "description": "A sommelier's eye for color. Perception-based dominant color palette extraction using a Human Color Dictionary, after Shyndali et al.",
+      "license": "MIT",
+      "repository": "https://github.com/dmnsgn/color-palate",
+      "npmUrl": "https://www.npmjs.com/package/color-palate",
+      "category": "frontend",
+      "createdAt": "2026-12-26T17:43:26.577Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 93
     },
     {
       "name": "coloripedia",
@@ -95904,6 +96000,18 @@
       "createdAt": "2026-09-25T15:22:46.183Z",
       "discoveredAt": "2026-09-25T17:02:04.816Z",
       "score": 90
+    },
+    {
+      "name": "cyl-table-view-place-holder-miniprogram",
+      "version": "1.110.0",
+      "description": "CYLTableViewPlaceHolder for WeChat Mini Program: cyl-placeholder (the 35 scenarios of CYLPlaceholderScenarioCatalog), cyl-placeholder-hud, cyl-placeholder-status, cyl-refresh (MJRefresh-compatible pull-to-refresh: normal, animation, Cupertino, listener an",
+      "license": "MIT",
+      "repository": "https://github.com/ChenYilong/CYLTableViewPlaceHolder",
+      "npmUrl": "https://www.npmjs.com/package/cyl-table-view-place-holder-miniprogram",
+      "category": "data",
+      "createdAt": "2026-12-26T06:07:21.276Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 96
     },
     {
       "name": "cypress-dfe",
@@ -109970,6 +110078,30 @@
       "score": 60
     },
     {
+      "name": "haske-files",
+      "version": "1.0.0",
+      "description": "Files for Node APIs, in Amazon S3, Google Cloud Storage, Azure or your own disk, with the same code: save, stream, links to upload and download. No dependencies",
+      "license": "ISC",
+      "repository": "https://github.com/ABELPHs/haske-files",
+      "npmUrl": "https://www.npmjs.com/package/haske-files",
+      "category": "backend",
+      "createdAt": "2026-12-26T05:35:21.019Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 96
+    },
+    {
+      "name": "haske-notify",
+      "version": "1.0.0",
+      "description": "Messages to phones and push notifications for Node APIs: SMS and WhatsApp with Twilio, SMS with Amazon SNS, Vonage, Telnyx or Plivo, and push with Firebase, Apple, Web Push or Expo. No dependencies",
+      "license": "ISC",
+      "repository": "https://github.com/ABELPHs/haske-notify",
+      "npmUrl": "https://www.npmjs.com/package/haske-notify",
+      "category": "backend",
+      "createdAt": "2026-12-26T05:36:14.777Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 98
+    },
+    {
       "name": "hated-wow-mcp",
       "version": "0.2.0",
       "description": "Hated WoW MCP — an MCP server for World of Warcraft addon development: the in-game Lua API, Blizzard's shipped UI source, and game art/file data.",
@@ -115694,6 +115826,18 @@
       "score": 100
     },
     {
+      "name": "lever-jobs-scraper-mcp",
+      "version": "2.0.0",
+      "description": "Fast Go MCP server for 1,663 live US & EU Lever boards (61K+ hydrated jobs, refreshed every 2h) with dual-layer 7-interval USD salaries + Palantir JD recovery, native api.eu.lever.co support, /apply form questions, /teams /departments /locations structure",
+      "license": "MIT",
+      "repository": "https://github.com/yun87457-web/lever-jobs-scraper-mcp",
+      "npmUrl": "https://www.npmjs.com/package/lever-jobs-scraper-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-26T20:12:45.967Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 100
+    },
+    {
       "name": "liarjs",
       "version": "0.1.0",
       "description": "Score a browser against itself — does its JavaScript fingerprint match what the network layer actually saw? CLI + library for Playwright, Puppeteer and any browser with a debug port.",
@@ -117290,6 +117434,18 @@
       "score": 75
     },
     {
+      "name": "maccommander",
+      "version": "1.2.0",
+      "description": "Full-machine macOS Local Agent MCP with kernel sandbox-exec isolation, Chrome V2.1 anti-misclick guards, and global double-Esc killswitch — zero popups, zero npm install.",
+      "license": "MIT",
+      "repository": "https://github.com/shencanming/MacCommander",
+      "npmUrl": "https://www.npmjs.com/package/maccommander",
+      "category": "frontend",
+      "createdAt": "2026-12-26T11:11:23.173Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 97
+    },
+    {
       "name": "macos-foundation-models",
       "version": "0.0.0",
       "description": "Native Node.js bindings for Apple's Foundation Models framework on macOS.",
@@ -117468,6 +117624,18 @@
       "createdAt": "2026-10-30T01:20:45.956Z",
       "discoveredAt": "2026-10-30T02:28:32.664Z",
       "score": 90
+    },
+    {
+      "name": "magpieweb",
+      "version": "1.0.0",
+      "description": "Magpie — evidence-driven website cloning, pixel checks, design specs and React/Tailwind export for humans and AI agents. Install magpieweb; run magpie.",
+      "license": "MIT",
+      "repository": "https://github.com/DevHarshPatel/magpie",
+      "npmUrl": "https://www.npmjs.com/package/magpieweb",
+      "category": "testing",
+      "createdAt": "2026-12-26T09:08:04.238Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 95
     },
     {
       "name": "magus-mcpsentinel",
@@ -119460,6 +119628,18 @@
       "createdAt": "2026-08-07T12:52:16.798Z",
       "discoveredAt": "2026-08-07T13:59:25.856Z",
       "score": 76
+    },
+    {
+      "name": "mcpemails",
+      "version": "1.1.0",
+      "description": "Stdio bridge to the MCPEmails server. Read, search, send, organize, draft and schedule email from Claude Desktop, Cursor, Cline, Windsurf and any other stdio MCP client.",
+      "license": "AGPL-3.0-only",
+      "repository": "https://github.com/Albretsen/MCPEmails",
+      "npmUrl": "https://www.npmjs.com/package/mcpemails",
+      "category": "backend",
+      "createdAt": "2026-08-30T20:20:35.445Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 96
     },
     {
       "name": "mcpfy-sdk",
@@ -123648,6 +123828,18 @@
       "createdAt": "2026-08-07T21:10:09.082Z",
       "discoveredAt": "2026-08-07T21:18:12.811Z",
       "score": 71
+    },
+    {
+      "name": "news2frame",
+      "version": "1.1.0",
+      "description": "Aggregate global tech news and open-source AI updates, write objective bilingual scripts with a configurable LLM, narrate with a configurable TTS provider, and render vertical explainer videos with HyperFrames for Xiaohongshu, Douyin and YouTube Shorts.",
+      "license": "MIT",
+      "repository": "https://github.com/gavinz0228/news2frame",
+      "npmUrl": "https://www.npmjs.com/package/news2frame",
+      "category": "utilities",
+      "createdAt": "2026-12-26T05:20:14.468Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 100
     },
     {
       "name": "newsreel",
@@ -131522,6 +131714,18 @@
       "score": 82
     },
     {
+      "name": "pixel-snap",
+      "version": "1.1.0",
+      "description": "Turn blurry, mixel-ridden pixel art into crisp, grid-aligned, palette-quantized sprites and sprite sheets. Offline, pure JavaScript, zero native dependencies.",
+      "license": "MIT",
+      "repository": "https://github.com/PIXLORA-IO/pixel-snap",
+      "npmUrl": "https://www.npmjs.com/package/pixel-snap",
+      "category": "build-tools",
+      "createdAt": "2026-12-26T10:14:02.798Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 95
+    },
+    {
       "name": "pixelgen",
       "version": "0.1.0",
       "description": "A ground-up Machine Learning architecture for PixelArt generation and transformation, built from scratch in TypeScript",
@@ -136694,6 +136898,18 @@
       "score": 99
     },
     {
+      "name": "regexkit-js",
+      "version": "1.0.0",
+      "description": "Zero-dependency, ReDoS-safe, internationally ready regex and validation library for TypeScript and JavaScript with all-countries phone support, algorithmic checksums, builders, and Mongoose adapters.",
+      "license": "MIT",
+      "repository": "https://github.com/MohammadMehdiSadeghi/regkit",
+      "npmUrl": "https://www.npmjs.com/package/regexkit-js",
+      "category": "build-tools",
+      "createdAt": "2026-12-26T17:52:54.725Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 99
+    },
+    {
       "name": "rehype-kroki",
       "version": "0.1.0",
       "description": "rehype plugin to render fenced code blocks as diagrams using Kroki",
@@ -137723,6 +137939,18 @@
       "category": "backend",
       "createdAt": "2026-12-18T19:47:10.565Z",
       "discoveredAt": "2026-12-19T01:57:06.839Z",
+      "score": 96
+    },
+    {
+      "name": "rkn-152fz-check",
+      "version": "2.0.0",
+      "description": "Локальный бесплатный CLI-сканер и GitHub Action для техпроверки сайта по 152-ФЗ, 156-ФЗ и 420-ФЗ (SARIF 2.1.0, PR-комментарии, HTML/PDF) без внешних зависимостей.",
+      "license": "MIT",
+      "repository": "https://github.com/limbslayer5/rkn-152fz-check",
+      "npmUrl": "https://www.npmjs.com/package/rkn-152fz-check",
+      "category": "cli",
+      "createdAt": "2026-12-26T09:36:08.971Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
       "score": 96
     },
     {
@@ -140402,6 +140630,18 @@
       "score": 92
     },
     {
+      "name": "shiphip",
+      "version": "1.8.0",
+      "description": "Secure MCP server that only reads from the web: the Internet Archive, the Wayback Machine and 12 free libraries (Gutenberg, Open Library, Wikisource, Library of Congress, LibriVox, OpenStax, DOAB and more): search, read, licenses and terms built in.",
+      "license": "MIT",
+      "repository": "https://github.com/MuhammadAiez/shiphip",
+      "npmUrl": "https://www.npmjs.com/package/shiphip",
+      "category": "frontend",
+      "createdAt": "2026-12-26T17:50:23.841Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 100
+    },
+    {
       "name": "shipreel",
       "version": "1.0.0",
       "description": "Turn release notes and CHANGELOG.md into a short branded announcement video for X, LinkedIn, Instagram and YouTube Shorts. CLI, library and GitHub Action.",
@@ -140916,6 +141156,18 @@
       "createdAt": "2026-12-16T04:49:02.656Z",
       "discoveredAt": "2026-12-16T10:08:01.759Z",
       "score": 94
+    },
+    {
+      "name": "simila",
+      "version": "1.0.0",
+      "description": "Match names that are spelled differently in two places, such as a spreadsheet and a database. Handles typos, reordered words, and Thai. Zero dependencies.",
+      "license": "MIT",
+      "repository": "https://github.com/ohmpzz/simila",
+      "npmUrl": "https://www.npmjs.com/package/simila",
+      "category": "data",
+      "createdAt": "2026-12-26T07:37:11.589Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 95
     },
     {
       "name": "sinapsai",
@@ -142620,6 +142872,30 @@
       "createdAt": "2026-08-07T00:42:57.408Z",
       "discoveredAt": "2026-08-07T16:43:30.402Z",
       "score": 65
+    },
+    {
+      "name": "sprite-foundry",
+      "version": "1.1.0",
+      "description": "Turn raw asset sheets and game screenshots into palette-locked, grid-aligned, engine-ready sprite sheets in one offline pass. Built on sprite-lift and pixel-snap.",
+      "license": "MIT",
+      "repository": "https://github.com/PIXLORA-IO/sprite-foundry",
+      "npmUrl": "https://www.npmjs.com/package/sprite-foundry",
+      "category": "build-tools",
+      "createdAt": "2026-12-26T10:18:34.617Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 96
+    },
+    {
+      "name": "sprite-lift",
+      "version": "1.0.0",
+      "description": "Lift every sprite off an illustrated asset sheet. Automatic background, grid, frame, and label removal with clean transparent PNG cutouts and a JSON manifest. Offline, pure JavaScript, zero native dependencies.",
+      "license": "MIT",
+      "repository": "https://github.com/PIXLORA-IO/sprite-lift",
+      "npmUrl": "https://www.npmjs.com/package/sprite-lift",
+      "category": "build-tools",
+      "createdAt": "2026-12-26T10:14:06.327Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 100
     },
     {
       "name": "spyglass-react",
@@ -149318,6 +149594,18 @@
       "score": 74
     },
     {
+      "name": "vfx-forge",
+      "version": "1.2.0",
+      "description": "Bake seeded, palette-locked pixel-art VFX sprite sheets for games — 335 built-in effects: 15 classics plus 16 themes x 20 forms (fire, ice, storm, arcane, shadow, and more) — in one offline pass.",
+      "license": "MIT",
+      "repository": "https://github.com/PIXLORA-IO/vfx-forge",
+      "npmUrl": "https://www.npmjs.com/package/vfx-forge",
+      "category": "data",
+      "createdAt": "2026-12-26T10:18:34.825Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 99
+    },
+    {
       "name": "vibe-brain-os",
       "version": "1.0.1",
       "description": "An autonomous AI Operating System / Framework for Vibe Coding. Installs a highly optimized 5-Pillar context brain into your project.",
@@ -149568,6 +149856,18 @@
       "createdAt": "2026-07-28T04:13:04.653Z",
       "discoveredAt": "2026-07-28T04:56:59.766Z",
       "score": 83
+    },
+    {
+      "name": "video-workflow-skill",
+      "version": "1.0.0",
+      "description": "Agent skill (video-workflow): turns a PC into a code-first video studio - bootstraps workspace, tools and MCPs (Blender, Remotion, Three.js, HyperFrames, Manim, ffmpeg), installs sub-skills, and runs a multi-agent / multi-account pipeline for Shorts, Reel",
+      "license": "MIT",
+      "repository": "https://github.com/slydtaz/video-workflow",
+      "npmUrl": "https://www.npmjs.com/package/video-workflow-skill",
+      "category": "utilities",
+      "createdAt": "2026-12-27T01:16:59.228Z",
+      "discoveredAt": "2026-12-27T02:22:05.054Z",
+      "score": 100
     },
     {
       "name": "vidfetch",
