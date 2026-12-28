@@ -59762,6 +59762,18 @@
       "score": 86
     },
     {
+      "name": "@rabbit-company/oidc",
+      "version": "1.0.0",
+      "description": "Lightweight OpenID Connect client for sign-in with PKCE, ID token verification and back-channel logout, built on Web Crypto with no dependencies",
+      "license": "MIT",
+      "repository": "https://github.com/Rabbit-Company/OIDC-JS",
+      "npmUrl": "https://www.npmjs.com/package/%40rabbit-company%2Foidc",
+      "category": "cli",
+      "createdAt": "2026-12-27T13:26:16.716Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 94
+    },
+    {
       "name": "@rabbit-company/qrcode",
       "version": "1.0.0",
       "description": "A simple and lightweight QR code generator with SVG, data URL and terminal output",
@@ -74246,6 +74258,18 @@
       "score": 62
     },
     {
+      "name": "@uppercut-labs/app-update-manifest",
+      "version": "1.0.0",
+      "description": "One rule for the file an app reads to learn about a new version, on Android and desktop: a JSON schema, shared cases, a reader, the decision whether to offer an update, signed manifests, and a command that makes and checks the file.",
+      "license": "MIT",
+      "repository": "https://github.com/uppercut-labs/js-kit",
+      "npmUrl": "https://www.npmjs.com/package/%40uppercut-labs%2Fapp-update-manifest",
+      "category": "devops",
+      "createdAt": "2026-12-27T02:35:12.927Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 92
+    },
+    {
       "name": "@upstash/box-pi",
       "version": "0.1.0",
       "description": "Pi coding agent extension that runs all tool calls inside a remote Upstash Box sandbox while the agent runs locally",
@@ -75048,6 +75072,18 @@
       "createdAt": "2026-08-14T14:43:10.987Z",
       "discoveredAt": "2026-08-14T15:01:05.305Z",
       "score": 71
+    },
+    {
+      "name": "@vaultsemplice/cli",
+      "version": "4.2.3",
+      "description": "Vault Semplice for the terminal: encrypt files and folders into .vault files with a password (Argon2id + AES-256-GCM) or post-quantum keys (ML-KEM-1024 + X25519). English and Italian, no account needed.",
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "repository": "https://github.com/diegobruvhrpiugvjrigjtibjte/vault-semplice",
+      "npmUrl": "https://www.npmjs.com/package/%40vaultsemplice%2Fcli",
+      "category": "cli",
+      "createdAt": "2026-12-27T23:21:18.290Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 100
     },
     {
       "name": "@vawe/cli",
@@ -81170,6 +81206,18 @@
       "score": 97
     },
     {
+      "name": "@zakkster/lite-tlsf",
+      "version": "1.0.0",
+      "description": "Zero-dependency range allocator (TLSF, metadata outside): hands out ranges of a length in your own units and never touches the memory. For GPU buffers and WebAssembly regions.",
+      "license": "MIT",
+      "repository": "https://github.com/PeshoVurtoleta/lite-tlsf",
+      "npmUrl": "https://www.npmjs.com/package/%40zakkster%2Flite-tlsf",
+      "category": "data",
+      "createdAt": "2026-12-27T20:01:19.915Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 97
+    },
+    {
       "name": "@zakkster/lite-viewport",
       "version": "1.1.0",
       "description": "Zero-dependency canvas scaling and resize manager: DPR-aware sizing, ResizeObserver, a DPR-change watch, an optional DPR cap, and a cumulative-scaling fix.",
@@ -87096,6 +87144,18 @@
       "createdAt": "2026-08-08T13:24:50.438Z",
       "discoveredAt": "2026-08-08T13:27:54.914Z",
       "score": 47
+    },
+    {
+      "name": "atlas-system",
+      "version": "1.0.0",
+      "description": "Atlas, a design system for Next.js, React and plain HTML: tokens, components, charts, a node editor, icons, flags and brands, in nine languages, light and dark.",
+      "license": "MIT",
+      "repository": "https://github.com/Ardeshir-Rashidi/atlas-design-system",
+      "npmUrl": "https://www.npmjs.com/package/atlas-system",
+      "category": "frontend",
+      "createdAt": "2026-12-27T19:21:43.593Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 93
     },
     {
       "name": "atlas-tui",
@@ -94814,6 +94874,30 @@
       "score": 95
     },
     {
+      "name": "crawlvet",
+      "version": "1.0.0",
+      "description": "Website regression checker CLI & SDK: diff noindex, canonicals, robots.txt AI crawlers, /llms.txt, ads.txt & export zero-JS HTML reports.",
+      "license": "MIT",
+      "repository": "https://github.com/shivammodiin/crawlvet",
+      "npmUrl": "https://www.npmjs.com/package/crawlvet",
+      "category": "testing",
+      "createdAt": "2026-12-27T09:56:23.332Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 93
+    },
+    {
+      "name": "crawlvet-mcp",
+      "version": "1.0.0",
+      "description": "Read-only MCP server for website SEO, AI-bot robots.txt, ads.txt & deployment regression checks. SSRF-hardened stdio tools for AI coding agents.",
+      "license": "MIT",
+      "repository": "https://github.com/shivammodiin/crawlvet",
+      "npmUrl": "https://www.npmjs.com/package/crawlvet-mcp",
+      "category": "testing",
+      "createdAt": "2026-12-27T09:56:34.873Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 93
+    },
+    {
       "name": "crazy-claude",
       "version": "1.0.0",
       "description": "Supercharge Claude Code. Automatically. Analyzes your project and configures Claude Code with relevant plugins, MCP servers, skills, agents, hooks and CLAUDE.md.",
@@ -99590,6 +99674,18 @@
       "score": 79
     },
     {
+      "name": "dsh-dispatch-hub",
+      "version": "1.1.2",
+      "description": "dsh 宿主侧派工链唯一服务插件：/x/headless 入站派工面 + 实例登记 + A2A/审批面 + a2a_call 出站 + 会话事件外推 · DeepSeek Harness plugin: the single dispatch-chain hub inside the live dsh web process — /x/headless submit/status/events/cancel, instance registry, A2A v1.0 surface with /approv",
+      "license": "MIT",
+      "repository": "https://github.com/ccwssy/dsh-plugins",
+      "npmUrl": "https://www.npmjs.com/package/dsh-dispatch-hub",
+      "category": "utilities",
+      "createdAt": "2026-12-27T14:20:45.340Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 98
+    },
+    {
       "name": "dsh-dlp",
       "version": "0.1.0",
       "description": "Data-loss-prevention plugin for DeepSeek Harness: a non-configurable tool guard floor, tool-result redaction, and fail-closed telemetry redaction",
@@ -100776,6 +100872,18 @@
       "createdAt": "2026-08-15T04:30:40.865Z",
       "discoveredAt": "2026-08-15T04:51:35.642Z",
       "score": 41
+    },
+    {
+      "name": "dsh-mpython-blocks",
+      "version": "3.5.0",
+      "description": "mPython graphical-block authoring studio for DeepSeek Harness: read, edit and validate real .mxml projects step by step, watch before/after snapshots in the process panel, and open finished projects in mPython.",
+      "license": "MIT",
+      "repository": "https://github.com/yaozhibo200/dsh-mpython-blocks",
+      "npmUrl": "https://www.npmjs.com/package/dsh-mpython-blocks",
+      "category": "utilities",
+      "createdAt": "2026-12-27T09:40:26.215Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 94
     },
     {
       "name": "dsh-multimodal-bridge",
@@ -111732,6 +111840,102 @@
       "createdAt": "2026-08-09T02:27:59.159Z",
       "discoveredAt": "2026-08-09T03:25:18.693Z",
       "score": 66
+    },
+    {
+      "name": "hyperliquid-arbitrage-bot",
+      "version": "1.1.0",
+      "description": "TypeScript spot-perp funding and basis arbitrage bot for Hyperliquid: zero-API-key opportunity scanner, L2 slippage and net-APR analyser, live WebSocket basis monitor, and dry-run-first delta-neutral execution via @siebly/hyperliquid-api.",
+      "license": "MIT",
+      "repository": "https://github.com/harbourlark/hyperliquid-arbitrage-bot",
+      "npmUrl": "https://www.npmjs.com/package/hyperliquid-arbitrage-bot",
+      "category": "backend",
+      "createdAt": "2026-12-27T18:29:10.771Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 100
+    },
+    {
+      "name": "hyperliquid-bridge-cli",
+      "version": "1.1.0",
+      "description": "TypeScript CLI and library for Hyperliquid Arbitrum bridge deposits and withdrawals, spot-perp USDC transfers, HyperEVM asset transfers, pre-transfer checks, and ledger CSV export via @siebly/hyperliquid-api.",
+      "license": "MIT",
+      "repository": "https://github.com/harbourlark/hyperliquid-bridge-cli",
+      "npmUrl": "https://www.npmjs.com/package/hyperliquid-bridge-cli",
+      "category": "backend",
+      "createdAt": "2026-12-27T18:29:14.030Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 100
+    },
+    {
+      "name": "hyperliquid-copy-trading-bot",
+      "version": "1.1.0",
+      "description": "Copy trade any public Hyperliquid 0x wallet, whale address, leaderboard trader or vault in TypeScript. No leader API key needed. Discover top wallets, track multiple addresses on userFills WebSockets with risk guards, dry-run by default, built with @siebl",
+      "license": "MIT",
+      "repository": "https://github.com/harbourlark/hyperliquid-copy-trading-bot",
+      "npmUrl": "https://www.npmjs.com/package/hyperliquid-copy-trading-bot",
+      "category": "backend",
+      "createdAt": "2026-12-27T18:29:16.514Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 100
+    },
+    {
+      "name": "hyperliquid-explorer-cli",
+      "version": "1.1.0",
+      "description": "Zero-API-key TypeScript CLI and library for exploring Hyperliquid L1 addresses, orders, fills, ledger deposits/withdrawals, spot tokens, and live WebSocket streams via @siebly/hyperliquid-api.",
+      "license": "MIT",
+      "repository": "https://github.com/harbourlark/hyperliquid-explorer-cli",
+      "npmUrl": "https://www.npmjs.com/package/hyperliquid-explorer-cli",
+      "category": "backend",
+      "createdAt": "2026-12-27T18:29:20.198Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 99
+    },
+    {
+      "name": "hyperliquid-fee-calculator",
+      "version": "1.1.0",
+      "description": "TypeScript CLI and library for Hyperliquid trading fees, VIP and staking discount tiers, leverage margin schedules, funding costs, PnL, and liquidation price calculations via @siebly/hyperliquid-api.",
+      "license": "MIT",
+      "repository": "https://github.com/harbourlark/hyperliquid-fee-calculator",
+      "npmUrl": "https://www.npmjs.com/package/hyperliquid-fee-calculator",
+      "category": "backend",
+      "createdAt": "2026-12-27T18:29:23.982Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 99
+    },
+    {
+      "name": "hyperliquid-grid-bot",
+      "version": "1.1.0",
+      "description": "TypeScript grid trading bot for Hyperliquid perpetuals: arithmetic and geometric grids, live WebSocket fill handling and dry-run simulation, built with @siebly/hyperliquid-api.",
+      "license": "MIT",
+      "repository": "https://github.com/harbourlark/hyperliquid-grid-bot",
+      "npmUrl": "https://www.npmjs.com/package/hyperliquid-grid-bot",
+      "category": "backend",
+      "createdAt": "2026-12-27T18:29:26.539Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 93
+    },
+    {
+      "name": "hyperliquid-hip3-cli",
+      "version": "1.1.0",
+      "description": "TypeScript CLI for Hyperliquid HIP-3 builder-deployed perpetual DEXs: list DEXs and markets, inspect order books, stream live prices and trades, check positions, and prepare orders, built with @siebly/hyperliquid-api.",
+      "license": "MIT",
+      "repository": "https://github.com/harbourlark/hyperliquid-hip3-cli",
+      "npmUrl": "https://www.npmjs.com/package/hyperliquid-hip3-cli",
+      "category": "backend",
+      "createdAt": "2026-12-27T18:29:29.104Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 100
+    },
+    {
+      "name": "hyperliquid-liquidation-heatmap",
+      "version": "1.1.0",
+      "description": "Zero-API-key TypeScript CLI and library for Hyperliquid liquidation heatmaps, L2 order book liquidity walls, open interest analytics, and real-time WebSocket depth alerts via @siebly/hyperliquid-api.",
+      "license": "MIT",
+      "repository": "https://github.com/harbourlark/hyperliquid-liquidation-heatmap",
+      "npmUrl": "https://www.npmjs.com/package/hyperliquid-liquidation-heatmap",
+      "category": "backend",
+      "createdAt": "2026-12-27T18:29:35.129Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 99
     },
     {
       "name": "hyperliquid-math",
@@ -124310,6 +124514,18 @@
       "score": 99
     },
     {
+      "name": "ngx-chips-field",
+      "version": "1.0.0",
+      "description": "Angular chips / tags input for Signal Forms, Reactive Forms and ngModel. String array value, no Material, no CDK, themed with CSS custom properties.",
+      "license": "MIT",
+      "repository": "https://github.com/dineeek/ngx-libs-workspace",
+      "npmUrl": "https://www.npmjs.com/package/ngx-chips-field",
+      "category": "frontend",
+      "createdAt": "2026-12-27T07:11:10.956Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 94
+    },
+    {
       "name": "ngx-error-summary",
       "version": "0.1.1",
       "description": "Accessible validation error summary for Angular reactive forms. Signal-based, zoneless, standalone — one message pipeline shared by the summary block and inline field errors.",
@@ -124430,6 +124646,18 @@
       "score": 72
     },
     {
+      "name": "ngx-session-timeout",
+      "version": "1.0.0",
+      "description": "Angular idle detection and session timeout with signals. Warning countdown, sign-out in all tabs, keepalive, survives reload and sleep, works without zone.js.",
+      "license": "MIT",
+      "repository": "https://github.com/dineeek/ngx-libs-workspace",
+      "npmUrl": "https://www.npmjs.com/package/ngx-session-timeout",
+      "category": "frontend",
+      "createdAt": "2026-12-27T07:11:23.670Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 95
+    },
+    {
       "name": "ngx-st-datetime-picker",
       "version": "19.0.0",
       "description": "Angular Material Datetime Picker",
@@ -124452,6 +124680,18 @@
       "createdAt": "2026-07-25T22:38:11.377Z",
       "discoveredAt": "2026-07-25T22:44:38.249Z",
       "score": 70
+    },
+    {
+      "name": "ngx-time-ago-pipes",
+      "version": "1.0.0",
+      "description": "Angular pipes for time ago, relative time, durations, countdowns, date ranges and time zones. Live updates, every language of the browser, no date library.",
+      "license": "MIT",
+      "repository": "https://github.com/dineeek/ngx-libs-workspace",
+      "npmUrl": "https://www.npmjs.com/package/ngx-time-ago-pipes",
+      "category": "frontend",
+      "createdAt": "2026-12-27T07:11:32.126Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 95
     },
     {
       "name": "ngx-toastr-v22",
@@ -132566,6 +132806,18 @@
       "score": 47
     },
     {
+      "name": "portsleuth",
+      "version": "1.0.0",
+      "description": "A terminal UI that shows which process owns each local dev port, with its repo, branch, Docker container and uptime, and stops it with one key.",
+      "license": "MIT",
+      "repository": "https://github.com/UjwalAKrishna/portsleuth",
+      "npmUrl": "https://www.npmjs.com/package/portsleuth",
+      "category": "backend",
+      "createdAt": "2026-12-27T13:50:23.065Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 94
+    },
+    {
       "name": "portugal-vehicle-tax",
       "version": "1.0.0",
       "description": "TypeScript client for the Clara Cars Portuguese vehicle-tax API — ISV (import tax) + IUC (annual road tax). A maintained estimate, cross-checked against the official AT simulator.",
@@ -134016,6 +134268,18 @@
       "createdAt": "2026-08-02T22:44:46.533Z",
       "discoveredAt": "2026-08-02T23:44:22.420Z",
       "score": 67
+    },
+    {
+      "name": "qrypsol",
+      "version": "6.0.1",
+      "description": "Local-first security and post-quantum (PQC) readiness toolkit. Finds leaked secrets, weak and quantum-vulnerable cryptography and unsafe infrastructure, and writes a CBOM, SARIF and agent-ready fix plans.",
+      "license": "MIT",
+      "repository": "https://github.com/Nirusan03/QrypSol",
+      "npmUrl": "https://www.npmjs.com/package/qrypsol",
+      "category": "data",
+      "createdAt": "2026-12-27T22:07:08.933Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 100
     },
     {
       "name": "qseow-mcp",
@@ -136716,6 +136980,18 @@
       "createdAt": "2026-08-04T15:32:27.047Z",
       "discoveredAt": "2026-08-04T16:52:41.345Z",
       "score": 76
+    },
+    {
+      "name": "receiptedit-widget",
+      "version": "1.0.0",
+      "description": "Drop-in \"Make a receipt\" button and embeddable receipt maker and invoice generator for any website, plus receipt totals math and free US sales tax by ZIP code. No API key, no dependencies.",
+      "license": "MIT",
+      "repository": "https://github.com/receiptedit/receiptedit-widget",
+      "npmUrl": "https://www.npmjs.com/package/receiptedit-widget",
+      "category": "frontend",
+      "createdAt": "2026-12-27T10:52:07.195Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 94
     },
     {
       "name": "receivify",
@@ -142310,6 +142586,18 @@
       "score": 68
     },
     {
+      "name": "solscope",
+      "version": "2.3.2",
+      "description": "Full-Stack Zero-API-Key, Zero-Dependency Solana Pre-Execution Firewall: Token-2022 TLV Decode, Live Wallet-Cluster SVG Graph, Pre-Sign Tx Drainer Guard, 16-Rule 5-State Signals, Client-Side Agent Policy Gate (Advisory), Hash-Linked Audit Bundle, Solscan P",
+      "license": "MIT",
+      "repository": "https://github.com/newgodev/solscope",
+      "npmUrl": "https://www.npmjs.com/package/solscope",
+      "category": "backend",
+      "createdAt": "2026-12-27T17:19:50.261Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 100
+    },
+    {
       "name": "solucao",
       "version": "1.2.55",
       "description": "Transform legacy systems into executable specifications for AI coding agents",
@@ -147000,6 +147288,18 @@
       "createdAt": "2026-08-07T18:38:12.712Z",
       "discoveredAt": "2026-08-07T18:42:17.651Z",
       "score": 67
+    },
+    {
+      "name": "touchmade",
+      "version": "3.0.0",
+      "description": "Component library for React Native and Expo. 292 components, from buttons to whole app screens, that you copy into your app and change as you like.",
+      "license": "MIT",
+      "repository": "https://github.com/YosefHayim/touchmade",
+      "npmUrl": "https://www.npmjs.com/package/touchmade",
+      "category": "frontend",
+      "createdAt": "2026-12-27T20:43:09.340Z",
+      "discoveredAt": "2026-12-28T02:43:39.401Z",
+      "score": 94
     },
     {
       "name": "touchward",
