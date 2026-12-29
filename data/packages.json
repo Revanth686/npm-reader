@@ -19586,6 +19586,18 @@
       "score": 83
     },
     {
+      "name": "@dmytromykhailiuk/audio-kit",
+      "version": "1.0.0",
+      "description": "Audio recording and playback for the browser — record the microphone, watch the volume level, play new or stored recordings and export them to WAV. No events to wire up, one subscription per object. Zero dependencies.",
+      "license": "MIT",
+      "repository": "https://github.com/dmytromykhailiuk/audio-kit",
+      "npmUrl": "https://www.npmjs.com/package/%40dmytromykhailiuk%2Faudio-kit",
+      "category": "frontend",
+      "createdAt": "2026-12-28T13:32:28.234Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
+    },
+    {
       "name": "@dmytromykhailiuk/cache-request",
       "version": "1.0.0",
       "description": "Cache-first and network-first request strategies on the browser Cache API — typed, size-capped, offline-aware. Degrades to network-only where caching is unavailable. Zero dependencies.",
@@ -54206,6 +54218,18 @@
       "score": 84
     },
     {
+      "name": "@openlibsdev/app-kit",
+      "version": "1.0.0",
+      "description": "The frame every OpenLibs app is built in: toolbar, undo and redo, journal, help, saving and opening projects, autosave, files between apps, 29 languages, light and dark themes, and the HTML template engine of the apps.",
+      "license": "MIT",
+      "repository": "https://github.com/OpenLibsDev/app-kit",
+      "npmUrl": "https://www.npmjs.com/package/%40openlibsdev%2Fapp-kit",
+      "category": "frontend",
+      "createdAt": "2026-12-28T23:48:05.614Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
+    },
+    {
       "name": "@openlibsdev/chart-maker",
       "version": "1.0.0",
       "description": "Headless, API-driven chart & graph engine on Chart.js 4, with a localized web UI (29 chart types, 29 languages, PNG/JPEG/WEBP/AVIF/SVG/PDF export).",
@@ -54216,6 +54240,78 @@
       "createdAt": "2026-10-25T23:12:42.172Z",
       "discoveredAt": "2026-10-26T01:04:10.073Z",
       "score": 89
+    },
+    {
+      "name": "@openlibsdev/favicon-generator",
+      "version": "1.0.0",
+      "description": "Favicons for a website from a picture or letters, drawn in the browser: favicon.ico with 16, 32 and 48 px, favicon.svg, PNG icons for browsers, Apple and Android, a maskable icon, site.webmanifest and the HTML lines for <head>.",
+      "license": "MIT",
+      "repository": "https://github.com/OpenLibsDev/favicon-generator",
+      "npmUrl": "https://www.npmjs.com/package/%40openlibsdev%2Ffavicon-generator",
+      "category": "frontend",
+      "createdAt": "2026-12-29T00:19:58.105Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
+    },
+    {
+      "name": "@openlibsdev/invoice-generator",
+      "version": "1.0.0",
+      "description": "Makes an invoice, a quote or a receipt: items with quantity, price and tax, a discount and shipping, totals with taxes grouped by rate, money and dates in the chosen language. Draws it as a PDF (A4 or Letter, with jsPDF), on canvases for a preview, or as",
+      "license": "MIT",
+      "repository": "https://github.com/OpenLibsDev/invoice-generator",
+      "npmUrl": "https://www.npmjs.com/package/%40openlibsdev%2Finvoice-generator",
+      "category": "frontend",
+      "createdAt": "2026-12-29T00:19:45.959Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
+    },
+    {
+      "name": "@openlibsdev/os",
+      "version": "1.0.0",
+      "description": "The logic of OpenLibs OS, without any page markup: files and folders in the browser with a Trash and links, a catalogue of apps and which one opens which file, all the settings in one object and one JSON file, a terminal, what the browser can do and why n",
+      "license": "MIT",
+      "repository": "https://github.com/OpenLibsDev/os",
+      "npmUrl": "https://www.npmjs.com/package/%40openlibsdev%2Fos",
+      "category": "frontend",
+      "createdAt": "2026-12-29T00:19:58.724Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
+    },
+    {
+      "name": "@openlibsdev/screen-recorder",
+      "version": "1.0.0",
+      "description": "Records the screen, a window or a tab, the camera, or the screen with the camera in a corner, with the computer’s sound and the microphone, in the browser (getDisplayMedia, getUserMedia, MediaRecorder). The recording is a WebM or MP4 Blob.",
+      "license": "MIT",
+      "repository": "https://github.com/OpenLibsDev/screen-recorder",
+      "npmUrl": "https://www.npmjs.com/package/%40openlibsdev%2Fscreen-recorder",
+      "category": "frontend",
+      "createdAt": "2026-12-29T00:19:43.254Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
+    },
+    {
+      "name": "@openlibsdev/share",
+      "version": "1.0.0",
+      "description": "Passes a file from one OpenLibs library to the next, along a chain, or to the system share sheet: a photo becomes a PDF page, a recording becomes a GIF, a link becomes a QR code on an invoice. Each step takes a File and gives a File. No dependencies of it",
+      "license": "MIT",
+      "repository": "https://github.com/OpenLibsDev/share",
+      "npmUrl": "https://www.npmjs.com/package/%40openlibsdev%2Fshare",
+      "category": "frontend",
+      "createdAt": "2026-12-29T00:19:46.602Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
+    },
+    {
+      "name": "@openlibsdev/text-to-speech",
+      "version": "1.0.0",
+      "description": "Reads any text aloud with the voices of the device, in the browser (the Web Speech API, speechSynthesis): finds the best voice of a language, reads the text sentence by sentence with pause, resume, previous and next, and tells which sentence and which wor",
+      "license": "MIT",
+      "repository": "https://github.com/OpenLibsDev/text-to-speech",
+      "npmUrl": "https://www.npmjs.com/package/%40openlibsdev%2Ftext-to-speech",
+      "category": "frontend",
+      "createdAt": "2026-12-29T00:20:09.913Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
     },
     {
       "name": "@openlide/geomstore",
@@ -59184,6 +59280,18 @@
       "createdAt": "2026-08-13T07:47:33.199Z",
       "discoveredAt": "2026-08-13T09:04:03.864Z",
       "score": 89
+    },
+    {
+      "name": "@qingqi-ai/dsh-fact-check",
+      "version": "2.0.5",
+      "description": "Fact-checking and evidence-based research skill for DeepSeek Harness: it types the request first (verify / explain / causal / compare / survey / metric), confirms the direction and runs a feasibility check, then emits a report skeleton that matches the re",
+      "license": "MIT",
+      "repository": "https://github.com/7starsseeker/dsh-fact-check",
+      "npmUrl": "https://www.npmjs.com/package/%40qingqi-ai%2Fdsh-fact-check",
+      "category": "utilities",
+      "createdAt": "2026-12-28T06:22:30.251Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
     },
     {
       "name": "@qkitt/tinyq",
@@ -91598,6 +91706,18 @@
       "score": 71
     },
     {
+      "name": "chartcrime",
+      "version": "1.0.0",
+      "description": "Misleading chart checker for PowerPoint, Excel and Word. Finds truncated axes, 3-D pies, slices over 100% and wrong labels, shows how much each graph exaggerates and saves an honest copy. No AI, no upload.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/chartcrime",
+      "npmUrl": "https://www.npmjs.com/package/chartcrime",
+      "category": "data",
+      "createdAt": "2026-12-28T15:19:07.290Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
+    },
+    {
       "name": "chassis-mcp",
       "version": "0.1.1",
       "description": "MCP server that scaffolds Chassis backends — an Express 5 + TypeScript starter with a database, auth and an optional Next.js front end. Lets an AI agent create a working, tested project in one tool call.",
@@ -95592,6 +95712,18 @@
       "createdAt": "2026-08-21T10:37:47.066Z",
       "discoveredAt": "2026-08-21T13:02:22.518Z",
       "score": 90
+    },
+    {
+      "name": "cross-plat-lint",
+      "version": "1.0.0",
+      "description": "Detect operating-system compatibility problems in software projects before they cause failures on Windows, macOS, Linux, or CI/CD environments. Write anywhere. Run everywhere.",
+      "license": "MIT",
+      "repository": "https://github.com/loftytechlabs-dev/os-lint",
+      "npmUrl": "https://www.npmjs.com/package/cross-plat-lint",
+      "category": "data",
+      "createdAt": "2026-12-28T10:31:04.136Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 97
     },
     {
       "name": "crosscode-cli",
@@ -103718,6 +103850,18 @@
       "score": 61
     },
     {
+      "name": "einvoice-ci-kit",
+      "version": "1.4.1",
+      "description": "Zero-dependency 8-in-1 EU & US financial compliance CI/CD suite & GitHub Action (SARIF 2.1.0): XRechnung/Peppol/ZUGFeRD, DATEV EXTF, ISO 20022 camt.053, French DGFiP FEC, Swiss SIX QR-bill, EU CBAM, US NACHA ACH, US IRS 1099/SSA EFW2, and QuickBooks QBO/O",
+      "license": "MIT",
+      "repository": "https://github.com/joinkeith/einvoice-ci-kit",
+      "npmUrl": "https://www.npmjs.com/package/einvoice-ci-kit",
+      "category": "devops",
+      "createdAt": "2026-12-28T03:13:18.517Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
+    },
+    {
       "name": "eip7702-tool",
       "version": "3.3.1",
       "description": "🔥 EIP-7702 Wallet Toolkit — create wallets, send ETH/tokens, delegate EOA, batch execute, rescue assets, revoke delegation & approvals, wizard deploy ERC-20/721/1155, PK910 faucet CLI",
@@ -109346,6 +109490,18 @@
       "score": 90
     },
     {
+      "name": "gotghosted",
+      "version": "1.0.0",
+      "description": "See what your website looks like when a third-party service goes down. Cuts off Cloudflare, Google Fonts, Stripe, your CDN and every other dependency one at a time, in a real browser, and finds the single points of failure.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/gotghosted",
+      "npmUrl": "https://www.npmjs.com/package/gotghosted",
+      "category": "testing",
+      "createdAt": "2026-12-28T17:01:02.299Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
+    },
+    {
       "name": "gpc-warden",
       "version": "1.0.0",
       "description": "Check your built site honours Global Privacy Control: code reading navigator.globalPrivacyControl / Sec-GPC, sale/share advertising trackers that load unconditionally, /.well-known/gpc.json validity and policy disclosure. CCPA/CPRA, Colorado, Connecticut.",
@@ -111938,6 +112094,18 @@
       "score": 99
     },
     {
+      "name": "hyperliquid-market-maker",
+      "version": "1.1.0",
+      "description": "TypeScript market making bot for Hyperliquid perpetuals: Avellaneda-Stoikov reservation price and spread, inventory skew, post-only ALO quotes, dry-run simulation on the live WebSocket feeds, built with @siebly/hyperliquid-api.",
+      "license": "MIT",
+      "repository": "https://github.com/harbourlark/hyperliquid-market-maker",
+      "npmUrl": "https://www.npmjs.com/package/hyperliquid-market-maker",
+      "category": "backend",
+      "createdAt": "2026-12-28T20:16:28.923Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
+    },
+    {
       "name": "hyperliquid-math",
       "version": "0.1.0",
       "description": "Deterministic, explainable Hyperliquid math: margin, liquidation price, PnL, funding, fees, orders, and spot — exact decimals, zero network I/O, every result carries an auditable trace.",
@@ -111948,6 +112116,42 @@
       "createdAt": "2026-07-29T14:42:30.331Z",
       "discoveredAt": "2026-07-29T15:45:20.548Z",
       "score": 78
+    },
+    {
+      "name": "hyperliquid-portfolio-tracker",
+      "version": "1.1.0",
+      "description": "Zero-API-key TypeScript CLI for Hyperliquid multi-wallet portfolio aggregation, margin risk monitoring, realised and unrealised PnL analytics, live WebSocket tracking, and CSV/JSON/JSONL exports via @siebly/hyperliquid-api.",
+      "license": "MIT",
+      "repository": "https://github.com/harbourlark/hyperliquid-portfolio-tracker",
+      "npmUrl": "https://www.npmjs.com/package/hyperliquid-portfolio-tracker",
+      "category": "backend",
+      "createdAt": "2026-12-28T20:17:16.764Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
+    },
+    {
+      "name": "hyperliquid-spot-cli",
+      "version": "1.1.0",
+      "description": "TypeScript CLI and library for Hyperliquid spot tokens, market cap, live tickers, HIP-1/HIP-2 deploy auctions, L2 order books, wallet balances, WebSocket streams, and guarded spot orders via @siebly/hyperliquid-api.",
+      "license": "MIT",
+      "repository": "https://github.com/harbourlark/hyperliquid-spot-cli",
+      "npmUrl": "https://www.npmjs.com/package/hyperliquid-spot-cli",
+      "category": "backend",
+      "createdAt": "2026-12-28T20:17:33.145Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
+    },
+    {
+      "name": "hyperliquid-staking-cli",
+      "version": "1.1.0",
+      "description": "TypeScript CLI and library for Hyperliquid HYPE staking, validator APR/APY rankings, delegation status, reward tracking, and dry-run staking transactions via @siebly/hyperliquid-api.",
+      "license": "MIT",
+      "repository": "https://github.com/harbourlark/hyperliquid-staking-cli",
+      "npmUrl": "https://www.npmjs.com/package/hyperliquid-staking-cli",
+      "category": "backend",
+      "createdAt": "2026-12-28T20:17:50.282Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 98
     },
     {
       "name": "hypermemory",
@@ -118010,6 +118214,18 @@
       "score": 93
     },
     {
+      "name": "mangatranslate-mcp",
+      "version": "1.0.0",
+      "description": "MangaTranslate.com — Zero-dependency MCP CLI, stdio-to-Streamable-HTTP bridge, and starter templates for the 13-tool AI Manga, Manhwa & Comic Translator MCP Server (Ficory LLC).",
+      "license": "MIT",
+      "repository": "https://github.com/MangaTranslate/mangatranslate-mcp",
+      "npmUrl": "https://www.npmjs.com/package/mangatranslate-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-28T03:59:21.289Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 97
+    },
+    {
       "name": "manicules",
       "version": "0.1.0",
       "description": "Saved text highlights for your web page or app: readers select text, keep it with a name, tags and a note, search what they kept, and reopen the page scrolled to the passage. Anchors that survive edits to the page, a no-framework widget, storage you suppl",
@@ -120143,6 +120359,18 @@
       "category": "devops",
       "createdAt": "2026-11-08T04:55:51.692Z",
       "discoveredAt": "2026-11-09T02:30:09.300Z",
+      "score": 100
+    },
+    {
+      "name": "memelabs-mcp",
+      "version": "1.0.0",
+      "description": "Meme MCP Server by Meme Labs: stdio bridge to the hosted Meme Labs MCP server (https://www.memelabs.dev/api/mcp) for Claude, Claude Desktop, Cursor, ChatGPT, Codex, VS Code, Windsurf and n8n. Find meme templates, read box-level caption guidance, render me",
+      "license": "MIT",
+      "repository": "https://github.com/foundryequity/memelabs-mcp",
+      "npmUrl": "https://www.npmjs.com/package/memelabs-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-28T05:36:35.228Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
       "score": 100
     },
     {
@@ -122304,6 +122532,18 @@
       "createdAt": "2026-08-10T05:16:31.628Z",
       "discoveredAt": "2026-08-10T05:18:06.574Z",
       "score": 76
+    },
+    {
+      "name": "n8n-nodes-filou",
+      "version": "1.0.0",
+      "description": "n8n community node for Filou.dev (Filora AI Platform) — 35 Photo 8K, Native Vector SVG & 4K Video AI models plus Face-Preserving Photo Restoration & Memory Animation. Prepaid EUR, zero subscription.",
+      "license": "MIT",
+      "repository": "https://github.com/archangeventure-creator/filora-ai",
+      "npmUrl": "https://www.npmjs.com/package/n8n-nodes-filou",
+      "category": "data",
+      "createdAt": "2026-12-28T21:20:56.012Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 99
     },
     {
       "name": "n8n-nodes-flux-4",
@@ -127466,6 +127706,18 @@
       "score": 72
     },
     {
+      "name": "opencode-plugin-bridge",
+      "version": "1.0.0",
+      "description": "Use your installed Claude Code, Copilot CLI and Codex CLI plugins in opencode: skills 🧠, commands ⚡, agents 🤖, MCP servers 🔌 and hooks 🪝, with nothing to install twice.",
+      "license": "MIT",
+      "repository": "https://github.com/tinesoft/opencode-plugin-bridge",
+      "npmUrl": "https://www.npmjs.com/package/opencode-plugin-bridge",
+      "category": "backend",
+      "createdAt": "2026-12-28T06:36:00.271Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 97
+    },
+    {
       "name": "opencode-plugin-cost-guard",
       "version": "0.1.0",
       "description": "The opencode cost guard plugin: stop AI token waste. Live session watch, runaway context detection, auto-compaction, spend budgets & alerts, JSONL savings reports. Cuts LLM API spend by capping paid-model context and taming cache replay.",
@@ -128736,6 +128988,18 @@
       "createdAt": "2026-08-08T13:25:31.883Z",
       "discoveredAt": "2026-08-08T13:27:54.914Z",
       "score": 42
+    },
+    {
+      "name": "palacekernel",
+      "version": "1.5.0",
+      "description": "PalaceKernel — Local-first Personal Cognitive OS combining an Obsidian plain-text memory palace, AST-anchored code memory, and a zero-dependency 5-tool Meta-MCP microkernel.",
+      "license": "MIT",
+      "repository": "https://github.com/damonless/Personal-Cognitive-OS",
+      "npmUrl": "https://www.npmjs.com/package/palacekernel",
+      "category": "backend",
+      "createdAt": "2026-12-28T06:17:07.426Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 97
     },
     {
       "name": "palestine-monetary-authority-exchange-rate",
@@ -137270,6 +137534,18 @@
       "score": 68
     },
     {
+      "name": "relaycade",
+      "version": "1.0.0",
+      "description": "Publish a browser game to Relaycade, the free community arcade where AI-made games are welcome. One command, from a build folder, a ZIP or one HTML file. Also a GitHub Action.",
+      "license": "MIT",
+      "repository": "https://github.com/relaycade/publish",
+      "npmUrl": "https://www.npmjs.com/package/relaycade",
+      "category": "frontend",
+      "createdAt": "2026-12-28T08:48:01.526Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 97
+    },
+    {
       "name": "reliable-session",
       "version": "1.0.0",
       "description": "A small, transport-agnostic reliability layer for sending command-style JSON messages which guarantees each command and its required response are logically handled exactly once on each side.",
@@ -143162,6 +143438,18 @@
       "score": 65
     },
     {
+      "name": "spreadsheesh",
+      "version": "1.0.0",
+      "description": "Turn an Excel spreadsheet into a web calculator. Same answers as Excel, one HTML file that works offline, nothing uploaded. Also a command line tool, a JavaScript function and an MCP server.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/spreadsheesh",
+      "npmUrl": "https://www.npmjs.com/package/spreadsheesh",
+      "category": "backend",
+      "createdAt": "2026-12-28T16:41:43.174Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 99
+    },
+    {
       "name": "sprite-foundry",
       "version": "1.1.0",
       "description": "Turn raw asset sheets and game screenshots into palette-locked, grid-aligned, engine-ready sprite sheets in one offline pass. Built on sprite-lift and pixel-snap.",
@@ -146580,6 +146868,18 @@
       "createdAt": "2026-07-29T04:33:57.232Z",
       "discoveredAt": "2026-07-29T05:14:48.184Z",
       "score": 80
+    },
+    {
+      "name": "throwshade",
+      "version": "1.0.0",
+      "description": "Get the real CSS box-shadow out of a screenshot. Measures offset, blur, spread, opacity, colour, layers and border-radius from the pixels, and names the design-system shadow it matches.",
+      "license": "MIT",
+      "repository": "https://github.com/aijacob/throwshade",
+      "npmUrl": "https://www.npmjs.com/package/throwshade",
+      "category": "frontend",
+      "createdAt": "2026-12-28T15:16:20.887Z",
+      "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 98
     },
     {
       "name": "thunder-client-export",
