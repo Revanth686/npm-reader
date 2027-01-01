@@ -8666,6 +8666,54 @@
       "score": 88
     },
     {
+      "name": "@avioweave/hangar",
+      "version": "0.12.0",
+      "description": "AvioWeave Hangar: AvioWeave's own 3D vehicle models for three.js: Needle (low-wing trainer), Spindle (high-wing trainer), Whorl (light helicopter), Bobbin (paraglider), Tatting (weight-shift trike and hang glider), Skein (hot-air balloon), Darner (blimp w",
+      "license": "MIT",
+      "repository": "https://github.com/avioweave/hangar",
+      "npmUrl": "https://www.npmjs.com/package/%40avioweave%2Fhangar",
+      "category": "utilities",
+      "createdAt": "2027-01-01T02:50:37.516Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 90
+    },
+    {
+      "name": "@avioweave/liveries",
+      "version": "0.1.8",
+      "description": "AvioWeave Liveries. Part of the AvioWeave family of browser-based flight simulator peripherals. 90 aircraft paint schemes for airplane, helicopter, paraglider, balloon and blimp as three-color masks (primary, accent, base), a searchable 'paint factory' ga",
+      "license": "MIT",
+      "repository": "https://github.com/avioweave/liveries",
+      "npmUrl": "https://www.npmjs.com/package/%40avioweave%2Fliveries",
+      "category": "frontend",
+      "createdAt": "2027-01-01T02:51:04.417Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 90
+    },
+    {
+      "name": "@avioweave/people",
+      "version": "0.3.1",
+      "description": "AvioWeave People (working name): three.js characters for the AvioWeave family. The rigged Saucer Academy alien (VRM-named humanoid rig, ARKit 52 + speech shapes, spring antennae, hand-keyed clips), plus customizable, rigged humans (Pilot, Worker, random p",
+      "license": "MIT",
+      "repository": "https://github.com/avioweave/people",
+      "npmUrl": "https://www.npmjs.com/package/%40avioweave%2Fpeople",
+      "category": "frontend",
+      "createdAt": "2027-01-01T02:51:13.261Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 90
+    },
+    {
+      "name": "@avioweave/weather",
+      "version": "0.3.0",
+      "description": "AvioWeave Weather: procedural layered clouds (cumulus, stratus) by type and altitude, rain/snow precipitation, wind-driven cloud drift, visibility fog and day/night lighting for three.js, plus radio weather-report text generation and a one-call Getting St",
+      "license": "MIT",
+      "repository": "https://github.com/avioweave/weather",
+      "npmUrl": "https://www.npmjs.com/package/%40avioweave%2Fweather",
+      "category": "devops",
+      "createdAt": "2027-01-01T02:51:00.490Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 90
+    },
+    {
       "name": "@avsbhq/flags-adapter",
       "version": "1.0.2",
       "description": "A vs B adapter for the Flags SDK: evaluate A vs B feature flags and experiments from flag declarations, with server-side exposure tracking.",
@@ -12926,6 +12974,18 @@
       "score": 93
     },
     {
+      "name": "@capgo/capacitor-moq",
+      "version": "9.1.0",
+      "description": "Native Media over QUIC (MoQ) broadcaster for Capacitor: camera and microphone capture, hardware encoding and MoQ publishing on iOS and Android.",
+      "license": "MPL-2.0",
+      "repository": "https://github.com/Cap-go/capacitor-moq",
+      "npmUrl": "https://www.npmjs.com/package/%40capgo%2Fcapacitor-moq",
+      "category": "devops",
+      "createdAt": "2026-12-31T18:43:06.829Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 94
+    },
+    {
       "name": "@capgo/capacitor-native-3d",
       "version": "9.0.0",
       "description": "Capacitor 9 plugin for native 3D PBR model rendering inside a DOM canvas with transparent backgrounds, orbit drag, and pinch-to-zoom.",
@@ -15180,6 +15240,18 @@
       "createdAt": "2026-12-05T11:18:12.140Z",
       "discoveredAt": "2026-12-06T03:45:12.965Z",
       "score": 95
+    },
+    {
+      "name": "@codewithyuvi/portwatch",
+      "version": "1.0.0",
+      "description": "Know what's listening. Know what's running. Take control. A production-quality port & process inspector CLI/TUI.",
+      "license": "MIT",
+      "repository": "https://github.com/codewithyuvi06/PORTWATCH",
+      "npmUrl": "https://www.npmjs.com/package/%40codewithyuvi%2Fportwatch",
+      "category": "cli",
+      "createdAt": "2026-12-31T07:33:17.901Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 91
     },
     {
       "name": "@codexgamerz/homogenous",
@@ -22032,6 +22104,18 @@
       "createdAt": "2026-08-28T16:50:05.780Z",
       "discoveredAt": "2026-08-28T22:10:49.845Z",
       "score": 88
+    },
+    {
+      "name": "@elyonpay/custom-checkout",
+      "version": "1.0.0",
+      "description": "ElyonPay Custom Checkout SDK — React & Vue integration for direct payments (Mobile Money, Visa, Mastercard).",
+      "license": "MIT",
+      "repository": "https://github.com/ElyonPay-org/custom-checkout",
+      "npmUrl": "https://www.npmjs.com/package/%40elyonpay%2Fcustom-checkout",
+      "category": "frontend",
+      "createdAt": "2026-12-31T11:45:24.150Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 90
     },
     {
       "name": "@elyracode/browser-tools",
@@ -35160,6 +35244,18 @@
       "createdAt": "2026-08-13T10:55:49.693Z",
       "discoveredAt": "2026-08-13T11:40:08.101Z",
       "score": 47
+    },
+    {
+      "name": "@hussainvectogen/smooth-scroll",
+      "version": "1.0.0",
+      "description": "Silky desktop & mobile smooth scrolling engine for React & Next.js with magnetic stops, exact zero-overshoot locks, pinned ScrollScene tracks, touch flick inertia, Back-to-Top ring, progress bar, and zero-CSS-import auto-injection.",
+      "license": "MIT",
+      "repository": "https://github.com/hussainvectogen/Smooth-Scroll",
+      "npmUrl": "https://www.npmjs.com/package/%40hussainvectogen%2Fsmooth-scroll",
+      "category": "frontend",
+      "createdAt": "2026-12-31T10:06:51.979Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 100
     },
     {
       "name": "@hustle-insider/publish-reach",
@@ -54398,6 +54494,18 @@
       "score": 89
     },
     {
+      "name": "@openlibsdev/document-scanner",
+      "version": "1.0.0",
+      "description": "Turns a photo of a sheet of paper into a clean, straight page, right in the browser: finds the sheet's four corners (also shot at an angle, on a busy table), straightens it to its true shape (A4, Letter…), makes the paper white and the text dark with the",
+      "license": "MIT",
+      "repository": "https://github.com/OpenLibsDev/document-scanner",
+      "npmUrl": "https://www.npmjs.com/package/%40openlibsdev%2Fdocument-scanner",
+      "category": "frontend",
+      "createdAt": "2026-12-31T09:00:37.116Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 100
+    },
+    {
       "name": "@openlibsdev/favicon-generator",
       "version": "1.0.0",
       "description": "Favicons for a website from a picture or letters, drawn in the browser: favicon.ico with 16, 32 and 48 px, favicon.svg, PNG icons for browsers, Apple and Android, a maskable icon, site.webmanifest and the HTML lines for <head>.",
@@ -54434,6 +54542,18 @@
       "score": 100
     },
     {
+      "name": "@openlibsdev/qr-code-scanner",
+      "version": "1.0.0",
+      "description": "Reads QR codes and barcodes from the camera, a picture, a screenshot or a page of a PDF, right in the browser, and tells what a code holds: a link checked for tricks, Wi-Fi, a contact, an event, a payment, a product number, GS1 data. QR Code, Data Matrix,",
+      "license": "MIT",
+      "repository": "https://github.com/OpenLibsDev/qr-code-scanner",
+      "npmUrl": "https://www.npmjs.com/package/%40openlibsdev%2Fqr-code-scanner",
+      "category": "frontend",
+      "createdAt": "2026-12-31T09:00:32.971Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 100
+    },
+    {
       "name": "@openlibsdev/screen-recorder",
       "version": "1.0.0",
       "description": "Records the screen, a window or a tab, the camera, or the screen with the camera in a corner, with the computer’s sound and the microphone, in the browser (getDisplayMedia, getUserMedia, MediaRecorder). The recording is a WebM or MP4 Blob.",
@@ -54455,6 +54575,18 @@
       "category": "frontend",
       "createdAt": "2026-12-29T00:19:46.602Z",
       "discoveredAt": "2026-12-29T04:35:23.574Z",
+      "score": 100
+    },
+    {
+      "name": "@openlibsdev/text-recognition",
+      "version": "1.0.0",
+      "description": "Finds the text in a picture — a photo of a page, a scan, a screenshot, a page of a PDF — and gives it back to copy, edit, search or hear, right in the browser, in 119 languages and scripts: Latin, Cyrillic and Greek, Arabic and Hebrew written right to lef",
+      "license": "MIT",
+      "repository": "https://github.com/OpenLibsDev/text-recognition",
+      "npmUrl": "https://www.npmjs.com/package/%40openlibsdev%2Ftext-recognition",
+      "category": "frontend",
+      "createdAt": "2026-12-31T15:35:20.692Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
       "score": 100
     },
     {
@@ -56016,6 +56148,18 @@
       "createdAt": "2026-08-03T07:24:26.428Z",
       "discoveredAt": "2026-08-03T09:27:32.902Z",
       "score": 76
+    },
+    {
+      "name": "@parser-kit/prisma",
+      "version": "0.1.0",
+      "description": "A typed Prisma Schema Language parser and printer built on @parser-kit/core: datasource, generator, model, enum, type and view blocks and every attribute to a span-annotated AST with comments, with error recovery and schema folders, a resolve() pass to th",
+      "license": "MIT",
+      "repository": "https://github.com/DemonHa/parser-kit",
+      "npmUrl": "https://www.npmjs.com/package/%40parser-kit%2Fprisma",
+      "category": "data",
+      "createdAt": "2027-01-01T02:16:50.271Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 90
     },
     {
       "name": "@parthivpandya/agent-fabric",
@@ -72578,6 +72722,18 @@
       "score": 73
     },
     {
+      "name": "@thup-ai/mcp",
+      "version": "1.1.0",
+      "description": "All-in-one Photo Restoration MCP server, Agent Skill & zero-dependency TypeScript imaging engines (4K Spot Heal, sub-pixel Before/After Alignment, 128 MB Edge GenAI Image I/O) for AGY, Claude Code, Cursor, Codex & DSH.",
+      "license": "MIT",
+      "repository": "https://github.com/thup-ai/thup-mcp",
+      "npmUrl": "https://www.npmjs.com/package/%40thup-ai%2Fmcp",
+      "category": "backend",
+      "createdAt": "2027-01-01T03:04:56.927Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 100
+    },
+    {
       "name": "@tianhuil/pi-orca",
       "version": "1.0.1",
       "description": "Pi extension that keeps Orca terminal tab titles in sync with the running pi session",
@@ -78936,6 +79092,18 @@
       "createdAt": "2026-08-11T04:17:30.781Z",
       "discoveredAt": "2026-08-11T17:44:15.060Z",
       "score": 70
+    },
+    {
+      "name": "@white_ghost/ghost-chat",
+      "version": "1.0.0",
+      "description": "A chat box for AI assistants with no dependencies. Streams replies from OpenAI, Anthropic, Gemini, Ollama, the Vercel AI SDK or any endpoint, shows safe markdown with highlighted code, and has stop, retry, edit, copy, feedback, file attachments, saved his",
+      "license": "MIT",
+      "repository": "https://github.com/White-GH05T/ghost-chat",
+      "npmUrl": "https://www.npmjs.com/package/%40white_ghost%2Fghost-chat",
+      "category": "frontend",
+      "createdAt": "2026-12-31T07:46:29.852Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 100
     },
     {
       "name": "@white_ghost/ghost-editor",
@@ -95174,6 +95342,18 @@
       "score": 82
     },
     {
+      "name": "cortico-world-mdtbridge",
+      "version": "1.2.0",
+      "description": "Fatfish's Pixel Factory: a World for Coopanion/Cortico that reads and controls local Mindustry through the mdtbridge mod. Read game state, configure buildings, command units, plan builds, manage co-op and start maps.",
+      "license": "AGPL-3.0-or-later",
+      "repository": "https://github.com/llstarr/cortico-world-mdtbridge",
+      "npmUrl": "https://www.npmjs.com/package/cortico-world-mdtbridge",
+      "category": "build-tools",
+      "createdAt": "2026-12-31T17:40:16.074Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 92
+    },
+    {
       "name": "cortico-world-super-agent",
       "version": "3.0.0",
       "description": "Super Agent? — Zero-dependency Cortico / Coopanion World and standalone MCP stdio server for Linux and Windows starting safely in workspace-write mode with deployment/Memory guardrails, hardlink rejection, compile-time profile policy kernel, atomic file e",
@@ -99050,6 +99230,18 @@
       "score": 43
     },
     {
+      "name": "drift-linter",
+      "version": "1.0.0",
+      "description": "Lint AGENTS.md / CLAUDE.md / GEMINI.md / Cursor rules against the real repo: dead path references and missing package scripts. Compile one source rules file to every agent format.",
+      "license": "MIT",
+      "repository": "https://github.com/guanyy07/drift-linter",
+      "npmUrl": "https://www.npmjs.com/package/drift-linter",
+      "category": "data",
+      "createdAt": "2026-12-31T03:41:59.884Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 97
+    },
+    {
       "name": "driftcite",
       "version": "0.2.0",
       "description": "Find the API calls in your code that already stopped working. Every fact cites the provider who published it.",
@@ -99108,6 +99300,18 @@
       "createdAt": "2026-08-15T05:14:03.625Z",
       "discoveredAt": "2026-08-15T06:22:36.982Z",
       "score": 75
+    },
+    {
+      "name": "dropbridge-mcp",
+      "version": "1.1.1",
+      "description": "DropBridge MCP by Neant TV — Zero-dependency, sandbox-jailed MCP server for reliable browser file uploads, native file-chooser interception & drag-and-drop over official CDP (works alongside Chrome DevTools MCP & Playwright).",
+      "license": "MIT",
+      "repository": "https://github.com/GeoffreyKnobloch/dropbridge-mcp",
+      "npmUrl": "https://www.npmjs.com/package/dropbridge-mcp",
+      "category": "testing",
+      "createdAt": "2026-12-31T06:39:16.251Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 100
     },
     {
       "name": "drp-imagesdk",
@@ -99924,6 +100128,18 @@
       "createdAt": "2026-08-14T14:45:14.219Z",
       "discoveredAt": "2026-08-15T13:37:19.775Z",
       "score": 66
+    },
+    {
+      "name": "dsh-codexserver-cost-bridge",
+      "version": "1.3.0",
+      "description": "Bridges Codex App Server native token usage into dsh-cost-meter's external usage snapshot (external_usage.json), adds a per-conversation Codex usage tab, and registers an optional dsh-pet balance provider for Codex usage and cost.",
+      "license": "MIT",
+      "repository": "https://github.com/Scales-L/dsh-codexserver-cost-bridge",
+      "npmUrl": "https://www.npmjs.com/package/dsh-codexserver-cost-bridge",
+      "category": "backend",
+      "createdAt": "2026-12-31T11:07:55.293Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 92
     },
     {
       "name": "dsh-comfy-suite",
@@ -101486,6 +101702,18 @@
       "score": 79
     },
     {
+      "name": "dsh-my-toutiao",
+      "version": "1.1.1",
+      "description": "myTouTiao: sign in to Toutiao, browse live recommendations, read original articles and videos, zoom images, read and reply to comments, and stream interpretations with the DSH default model; settings cover entry placement, content filters, images, typogra",
+      "license": "MIT",
+      "repository": "https://github.com/mako-o-o/dsh-my-toutiao",
+      "npmUrl": "https://www.npmjs.com/package/dsh-my-toutiao",
+      "category": "utilities",
+      "createdAt": "2026-12-31T07:27:12.766Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 91
+    },
+    {
       "name": "dsh-myrules",
       "version": "0.1.0",
       "description": "My Rules for DeepSeek Harness (DSH): edit your host-wide global instructions (~/.dsh/AGENTS.md) from the DSH Web settings page — the custom instructions apply to every chat on this machine. 在 DSH Web 设置页编辑此主机全局指令（~/.dsh/AGENTS.md）的插件——自定义指令适用于此主机上所有聊天。",
@@ -102662,6 +102890,18 @@
       "score": 89
     },
     {
+      "name": "dsh-rubiks-cube",
+      "version": "1.1.0",
+      "description": "Adaptive 3D speedcubing algorithm trainer for DeepSeek Harness — Roux CMLL built in, custom OLL/PLL/COLL/LSE/ZBLL alg-list import, spaced repetition, local-first.",
+      "license": "MIT",
+      "repository": "https://github.com/angushushu/dsh-rubiks-cube",
+      "npmUrl": "https://www.npmjs.com/package/dsh-rubiks-cube",
+      "category": "utilities",
+      "createdAt": "2026-12-31T16:04:11.164Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 92
+    },
+    {
       "name": "dsh-rustvy",
       "version": "1.0.0",
       "description": "Rustvy for DeepSeek Harness: vendor marks in the model picker, and a model list kept in step with what the provider actually serves — the host half mirrors the catalog and logos to loopback and regenerates the pi-ai route's models from the route's own end",
@@ -103308,6 +103548,18 @@
       "createdAt": "2026-11-24T14:14:59.551Z",
       "discoveredAt": "2026-11-25T05:18:22.219Z",
       "score": 98
+    },
+    {
+      "name": "dsh-ui-theme-azure",
+      "version": "3.13.0",
+      "description": "azure 蓝 UI 组合包：主题三件套（侧栏与顶栏 / 输入卡片 / 压缩上下文按钮）+ 桌面增强与显示修复（图片浏览右键 / 拖入插件包并自动处理同名升级 / 列表内直接卸载插件 / 关掉系统动效时把进行中的转圈找回来 / 把交付文件拖出 DSH / 会话行红垃圾桶删除会话 / 键位重排 / 右侧栏标签关闭其它 / 文件链接右键在资源管理器中打开），十二个组件可在【插件】页里单独开闭",
+      "license": "MIT",
+      "repository": "https://github.com/buggist/dsh-ui-theme-azure",
+      "npmUrl": "https://www.npmjs.com/package/dsh-ui-theme-azure",
+      "category": "utilities",
+      "createdAt": "2026-12-31T09:52:05.169Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 95
     },
     {
       "name": "dsh-ui-tweaks",
@@ -105408,6 +105660,18 @@
       "createdAt": "2026-08-22T10:02:58.217Z",
       "discoveredAt": "2026-08-22T12:53:29.262Z",
       "score": 94
+    },
+    {
+      "name": "espresso-mind",
+      "version": "1.0.1",
+      "description": "Local long-term memory with a living companion for OpenCode V2 — single-file SQLite + FTS5 plugin, zero runtime dependencies, English/Arabic native, prompt-cache friendly.",
+      "license": "MIT",
+      "repository": "https://github.com/mb77lol/espresso-mind",
+      "npmUrl": "https://www.npmjs.com/package/espresso-mind",
+      "category": "data",
+      "createdAt": "2026-12-31T23:38:16.735Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 91
     },
     {
       "name": "essential-cursors",
@@ -107676,6 +107940,18 @@
       "createdAt": "2026-08-12T13:16:28.306Z",
       "discoveredAt": "2026-08-15T02:59:54.498Z",
       "score": 65
+    },
+    {
+      "name": "follow-the-hours",
+      "version": "1.0.1",
+      "description": "AI gave you some hours back. What did you do with them? One record per piece of work, read by fixed rules: where the hours went, what reached the accounts, whether the AI has earned its freedom, and whether people can still do the job.",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/reynolds-uk/ai-playbook",
+      "npmUrl": "https://www.npmjs.com/package/follow-the-hours",
+      "category": "frontend",
+      "createdAt": "2026-12-31T17:17:59.920Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 92
     },
     {
       "name": "font-pulse",
@@ -119666,6 +119942,18 @@
       "score": 97
     },
     {
+      "name": "mcp-gatepost",
+      "version": "1.0.0",
+      "description": "Local least-privilege policy and audit proxy for MCP tool calls: allowlist, deny, interactive terminal confirmation, redacted audit log.",
+      "license": "MIT",
+      "repository": "https://github.com/guanyy07/mcp-gatepost",
+      "npmUrl": "https://www.npmjs.com/package/mcp-gatepost",
+      "category": "cli",
+      "createdAt": "2026-12-31T03:42:06.192Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 91
+    },
+    {
       "name": "mcp-git-reviewer",
       "version": "0.1.0",
       "description": "Context-aware, AI-powered code review at the commit level using MCP",
@@ -126972,6 +127260,18 @@
       "createdAt": "2026-09-15T20:04:10.127Z",
       "discoveredAt": "2026-09-16T04:34:44.933Z",
       "score": 90
+    },
+    {
+      "name": "olsig-mcp",
+      "version": "1.5.0",
+      "description": "Zero-dependency MCP stdio bridge & offline --local calculators for Olsig Zero-ToS macro, Prediction Arena, live shocks, on-chain flow & Brier calibration (https://olsig.io/mcp).",
+      "license": "MIT",
+      "repository": "https://github.com/jjongguet-org/olsig",
+      "npmUrl": "https://www.npmjs.com/package/olsig-mcp",
+      "category": "backend",
+      "createdAt": "2026-12-31T05:25:45.825Z",
+      "discoveredAt": "2027-01-01T03:38:31.454Z",
+      "score": 97
     },
     {
       "name": "omega-security-scanner",
